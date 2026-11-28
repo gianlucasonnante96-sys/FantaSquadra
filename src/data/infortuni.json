@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-28T15:58:54.221Z",
+  "aggiornato": "2026-11-28T22:41:19.504Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -32,23 +32,11 @@
       "rientro": "15/12",
       "descrizione": "Il portiere ai box per un trauma distorsivo del quinto dito della mano sinistra, recuperabile dalla prima metà di dicembre."
     },
-    "Enem": {
+    "De Silvestri": {
       "squadra": "Bologna",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Udinese, Parma, Milan e Monza, forfait anche per venerdì a Venezia. Da valutare rientro tra i convocati in vista della sfida di campionato nella 14a giornata."
-    },
-    "El Azzouzi O.": {
-      "squadra": "Bologna",
-      "stato": "out",
-      "rientro": "01/12",
-      "descrizione": "il centrocampista ai box per una lesione all'adduttore della coscia sinistra, recuperabile da inizio dicembre."
-    },
-    "Miranda J.": {
-      "squadra": "Bologna",
-      "stato": "out",
-      "rientro": "30/11",
-      "descrizione": "il terzino KO a Parma il 7 novembre per una lesione di primo grado al bicipite femorale della coscia sinistra, tentativo rientro in campo dalla fine di novembre."
+      "descrizione": "Il terzino out venerdì a Venezia  per un affaticamento muscolare al polpaccio. Da valutare in vista del prossimo turno di campionato."
     },
     "Holm": {
       "squadra": "Bologna",
@@ -56,11 +44,23 @@
       "rientro": "30/02",
       "descrizione": "Lo svedese KO in Nazionale il 26 settembre vittima di un problema al tendine della coscia destra. Ha deciso di operarsi e affronterà un lungo stop. Ipotesi di rientro in campo da fine febbraio."
     },
-    "De Silvestri": {
+    "Miranda J.": {
+      "squadra": "Bologna",
+      "stato": "out",
+      "rientro": "30/11",
+      "descrizione": "il terzino KO a Parma il 7 novembre per una lesione di primo grado al bicipite femorale della coscia sinistra, tentativo rientro in campo dalla fine di novembre."
+    },
+    "El Azzouzi O.": {
+      "squadra": "Bologna",
+      "stato": "out",
+      "rientro": "01/12",
+      "descrizione": "il centrocampista ai box per una lesione all'adduttore della coscia sinistra, recuperabile da inizio dicembre."
+    },
+    "Enem": {
       "squadra": "Bologna",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Il terzino out venerdì a Venezia  per un affaticamento muscolare al polpaccio. Da valutare in vista del prossimo turno di campionato."
+      "descrizione": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Udinese, Parma, Milan e Monza, forfait anche per venerdì a Venezia. Da valutare rientro tra i convocati in vista della sfida di campionato nella 14a giornata."
     },
     "Felici": {
       "squadra": "Cagliari",
@@ -134,6 +134,12 @@
       "rientro": "01/11",
       "descrizione": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro, campionato chiuso anzitempo."
     },
+    "Martinez Jo.": {
+      "squadra": "Inter",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il portiere in tribuna sabato sera contro il Genoa per una contusione alla gamba. Da valutare."
+    },
     "Bastoni": {
       "squadra": "Inter",
       "stato": "out",
@@ -158,17 +164,17 @@
       "rientro": "In settimana",
       "descrizione": "L'argentino sta ultimando il recupero dal problema muscolare al polpaccio destro che lo ha frenato nelle ultime settimane. Da valutare, può tornare convocabile nella 14a giornata di campionato."
     },
+    "Thuram K.": {
+      "squadra": "Juventus",
+      "stato": "out-lungo",
+      "rientro": "01/01",
+      "descrizione": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da gennaio."
+    },
     "Grabara": {
       "squadra": "Juventus",
       "stato": "out-lungo",
       "rientro": "01/04",
       "descrizione": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
-    },
-    "Yildiz": {
-      "squadra": "Juventus",
-      "stato": "out-lungo",
-      "rientro": "30/12",
-      "descrizione": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro. Rientro in campo dalla fine di dicembre."
     },
     "Locatelli": {
       "squadra": "Juventus",
@@ -176,11 +182,11 @@
       "rientro": "01/02",
       "descrizione": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
     },
-    "Thuram K.": {
+    "Yildiz": {
       "squadra": "Juventus",
       "stato": "out-lungo",
-      "rientro": "01/01",
-      "descrizione": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da gennaio."
+      "rientro": "30/12",
+      "descrizione": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro. Rientro in campo dalla fine di dicembre."
     },
     "Tavares N.": {
       "squadra": "Lazio",
@@ -296,11 +302,11 @@
       "rientro": "In settimana",
       "descrizione": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e verso il forfait per domenica sul campo del Sassuolo. Da valutare."
     },
-    "Vergara": {
+    "Lobotka": {
       "squadra": "Napoli",
-      "stato": "out-lungo",
-      "rientro": "01/02",
-      "descrizione": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla metà di dicembre."
     },
     "Di Lorenzo": {
       "squadra": "Napoli",
@@ -320,11 +326,11 @@
       "rientro": "01/01",
       "descrizione": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da gennaio."
     },
-    "Lobotka": {
+    "Vergara": {
       "squadra": "Napoli",
-      "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla metà di dicembre."
+      "stato": "out-lungo",
+      "rientro": "01/02",
+      "descrizione": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
     },
     "Romero D.": {
       "squadra": "Parma",
