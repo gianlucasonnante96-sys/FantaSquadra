@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-28T22:41:19.504Z",
+  "aggiornato": "2026-11-29T16:01:15.117Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -230,11 +230,11 @@
       "rientro": "01/04",
       "descrizione": "il regista dei salentini KO l'11 ottobre in casa contro il Bologna vittima di una lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile."
     },
-    "Saelemaekers": {
+    "Bartesaghi": {
       "squadra": "Milan",
-      "stato": "out",
-      "rientro": "01/02",
-      "descrizione": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il cursore di fascia dei rossoneri fuori causa per lunedì a Cagliari per una peritendinite alla gamba destra, da valutare in vista della 14a giornata."
     },
     "Chukwueze": {
       "squadra": "Milan",
@@ -252,7 +252,19 @@
       "squadra": "Milan",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Il regista dei rossoneri non al meglio per un risentimento muscolare alla coscia e a forte rischio la sua presenza lunedì in campionato a Cagliari. Da valutare."
+      "descrizione": "Il regista dei rossoneri non al meglio per un risentimento muscolare alla coscia e assente lunedì in campionato a Cagliari. Da valutare in vista della 14a giornata."
+    },
+    "Saelemaekers": {
+      "squadra": "Milan",
+      "stato": "out",
+      "rientro": "01/02",
+      "descrizione": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
+    },
+    "Pavlovic": {
+      "squadra": "Milan",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore ancora non al meglio per noie fisiche e assente anche lunedì a Cagliari. Da valutare."
     },
     "Gabbia": {
       "squadra": "Milan",
@@ -276,7 +288,7 @@
       "squadra": "Monza",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "L'attaccante out lunedì scorso contro la Fiorentina per noie fisiche. Da valutare in vista del prossimo turno di campionato."
+      "descrizione": "L'attaccante out anche per domenica contro la Roma per noie fisiche. Da valutare in vista del prossimo turno di campionato."
     },
     "Folorunsho": {
       "squadra": "Monza",
