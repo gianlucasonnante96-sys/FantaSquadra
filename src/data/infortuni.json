@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T16:01:15.117Z",
+  "aggiornato": "2026-11-29T23:00:19.898Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -8,11 +8,17 @@
       "rientro": "30/06",
       "descrizione": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dalla fine di novembre."
     },
-    "Carnesecchi": {
+    "Kossounou": {
+      "squadra": "Atalanta",
+      "stato": "out-lungo",
+      "rientro": "30/11",
+      "descrizione": "Il difensore frenato da una lesione muscolare di medio-alto grado del bicipite femorale della coscia sinistra alla vigilia della sfida di campionato contro la Juventus (del 20 settembre). Lungo stop, rientro dalla fine di novembre."
+    },
+    "Raspadori": {
       "squadra": "Atalanta",
       "stato": "out",
-      "rientro": "01/01",
-      "descrizione": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
+      "rientro": "N/D",
+      "descrizione": "Sovraccarico al flessore della coscia destra, out con il Lecce."
     },
     "Pompei": {
       "squadra": "Atalanta",
@@ -20,35 +26,17 @@
       "rientro": "01/10",
       "descrizione": "Il portiere fermo da inizio ottobre per la frattura della falange della mano destra, out nel prossimo turno di campionato. Recuperabile da metà dicembre."
     },
-    "Kossounou": {
+    "Carnesecchi": {
       "squadra": "Atalanta",
-      "stato": "out-lungo",
-      "rientro": "30/11",
-      "descrizione": "Il difensore frenato da una lesione muscolare di medio-alto grado del bicipite femorale della coscia sinistra alla vigilia della sfida di campionato contro la Juventus (del 20 settembre). Lungo stop, rientro dalla fine di novembre."
-    },
-    "Happonen": {
-      "squadra": "Bologna",
       "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "Il portiere ai box per un trauma distorsivo del quinto dito della mano sinistra, recuperabile dalla prima metà di dicembre."
+      "rientro": "01/01",
+      "descrizione": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
     },
-    "De Silvestri": {
+    "Enem": {
       "squadra": "Bologna",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Il terzino out venerdì a Venezia  per un affaticamento muscolare al polpaccio. Da valutare in vista del prossimo turno di campionato."
-    },
-    "Holm": {
-      "squadra": "Bologna",
-      "stato": "out-lungo",
-      "rientro": "30/02",
-      "descrizione": "Lo svedese KO in Nazionale il 26 settembre vittima di un problema al tendine della coscia destra. Ha deciso di operarsi e affronterà un lungo stop. Ipotesi di rientro in campo da fine febbraio."
-    },
-    "Miranda J.": {
-      "squadra": "Bologna",
-      "stato": "out",
-      "rientro": "30/11",
-      "descrizione": "il terzino KO a Parma il 7 novembre per una lesione di primo grado al bicipite femorale della coscia sinistra, tentativo rientro in campo dalla fine di novembre."
+      "descrizione": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Udinese, Parma, Milan e Monza, forfait anche per venerdì a Venezia. Da valutare rientro tra i convocati in vista della sfida di campionato nella 14a giornata."
     },
     "El Azzouzi O.": {
       "squadra": "Bologna",
@@ -56,11 +44,29 @@
       "rientro": "01/12",
       "descrizione": "il centrocampista ai box per una lesione all'adduttore della coscia sinistra, recuperabile da inizio dicembre."
     },
-    "Enem": {
+    "Miranda J.": {
+      "squadra": "Bologna",
+      "stato": "out",
+      "rientro": "30/11",
+      "descrizione": "il terzino KO a Parma il 7 novembre per una lesione di primo grado al bicipite femorale della coscia sinistra, tentativo rientro in campo dalla fine di novembre."
+    },
+    "Holm": {
+      "squadra": "Bologna",
+      "stato": "out-lungo",
+      "rientro": "30/02",
+      "descrizione": "Lo svedese KO in Nazionale il 26 settembre vittima di un problema al tendine della coscia destra. Ha deciso di operarsi e affronterà un lungo stop. Ipotesi di rientro in campo da fine febbraio."
+    },
+    "De Silvestri": {
       "squadra": "Bologna",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Udinese, Parma, Milan e Monza, forfait anche per venerdì a Venezia. Da valutare rientro tra i convocati in vista della sfida di campionato nella 14a giornata."
+      "descrizione": "Il terzino out venerdì a Venezia  per un affaticamento muscolare al polpaccio. Da valutare in vista del prossimo turno di campionato."
+    },
+    "Happonen": {
+      "squadra": "Bologna",
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "Il portiere ai box per un trauma distorsivo del quinto dito della mano sinistra, recuperabile dalla prima metà di dicembre."
     },
     "Felici": {
       "squadra": "Cagliari",
@@ -134,17 +140,11 @@
       "rientro": "01/11",
       "descrizione": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro, campionato chiuso anzitempo."
     },
-    "Martinez Jo.": {
-      "squadra": "Inter",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "Il portiere in tribuna sabato sera contro il Genoa per una contusione alla gamba. Da valutare."
-    },
-    "Bastoni": {
+    "Bonny": {
       "squadra": "Inter",
       "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "Il difensore il 25 novembre in Champions League ha dovuto lasciare il campo per un risentimento al quadricipite della coscia sinistra, proverà a tornare arruolabile dalla metà di dicembre."
+      "rientro": "01/12",
+      "descrizione": "L'attaccante ai box per un risentimento muscolare ai flessori della coscia destra, rientro possibile dall'inizio di dicembre."
     },
     "Calhanoglu": {
       "squadra": "Inter",
@@ -152,17 +152,17 @@
       "rientro": "15/12",
       "descrizione": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre."
     },
-    "Bonny": {
+    "Bastoni": {
       "squadra": "Inter",
       "stato": "out",
-      "rientro": "01/12",
-      "descrizione": "L'attaccante ai box per un risentimento muscolare ai flessori della coscia destra, rientro possibile dall'inizio di dicembre."
+      "rientro": "15/12",
+      "descrizione": "Il difensore il 25 novembre in Champions League ha dovuto lasciare il campo per un risentimento al quadricipite della coscia sinistra, proverà a tornare arruolabile dalla metà di dicembre."
     },
-    "Gonzalez N.": {
-      "squadra": "Juventus",
+    "Martinez Jo.": {
+      "squadra": "Inter",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "L'argentino sta ultimando il recupero dal problema muscolare al polpaccio destro che lo ha frenato nelle ultime settimane. Da valutare, può tornare convocabile nella 14a giornata di campionato."
+      "descrizione": "Il portiere in tribuna sabato sera contro il Genoa per una contusione alla gamba. Da valutare."
     },
     "Thuram K.": {
       "squadra": "Juventus",
@@ -170,23 +170,29 @@
       "rientro": "01/01",
       "descrizione": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da gennaio."
     },
+    "Yildiz": {
+      "squadra": "Juventus",
+      "stato": "out-lungo",
+      "rientro": "30/12",
+      "descrizione": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro. Rientro in campo dalla fine di dicembre."
+    },
     "Grabara": {
       "squadra": "Juventus",
       "stato": "out-lungo",
       "rientro": "01/04",
       "descrizione": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
     },
+    "Gonzalez N.": {
+      "squadra": "Juventus",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "L'argentino sta ultimando il recupero dal problema muscolare al polpaccio destro che lo ha frenato nelle ultime settimane. Da valutare, può tornare convocabile nella 14a giornata di campionato."
+    },
     "Locatelli": {
       "squadra": "Juventus",
       "stato": "out-lungo",
       "rientro": "01/02",
       "descrizione": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
-    },
-    "Yildiz": {
-      "squadra": "Juventus",
-      "stato": "out-lungo",
-      "rientro": "30/12",
-      "descrizione": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro. Rientro in campo dalla fine di dicembre."
     },
     "Tavares N.": {
       "squadra": "Lazio",
@@ -230,11 +236,11 @@
       "rientro": "01/04",
       "descrizione": "il regista dei salentini KO l'11 ottobre in casa contro il Bologna vittima di una lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile."
     },
-    "Bartesaghi": {
+    "Terracciano": {
       "squadra": "Milan",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Il cursore di fascia dei rossoneri fuori causa per lunedì a Cagliari per una peritendinite alla gamba destra, da valutare in vista della 14a giornata."
+      "descrizione": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Cagliari. Condizioni da valutare nei prossimi allenamenti."
     },
     "Chukwueze": {
       "squadra": "Milan",
@@ -260,6 +266,12 @@
       "rientro": "01/02",
       "descrizione": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
     },
+    "Bartesaghi": {
+      "squadra": "Milan",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il cursore di fascia dei rossoneri fuori causa per lunedì a Cagliari per una peritendinite alla gamba destra, da valutare in vista della 14a giornata."
+    },
     "Pavlovic": {
       "squadra": "Milan",
       "stato": "dubbio",
@@ -271,12 +283,6 @@
       "stato": "out",
       "rientro": "30/02",
       "descrizione": "il difensore KO l'11 ottobre contro il Sassuolo vittima di una lesione del flessore della coscia sinistra con parziale interessamento tendineo. Lo stop sarà lungo, anche con la terapia conservativa. Ipotesi rientro in campo da fine febbraio."
-    },
-    "Terracciano": {
-      "squadra": "Milan",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Cagliari. Condizioni da valutare nei prossimi allenamenti."
     },
     "Maye": {
       "squadra": "Monza",
@@ -296,11 +302,11 @@
       "rientro": "In settimana",
       "descrizione": "Il centrocampista alle prese con noie muscolari al polpaccio, da valutare in vista della 14a giornata di campionato."
     },
-    "Badiashile": {
+    "De Bruyne": {
       "squadra": "Napoli",
-      "stato": "out",
-      "rientro": "30/11",
-      "descrizione": "il difensore KO il 24 ottobre contro la Roma per una lesione distrattiva di medio grado del retto femorale destro, recuperabile dalla fine di novembre."
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e verso il forfait per domenica sul campo del Sassuolo. Da valutare."
     },
     "Santos A.": {
       "squadra": "Napoli",
@@ -308,23 +314,23 @@
       "rientro": "15/12",
       "descrizione": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro. Recuperabile dalla prima metà di dicembre."
     },
-    "De Bruyne": {
-      "squadra": "Napoli",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e verso il forfait per domenica sul campo del Sassuolo. Da valutare."
-    },
-    "Lobotka": {
+    "Badiashile": {
       "squadra": "Napoli",
       "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla metà di dicembre."
+      "rientro": "30/11",
+      "descrizione": "il difensore KO il 24 ottobre contro la Roma per una lesione distrattiva di medio grado del retto femorale destro, recuperabile dalla fine di novembre."
     },
     "Di Lorenzo": {
       "squadra": "Napoli",
       "stato": "out",
       "rientro": "30/11",
       "descrizione": "il capitano azzurro costretto al cambio l'1 novembre contro la Juve per una lesione distrattiva del muscolo adduttore lungo della coscia sinistra, tentativo di recupero dalla fine di novembre."
+    },
+    "Lobotka": {
+      "squadra": "Napoli",
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla metà di dicembre."
     },
     "Buongiorno": {
       "squadra": "Napoli",
