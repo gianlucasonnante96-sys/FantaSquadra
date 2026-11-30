@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-11-29T23:02:24.703Z",
+  "aggiornato": "2026-11-30T20:00:27.709Z",
   "fonte": "fantacalcio.it",
   "giornate": {
     "1": [
@@ -798,14 +798,14 @@
       {
         "casa": "Lecce",
         "trasferta": "Atalanta",
-        "golCasa": 0,
-        "golTrasferta": 0
+        "golCasa": 1,
+        "golTrasferta": 2
       },
       {
         "casa": "Cagliari",
         "trasferta": "Milan",
         "golCasa": 0,
-        "golTrasferta": 0
+        "golTrasferta": 1
       }
     ]
   }
