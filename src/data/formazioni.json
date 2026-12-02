@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T09:44:12.656Z",
+  "aggiornato": "2026-12-02T08:29:52.264Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -25102,7 +25102,7 @@
           },
           {
             "nome": "Molina N.",
-            "perc": 60,
+            "perc": 70,
             "starter": true
           },
           {
@@ -25112,7 +25112,7 @@
           },
           {
             "nome": "Konè M.",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25132,7 +25132,7 @@
           },
           {
             "nome": "Malen",
-            "perc": 80,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25182,7 +25182,7 @@
           },
           {
             "nome": "Castro S.",
-            "perc": 55,
+            "perc": 60,
             "starter": false
           }
         ]
@@ -26091,6 +26091,11 @@
             "starter": true
           },
           {
+            "nome": "Patterson",
+            "perc": 80,
+            "starter": true
+          },
+          {
             "nome": "Comuzzo",
             "perc": 90,
             "starter": true
@@ -26101,13 +26106,8 @@
             "starter": true
           },
           {
-            "nome": "Comert",
+            "nome": "Gineitis",
             "perc": 55,
-            "starter": true
-          },
-          {
-            "nome": "Patterson",
-            "perc": 80,
             "starter": true
           },
           {
@@ -26127,7 +26127,7 @@
           },
           {
             "nome": "Fortini",
-            "perc": 80,
+            "perc": 60,
             "starter": true
           },
           {
@@ -26151,8 +26151,8 @@
             "starter": false
           },
           {
-            "nome": "Gineitis",
-            "perc": 60,
+            "nome": "Comert",
+            "perc": 50,
             "starter": false
           },
           {
@@ -26177,7 +26177,7 @@
           },
           {
             "nome": "Oristanio",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           },
           {
@@ -26372,7 +26372,7 @@
           },
           {
             "nome": "Krstovic",
-            "perc": 60,
+            "perc": 70,
             "starter": true
           },
           {
@@ -26536,7 +26536,7 @@
           },
           {
             "nome": "Gonzalez N.",
-            "perc": 25,
+            "perc": 30,
             "starter": false
           },
           {
@@ -26648,11 +26648,6 @@
           {
             "nome": "Chakvetadze",
             "perc": 60,
-            "starter": false
-          },
-          {
-            "nome": "Piotrowski",
-            "perc": 35,
             "starter": false
           },
           {
@@ -26931,7 +26926,7 @@
           },
           {
             "nome": "Moreno M.",
-            "perc": 65,
+            "perc": 55,
             "starter": true
           },
           {
@@ -27195,8 +27190,8 @@
         "nome": "Fiorentina",
         "giocatori": [
           {
-            "nome": "Christensen O.",
-            "perc": 90,
+            "nome": "De Gea",
+            "perc": 55,
             "starter": true
           },
           {
@@ -27250,8 +27245,13 @@
             "starter": true
           },
           {
+            "nome": "Christensen O.",
+            "perc": 45,
+            "starter": false
+          },
+          {
             "nome": "Lezzerini",
-            "perc": 5,
+            "perc": 1,
             "starter": false
           },
           {

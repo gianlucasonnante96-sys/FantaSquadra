@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-01T09:44:52.315Z",
+  "aggiornato": "2026-12-02T08:30:30.978Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -7,18 +7,6 @@
       "stato": "out-lungo",
       "rientro": "30/06",
       "descrizione": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dalla metà di dicembre."
-    },
-    "Carnesecchi": {
-      "squadra": "Atalanta",
-      "stato": "out",
-      "rientro": "01/01",
-      "descrizione": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
-    },
-    "Pompei": {
-      "squadra": "Atalanta",
-      "stato": "out",
-      "rientro": "01/10",
-      "descrizione": "Il portiere fermo da inizio ottobre per la frattura della falange della mano destra, out nel prossimo turno di campionato. Recuperabile da metà dicembre."
     },
     "Kossounou": {
       "squadra": "Atalanta",
@@ -31,6 +19,18 @@
       "stato": "dubbio",
       "rientro": "30/11",
       "descrizione": "l'attaccante fuori a fine novembre contro il Lecce per un sovraccarico al flessore della coscia destra. Condizioni da valutare, ma non ci sarà neppure domenica contro la Lazio all'Olimpico."
+    },
+    "Pompei": {
+      "squadra": "Atalanta",
+      "stato": "out",
+      "rientro": "01/10",
+      "descrizione": "Il portiere fermo da inizio ottobre per la frattura della falange della mano destra, out nel prossimo turno di campionato. Recuperabile da metà dicembre."
+    },
+    "Carnesecchi": {
+      "squadra": "Atalanta",
+      "stato": "out",
+      "rientro": "01/01",
+      "descrizione": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
     },
     "Happonen": {
       "squadra": "Bologna",
@@ -104,29 +104,23 @@
       "rientro": "30/01",
       "descrizione": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da fine gennaio, ma la situazione rimane da monitorare."
     },
-    "De Gea": {
+    "Parisi": {
       "squadra": "Fiorentina",
       "stato": "out",
-      "rientro": "01/11",
-      "descrizione": "il portiere viola il 29 novembre a Udine costretto al cambio per un guaio muscolare alla gamba che andrà valutato. Assente lunedì contro il Cagliari."
+      "rientro": "30/12",
+      "descrizione": "il cursore di fascia della Viola sta svolgendo l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile da fine dicembre."
+    },
+    "Viery": {
+      "squadra": "Fiorentina",
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "il difensore costretto al cambio il 23 novembre a Monza per una esione del capo lungo del bicipite femorale della coscia sinistra, recuperabile dalla metà di dicembre."
     },
     "Pongracic": {
       "squadra": "Fiorentina",
       "stato": "out",
       "rientro": "15/12",
       "descrizione": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla prima metà di dicembre."
-    },
-    "Viery": {
-      "squadra": "Fiorentina",
-      "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "il difensore costretto al cambio il 23 novembre a Monza per una esione del capo lungo del bicipite femorale della coscia sinistra, recuperabile dalla seconda metà di dicembre."
-    },
-    "Parisi": {
-      "squadra": "Fiorentina",
-      "stato": "out",
-      "rientro": "30/12",
-      "descrizione": "il cursore di fascia della Viola sta svolgendo l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile da fine dicembre."
     },
     "Kvernadze": {
       "squadra": "Frosinone",
@@ -152,17 +146,17 @@
       "rientro": "01/11",
       "descrizione": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro, campionato chiuso anzitempo."
     },
-    "Bastoni": {
-      "squadra": "Inter",
-      "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "Il difensore il 25 novembre in Champions League ha dovuto lasciare il campo per un risentimento al quadricipite della coscia sinistra, proverà a tornare arruolabile dalla metà di dicembre."
-    },
     "Calhanoglu": {
       "squadra": "Inter",
       "stato": "out",
       "rientro": "15/12",
       "descrizione": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre."
+    },
+    "Bastoni": {
+      "squadra": "Inter",
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "Il difensore il 25 novembre in Champions League ha dovuto lasciare il campo per un risentimento al quadricipite della coscia sinistra, proverà a tornare arruolabile dalla metà di dicembre."
     },
     "Thuram K.": {
       "squadra": "Juventus",
@@ -170,17 +164,17 @@
       "rientro": "15/01",
       "descrizione": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da metà gennaio."
     },
+    "Yildiz": {
+      "squadra": "Juventus",
+      "stato": "out-lungo",
+      "rientro": "15/12",
+      "descrizione": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro, sta ora riprendendo il lavoro sul campo d'allenamento. Rientro possibile tra i convocati dalla seconda metà di dicembre."
+    },
     "Grabara": {
       "squadra": "Juventus",
       "stato": "out-lungo",
       "rientro": "01/04",
       "descrizione": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
-    },
-    "Yildiz": {
-      "squadra": "Juventus",
-      "stato": "out-lungo",
-      "rientro": "30/12",
-      "descrizione": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro. Rientro in campo dalla fine di dicembre."
     },
     "Locatelli": {
       "squadra": "Juventus",
@@ -188,17 +182,11 @@
       "rientro": "01/02",
       "descrizione": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
     },
-    "Tavares N.": {
+    "Sutalo J.": {
       "squadra": "Lazio",
       "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba. Recuperabile dalla metà di dicembre, proverà a esserci nel derby."
-    },
-    "Marusic": {
-      "squadra": "Lazio",
-      "stato": "out",
-      "rientro": "N/D",
-      "descrizione": "Il montenegrino frenato ancora da un fastidio muscolare alla gamba, condizioni che restano valutare ma non ci sarà nel prossimo turno di campionato."
+      "rientro": "30/12",
+      "descrizione": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre."
     },
     "Taylor K.": {
       "squadra": "Lazio",
@@ -206,11 +194,17 @@
       "rientro": "01/11",
       "descrizione": "Il centrocampista il 25 novembre non ha terminato l'allenamento a causa di un edema muscolare alla gamba che lo ha poi escluso a Torino contro i granata. Da valutare, ma dovrebbe saltare il match di domenica contro l'Atalanta all'Olimpico e provare a tornare convocabile nel derby della 15a giornata di A."
     },
-    "Sutalo J.": {
+    "Marusic": {
       "squadra": "Lazio",
       "stato": "out",
-      "rientro": "30/12",
-      "descrizione": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre."
+      "rientro": "N/D",
+      "descrizione": "Il montenegrino frenato ancora da un fastidio muscolare alla gamba, condizioni che restano valutare ma non ci sarà nel prossimo turno di campionato."
+    },
+    "Tavares N.": {
+      "squadra": "Lazio",
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba. Recuperabile dalla metà di dicembre, proverà a esserci nel derby."
     },
     "Ilic": {
       "squadra": "Lecce",
@@ -230,29 +224,11 @@
       "rientro": "30/12",
       "descrizione": "il centrocampista ai box per una lesione di primo grado al bicipite femorale della coscia destra, recuperabile dalla fine di dicembre."
     },
-    "Chukwueze": {
-      "squadra": "Milan",
-      "stato": "out-lungo",
-      "rientro": "01/04",
-      "descrizione": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile."
-    },
-    "Loftus-Cheek": {
-      "squadra": "Milan",
-      "stato": "out",
-      "rientro": "30/11",
-      "descrizione": "il centrocampista non al meglio per una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre). Recuperabile dalla fine di novembre."
-    },
-    "Saelemaekers": {
-      "squadra": "Milan",
-      "stato": "out",
-      "rientro": "01/02",
-      "descrizione": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
-    },
-    "Bartesaghi": {
+    "Terracciano": {
       "squadra": "Milan",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "Il cursore di fascia dei rossoneri fuori causa lunedì scorso a Cagliari per una peritendinite alla gamba destra, da valutare in vista di domenica a San Siro contro il Parma nella 14a giornata."
+      "descrizione": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Parma. Condizioni da valutare nei prossimi allenamenti."
     },
     "Gabbia": {
       "squadra": "Milan",
@@ -260,11 +236,29 @@
       "rientro": "30/02",
       "descrizione": "il difensore KO l'11 ottobre contro il Sassuolo vittima di una lesione del flessore della coscia sinistra con parziale interessamento tendineo. Lo stop sarà lungo, anche con la terapia conservativa. Ipotesi rientro in campo da fine febbraio."
     },
-    "Terracciano": {
+    "Bartesaghi": {
       "squadra": "Milan",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Parma. Condizioni da valutare nei prossimi allenamenti."
+      "descrizione": "Il cursore di fascia dei rossoneri fuori causa lunedì scorso a Cagliari per una peritendinite alla gamba destra, da valutare in vista di domenica a San Siro contro il Parma nella 14a giornata."
+    },
+    "Saelemaekers": {
+      "squadra": "Milan",
+      "stato": "out",
+      "rientro": "01/02",
+      "descrizione": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
+    },
+    "Loftus-Cheek": {
+      "squadra": "Milan",
+      "stato": "out",
+      "rientro": "01/12",
+      "descrizione": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre). Recuperabile dall'inizio di dicembre, punta a tornare convocabile già per domenica in casa contro il Parma."
+    },
+    "Chukwueze": {
+      "squadra": "Milan",
+      "stato": "out-lungo",
+      "rientro": "01/04",
+      "descrizione": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile."
     },
     "Maye": {
       "squadra": "Monza",
@@ -284,17 +278,17 @@
       "rientro": "In settimana",
       "descrizione": "Il centrocampista alle prese con noie muscolari al polpaccio, da valutare in vista della 15a giornata di campionato."
     },
+    "Vergara": {
+      "squadra": "Napoli",
+      "stato": "out-lungo",
+      "rientro": "01/02",
+      "descrizione": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
+    },
     "Santos A.": {
       "squadra": "Napoli",
       "stato": "out",
       "rientro": "15/12",
       "descrizione": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro. Recuperabile dalla prima metà di dicembre."
-    },
-    "Lobotka": {
-      "squadra": "Napoli",
-      "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla metà di dicembre."
     },
     "Buongiorno": {
       "squadra": "Napoli",
@@ -302,11 +296,11 @@
       "rientro": "15/07",
       "descrizione": "il difensore operato nella seconda metà di luglio al menisco del ginocchio destro. Sta recuperando lentamente, ipotizziamo possa tornare arruolabile da fine dicembre."
     },
-    "Vergara": {
+    "Lobotka": {
       "squadra": "Napoli",
-      "stato": "out-lungo",
-      "rientro": "01/02",
-      "descrizione": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra. Recuperabile dalla metà di dicembre."
     },
     "Meret": {
       "squadra": "Napoli",
@@ -368,23 +362,23 @@
       "rientro": "01/04",
       "descrizione": "il difensore KO l'11 ottobre contro il Milan vittima di una lesione al crociato anteriore del ginocchio sinistro. Lungo stop, ipotesi rientro in campo da aprile."
     },
-    "Rodriguez R.": {
-      "squadra": "Torino",
-      "stato": "dubbio",
-      "rientro": "01/12",
-      "descrizione": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre. Da valutare per domenica a Genova."
-    },
     "Belghali": {
       "squadra": "Torino",
       "stato": "dubbio",
       "rientro": "In settimana",
       "descrizione": "il cursore di fascia granata condizionato da un'infiammazione al ginocchio e fuori causa sabato scorso contro la Lazio. Verso il forfait anche domenica a Genova, da valutarer in vista della 15a giornata di A."
     },
+    "Rodriguez R.": {
+      "squadra": "Torino",
+      "stato": "dubbio",
+      "rientro": "01/12",
+      "descrizione": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre. Da valutare per domenica a Genova."
+    },
     "Cacciamani": {
       "squadra": "Torino",
-      "stato": "out",
-      "rientro": "01/11",
-      "descrizione": "l'ala dei granata KO il 28 novembre contro la Lazio vittima di un guaio muscolare alla gamba che andrà valutato. Assente di certo domenica a Genova contro il Grifone."
+      "stato": "dubbio",
+      "rientro": "15/12",
+      "descrizione": "l'ala dei granata KO il 28 novembre contro la Lazio vittima di un'elongazione al bicipite femorale della coscia sinistra. Assente di certo domenica a Genova contro il Grifone, da valutare convocazione dalla metà di dicembre."
     },
     "Ismajli": {
       "squadra": "Torino",
@@ -397,6 +391,12 @@
       "stato": "dubbio",
       "rientro": "15/11",
       "descrizione": "Il difensore alle prese con un problema muscolare alla coscia destra dalla metà di novembre, condizioni da valutare ma sarà out nel prossimo turno di campionato."
+    },
+    "Piotrowski": {
+      "squadra": "Udinese",
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "il centrocampista non al meglio per un lieve affaticamento muscolare e recuperabile dalla seconda metà di dicembre."
     },
     "Davis K.": {
       "squadra": "Udinese",
