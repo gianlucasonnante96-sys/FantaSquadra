@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T07:19:43.177Z",
+  "aggiornato": "2026-12-04T17:43:42.988Z",
   "fonte": "fantacalcio.it",
   "giocatori": [
     {
@@ -4806,6 +4806,14 @@
       "nome": "Libra",
       "squadra": "BOL",
       "ruolo": "C",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 1,
+      "fvm": 1
+    },
+    {
+      "nome": "Skjellerup",
+      "squadra": "SAS",
+      "ruolo": "A",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 1,
       "fvm": 1

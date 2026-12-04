@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T07:19:29.635Z",
+  "aggiornato": "2026-12-04T17:43:29.354Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -24966,7 +24966,7 @@
           },
           {
             "nome": "Darmian",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -24996,12 +24996,12 @@
           },
           {
             "nome": "Miranda J.",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
             "nome": "Orsolini",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25010,8 +25010,8 @@
             "starter": true
           },
           {
-            "nome": "Odgaard",
-            "perc": 55,
+            "nome": "Piccoli",
+            "perc": 60,
             "starter": true
           },
           {
@@ -25070,7 +25070,7 @@
             "starter": false
           },
           {
-            "nome": "Piccoli",
+            "nome": "Odgaard",
             "perc": 60,
             "starter": false
           },
@@ -25101,13 +25101,13 @@
             "starter": true
           },
           {
-            "nome": "Hermoso",
-            "perc": 60,
+            "nome": "Balerdi",
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Molina N.",
-            "perc": 70,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25116,8 +25116,8 @@
             "starter": true
           },
           {
-            "nome": "Pisilli",
-            "perc": 55,
+            "nome": "De Roon",
+            "perc": 75,
             "starter": true
           },
           {
@@ -25127,17 +25127,17 @@
           },
           {
             "nome": "Dybala",
-            "perc": 70,
-            "starter": true
-          },
-          {
-            "nome": "Soulè",
             "perc": 90,
             "starter": true
           },
           {
+            "nome": "Soulè",
+            "perc": 55,
+            "starter": true
+          },
+          {
             "nome": "Malen",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25151,7 +25151,7 @@
             "starter": false
           },
           {
-            "nome": "Balerdi",
+            "nome": "Hermoso",
             "perc": 50,
             "starter": false
           },
@@ -25162,22 +25162,22 @@
           },
           {
             "nome": "Koulierakis",
-            "perc": 35,
+            "perc": 30,
             "starter": false
           },
           {
             "nome": "Ghilardi",
-            "perc": 50,
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Pisilli",
+            "perc": 60,
             "starter": false
           },
           {
             "nome": "Konè M.",
             "perc": 55,
-            "starter": false
-          },
-          {
-            "nome": "De Roon",
-            "perc": 60,
             "starter": false
           },
           {
@@ -25187,7 +25187,7 @@
           },
           {
             "nome": "Castro S.",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           }
         ]
@@ -25201,7 +25201,7 @@
         "giocatori": [
           {
             "nome": "Tornqvist",
-            "perc": 80,
+            "perc": 70,
             "starter": true
           },
           {
@@ -25256,7 +25256,7 @@
           },
           {
             "nome": "Thiam",
-            "perc": 5,
+            "perc": 30,
             "starter": false
           },
           {
@@ -25271,7 +25271,7 @@
           },
           {
             "nome": "Lucchesi",
-            "perc": 55,
+            "perc": 50,
             "starter": false
           },
           {
@@ -25282,6 +25282,11 @@
           {
             "nome": "Ziolkowski",
             "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Maye",
+            "perc": 20,
             "starter": false
           },
           {
@@ -25296,7 +25301,7 @@
           },
           {
             "nome": "Tourè I.",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -25305,18 +25310,13 @@
             "starter": false
           },
           {
+            "nome": "Folorunsho",
+            "perc": 55,
+            "starter": false
+          },
+          {
             "nome": "Colpani",
             "perc": 30,
-            "starter": false
-          },
-          {
-            "nome": "Ciurria",
-            "perc": 10,
-            "starter": false
-          },
-          {
-            "nome": "Forson O.",
-            "perc": 15,
             "starter": false
           },
           {
@@ -25337,12 +25337,12 @@
         "giocatori": [
           {
             "nome": "Butez",
-            "perc": 70,
+            "perc": 75,
             "starter": true
           },
           {
             "nome": "Couto",
-            "perc": 80,
+            "perc": 70,
             "starter": true
           },
           {
@@ -25362,7 +25362,7 @@
           },
           {
             "nome": "Perrone",
-            "perc": 90,
+            "perc": 65,
             "starter": true
           },
           {
@@ -25372,7 +25372,7 @@
           },
           {
             "nome": "Liberali",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25382,7 +25382,7 @@
           },
           {
             "nome": "Baturina",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -25392,7 +25392,7 @@
           },
           {
             "nome": "Sanchez Ro.",
-            "perc": 30,
+            "perc": 25,
             "starter": false
           },
           {
@@ -25437,7 +25437,7 @@
           },
           {
             "nome": "Caqueret",
-            "perc": 40,
+            "perc": 50,
             "starter": false
           },
           {
@@ -25452,7 +25452,7 @@
           },
           {
             "nome": "Diao",
-            "perc": 55,
+            "perc": 60,
             "starter": false
           }
         ]
@@ -25511,7 +25511,7 @@
           },
           {
             "nome": "Zerbin",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
@@ -25597,57 +25597,57 @@
         "giocatori": [
           {
             "nome": "Provedel",
-            "perc": 80,
+            "perc": 90,
             "starter": true
           },
           {
             "nome": "Pavard",
-            "perc": 75,
+            "perc": 85,
             "starter": true
           },
           {
-            "nome": "Bisseck",
+            "nome": "Akanji",
             "perc": 55,
             "starter": true
           },
           {
             "nome": "Carlos Augusto",
-            "perc": 75,
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Spence",
-            "perc": 75,
+            "perc": 85,
             "starter": true
           },
           {
-            "nome": "Sucic P.",
+            "nome": "Barella",
             "perc": 60,
             "starter": true
           },
           {
             "nome": "Zielinski",
-            "perc": 75,
+            "perc": 85,
             "starter": true
           },
           {
-            "nome": "Mkhitaryan",
-            "perc": 80,
+            "nome": "Sucic P.",
+            "perc": 70,
             "starter": true
           },
           {
             "nome": "Dimarco",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
-            "nome": "Esposito F.P.",
+            "nome": "Thuram",
             "perc": 55,
             "starter": true
           },
           {
             "nome": "Martinez L.",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -25666,17 +25666,12 @@
             "starter": false
           },
           {
-            "nome": "Akanji",
-            "perc": 55,
-            "starter": false
-          },
-          {
             "nome": "Diouf",
             "perc": 60,
             "starter": false
           },
           {
-            "nome": "Barella",
+            "nome": "Mkhitaryan",
             "perc": 60,
             "starter": false
           },
@@ -25701,7 +25696,7 @@
             "starter": false
           },
           {
-            "nome": "Thuram",
+            "nome": "Esposito F.P.",
             "perc": 60,
             "starter": false
           },
@@ -25725,8 +25720,13 @@
             "starter": true
           },
           {
+            "nome": "Di Lorenzo",
+            "perc": 55,
+            "starter": true
+          },
+          {
             "nome": "Beukema",
-            "perc": 70,
+            "perc": 55,
             "starter": true
           },
           {
@@ -25735,18 +25735,13 @@
             "starter": true
           },
           {
-            "nome": "Marin R.",
-            "perc": 60,
-            "starter": true
-          },
-          {
             "nome": "Spinazzola",
-            "perc": 60,
+            "perc": 80,
             "starter": true
           },
           {
-            "nome": "Zambo Anguissa",
-            "perc": 60,
+            "nome": "Politano",
+            "perc": 65,
             "starter": true
           },
           {
@@ -25760,8 +25755,8 @@
             "starter": true
           },
           {
-            "nome": "Politano",
-            "perc": 80,
+            "nome": "Lang",
+            "perc": 85,
             "starter": true
           },
           {
@@ -25770,8 +25765,8 @@
             "starter": true
           },
           {
-            "nome": "Lang",
-            "perc": 80,
+            "nome": "Lucca",
+            "perc": 55,
             "starter": true
           },
           {
@@ -25780,13 +25775,13 @@
             "starter": false
           },
           {
-            "nome": "Di Lorenzo",
-            "perc": 60,
+            "nome": "Marin R.",
+            "perc": 40,
             "starter": false
           },
           {
             "nome": "Marianucci",
-            "perc": 30,
+            "perc": 40,
             "starter": false
           },
           {
@@ -25801,12 +25796,12 @@
           },
           {
             "nome": "Favasuli",
-            "perc": 55,
+            "perc": 60,
             "starter": false
           },
           {
-            "nome": "De Bruyne",
-            "perc": 50,
+            "nome": "Zambo Anguissa",
+            "perc": 55,
             "starter": false
           },
           {
@@ -25816,11 +25811,6 @@
           },
           {
             "nome": "Giovane",
-            "perc": 40,
-            "starter": false
-          },
-          {
-            "nome": "Lucca",
             "perc": 55,
             "starter": false
           }
@@ -25837,17 +25827,17 @@
           },
           {
             "nome": "Dembelè A.",
-            "perc": 60,
+            "perc": 90,
             "starter": true
           },
           {
             "nome": "Siebert",
-            "perc": 60,
+            "perc": 90,
             "starter": true
           },
           {
             "nome": "Gaspar K.",
-            "perc": 80,
+            "perc": 90,
             "starter": true
           },
           {
@@ -25901,13 +25891,8 @@
             "starter": false
           },
           {
-            "nome": "Tiago Gabriel",
-            "perc": 50,
-            "starter": false
-          },
-          {
             "nome": "Jean",
-            "perc": 40,
+            "perc": 50,
             "starter": false
           },
           {
@@ -25921,18 +25906,13 @@
             "starter": false
           },
           {
-            "nome": "Gandelman",
-            "perc": 20,
-            "starter": false
-          },
-          {
             "nome": "Fofana Sa.",
             "perc": 25,
             "starter": false
           },
           {
             "nome": "Fatah",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           },
           {
@@ -25966,7 +25946,7 @@
           },
           {
             "nome": "Otoa",
-            "perc": 85,
+            "perc": 75,
             "starter": true
           },
           {
@@ -25981,7 +25961,7 @@
           },
           {
             "nome": "Frendrup",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -26057,6 +26037,11 @@
           {
             "nome": "Amorim",
             "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Baldanzi",
+            "perc": 15,
             "starter": false
           },
           {
@@ -26152,7 +26137,7 @@
           },
           {
             "nome": "Patterson",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -26187,17 +26172,17 @@
           },
           {
             "nome": "Pellegri",
-            "perc": 30,
+            "perc": 25,
             "starter": false
           },
           {
             "nome": "Kulenovic",
-            "perc": 60,
+            "perc": 40,
             "starter": false
           },
           {
             "nome": "Zapata D.",
-            "perc": 40,
+            "perc": 60,
             "starter": false
           }
         ]
@@ -26231,7 +26216,7 @@
           },
           {
             "nome": "Pedraza",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -26307,6 +26292,11 @@
           {
             "nome": "Cancellieri",
             "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Taylor K.",
+            "perc": 15,
             "starter": false
           },
           {
@@ -26481,7 +26471,7 @@
           },
           {
             "nome": "Koopmeiners",
-            "perc": 55,
+            "perc": 70,
             "starter": true
           },
           {
@@ -26512,11 +26502,6 @@
           {
             "nome": "Pinsoglio",
             "perc": 1,
-            "starter": false
-          },
-          {
-            "nome": "Cabal",
-            "perc": 30,
             "starter": false
           },
           {
@@ -26576,13 +26561,13 @@
             "starter": true
           },
           {
-            "nome": "Abankwah",
-            "perc": 60,
+            "nome": "Palma",
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Kabasele",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -26591,8 +26576,8 @@
             "starter": true
           },
           {
-            "nome": "Vojvoda",
-            "perc": 55,
+            "nome": "Abankwah",
+            "perc": 60,
             "starter": true
           },
           {
@@ -26637,27 +26622,22 @@
           },
           {
             "nome": "Alaba",
-            "perc": 55,
+            "perc": 50,
             "starter": false
           },
           {
-            "nome": "Palma",
-            "perc": 35,
-            "starter": false
-          },
-          {
-            "nome": "Ebosse",
-            "perc": 15,
-            "starter": false
-          },
-          {
-            "nome": "Zanoli",
+            "nome": "Vojvoda",
             "perc": 60,
             "starter": false
           },
           {
+            "nome": "Ebosse",
+            "perc": 25,
+            "starter": false
+          },
+          {
             "nome": "Arizala",
-            "perc": 40,
+            "perc": 35,
             "starter": false
           },
           {
@@ -26672,12 +26652,12 @@
           },
           {
             "nome": "Miller L.",
-            "perc": 35,
+            "perc": 50,
             "starter": false
           },
           {
             "nome": "Unai Gomez",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -26716,7 +26696,7 @@
           },
           {
             "nome": "Pavlovic",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -26731,7 +26711,7 @@
           },
           {
             "nome": "Modric",
-            "perc": 55,
+            "perc": 70,
             "starter": true
           },
           {
@@ -26771,7 +26751,7 @@
           },
           {
             "nome": "Tomori",
-            "perc": 50,
+            "perc": 40,
             "starter": false
           },
           {
@@ -26781,7 +26761,7 @@
           },
           {
             "nome": "Bartesaghi",
-            "perc": 40,
+            "perc": 50,
             "starter": false
           },
           {
@@ -27271,7 +27251,7 @@
           },
           {
             "nome": "Valdepenas",
-            "perc": 55,
+            "perc": 50,
             "starter": false
           },
           {
@@ -27281,7 +27261,7 @@
           },
           {
             "nome": "Brescianini",
-            "perc": 60,
+            "perc": 50,
             "starter": false
           },
           {
@@ -27291,7 +27271,7 @@
           },
           {
             "nome": "Oulai",
-            "perc": 40,
+            "perc": 60,
             "starter": false
           },
           {

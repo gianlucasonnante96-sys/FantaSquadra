@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T07:19:58.014Z",
+  "aggiornato": "2026-12-04T17:43:57.446Z",
   "fonte": "fantacalcio.it",
   "statistiche": {
     "Malen": {
@@ -4219,6 +4219,13 @@
     "Pompei": {
       "ruolo": "P",
       "squadra": "ATA",
+      "mediaVoto": 0,
+      "fantamedia": 0,
+      "partiteGiocate": 0
+    },
+    "Skjellerup": {
+      "ruolo": "A",
+      "squadra": "SAS",
       "mediaVoto": 0,
       "fantamedia": 0,
       "partiteGiocate": 0
