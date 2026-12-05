@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-04T17:44:02.810Z",
+  "aggiornato": "2026-12-05T01:34:47.575Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -17,15 +17,15 @@
     },
     "Roma": {
       "punti": 33,
-      "g": 13,
+      "g": 14,
       "gf": 40,
-      "gs": 11,
+      "gs": 12,
       "forma": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "L"
       ]
     },
     "Inter": {
@@ -80,6 +80,19 @@
         "W"
       ]
     },
+    "Bologna": {
+      "punti": 22,
+      "g": 14,
+      "gf": 18,
+      "gs": 15,
+      "forma": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ]
+    },
     "Juventus": {
       "punti": 21,
       "g": 13,
@@ -103,19 +116,6 @@
         "L",
         "D",
         "W",
-        "D"
-      ]
-    },
-    "Bologna": {
-      "punti": 19,
-      "g": 13,
-      "gf": 17,
-      "gs": 15,
-      "forma": [
-        "W",
-        "W",
-        "W",
-        "D",
         "D"
       ]
     },
