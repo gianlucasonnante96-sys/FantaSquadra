@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T16:07:28.932Z",
+  "aggiornato": "2026-12-05T22:56:25.966Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -29,16 +29,16 @@
       ]
     },
     "Inter": {
-      "punti": 32,
-      "g": 13,
-      "gf": 36,
-      "gs": 17,
+      "punti": 33,
+      "g": 14,
+      "gf": 40,
+      "gs": 21,
       "forma": [
-        "W",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     "Milan": {
@@ -68,16 +68,16 @@
       ]
     },
     "Frosinone": {
-      "punti": 23,
-      "g": 13,
-      "gf": 28,
-      "gs": 20,
+      "punti": 24,
+      "g": 14,
+      "gf": 32,
+      "gs": 24,
       "forma": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "W"
+        "D"
       ]
     },
     "Bologna": {
@@ -108,15 +108,15 @@
     },
     "Napoli": {
       "punti": 19,
-      "g": 13,
+      "g": 14,
       "gf": 19,
-      "gs": 14,
+      "gs": 15,
       "forma": [
-        "W",
         "L",
         "D",
         "W",
-        "D"
+        "D",
+        "L"
       ]
     },
     "Atalanta": {
@@ -185,16 +185,16 @@
       ]
     },
     "Lecce": {
-      "punti": 10,
-      "g": 13,
-      "gf": 13,
+      "punti": 13,
+      "g": 14,
+      "gf": 14,
       "gs": 27,
       "forma": [
         "L",
-        "L",
         "D",
         "L",
-        "L"
+        "L",
+        "W"
       ]
     },
     "Fiorentina": {
