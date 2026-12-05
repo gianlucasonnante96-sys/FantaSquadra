@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T01:34:47.575Z",
+  "aggiornato": "2026-12-05T16:07:28.932Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -56,15 +56,15 @@
     },
     "Como": {
       "punti": 29,
-      "g": 13,
+      "g": 14,
       "gf": 23,
-      "gs": 10,
+      "gs": 12,
       "forma": [
-        "W",
         "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     "Frosinone": {
@@ -172,16 +172,16 @@
       ]
     },
     "Monza": {
-      "punti": 10,
-      "g": 13,
-      "gf": 20,
+      "punti": 13,
+      "g": 14,
+      "gf": 22,
       "gs": 29,
       "forma": [
         "L",
         "L",
-        "L",
         "W",
-        "L"
+        "L",
+        "W"
       ]
     },
     "Lecce": {

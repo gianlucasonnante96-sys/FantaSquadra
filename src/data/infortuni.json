@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T01:34:53.471Z",
+  "aggiornato": "2026-12-05T16:07:34.349Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -56,12 +56,6 @@
       "rientro": "In settimana",
       "descrizione": "il centrocampista frenato da noie fisiche, da valutare in vista di lunedì nella 14a di campionato contro la Fiorentina."
     },
-    "Kofler": {
-      "squadra": "Cagliari",
-      "stato": "dubbio",
-      "rientro": "01/11",
-      "descrizione": "il difensore si è fermato il 30 novembre contro il Milan a causa di unnsovraccarico post-traumatico al ginocchio destro. Assente di certo lunedì a Firenze, da valutare in vista della 15a giornata di campionato."
-    },
     "Mina": {
       "squadra": "Cagliari",
       "stato": "out",
@@ -102,7 +96,7 @@
       "squadra": "Fiorentina",
       "stato": "out",
       "rientro": "15/12",
-      "descrizione": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla prima metà di dicembre."
+      "descrizione": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla seconda metà di dicembre."
     },
     "Kvernadze": {
       "squadra": "Frosinone",
@@ -188,11 +182,17 @@
       "rientro": "30/12",
       "descrizione": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre."
     },
+    "Taylor K.": {
+      "squadra": "Lazio",
+      "stato": "out",
+      "rientro": "01/11",
+      "descrizione": "Il centrocampista il 25 novembre non ha terminato l'allenamento a causa di un edema muscolare alla gamba che lo ha poi escluso contro Torino e anche Atalanta. Recuperabile nel derby della 15a giornata di campionato."
+    },
     "Tavares N.": {
       "squadra": "Lazio",
       "stato": "out",
       "rientro": "15/12",
-      "descrizione": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba. Recuperabile dalla prima metà di dicembre, sta provando a recuperare in extremis per domenica contro l’Atalanta."
+      "descrizione": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba. Recuperabile dalla prima metà di dicembre, ci sarà nel derby della 15a."
     },
     "Gandelman": {
       "squadra": "Lecce",
@@ -235,6 +235,12 @@
       "stato": "out",
       "rientro": "30/02",
       "descrizione": "il difensore KO l'11 ottobre contro il Sassuolo vittima di una lesione del flessore della coscia sinistra con parziale interessamento tendineo. Lo stop sarà lungo, anche con la terapia conservativa. Ipotesi rientro in campo da fine febbraio."
+    },
+    "Gila": {
+      "squadra": "Milan",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore frenato nella rifinitura di sabato per un'infiammazione al tendine rotuleo del ginocchio. Condizioni da valutare, di certo assente domenica sera contro il Parma al Meazza."
     },
     "Saelemaekers": {
       "squadra": "Milan",
@@ -384,7 +390,7 @@
       "squadra": "Udinese",
       "stato": "out",
       "rientro": "01/01",
-      "descrizione": "l'attaccante sta curando una lesione al bicipite femorale destro, ipotizziamo un rientro tra i convocati dall'inizio di gennaio."
+      "descrizione": "l'attaccante sta curando una lesione al bicipite femorale destro, ipotizziamo un rientro tra i convocati da gennaio (si teme verso la fine del mese)."
     },
     "Gueye": {
       "squadra": "Udinese",
