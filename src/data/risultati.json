@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T22:58:21.663Z",
+  "aggiornato": "2026-12-06T16:11:57.653Z",
   "fonte": "fantacalcio.it",
   "giornate": {
     "1": [
@@ -806,6 +806,68 @@
         "trasferta": "Milan",
         "golCasa": 0,
         "golTrasferta": 1
+      }
+    ],
+    "14": [
+      {
+        "casa": "Bologna",
+        "trasferta": "Roma",
+        "golCasa": 1,
+        "golTrasferta": 0
+      },
+      {
+        "casa": "Monza",
+        "trasferta": "Como",
+        "golCasa": 2,
+        "golTrasferta": 0
+      },
+      {
+        "casa": "Frosinone",
+        "trasferta": "Inter",
+        "golCasa": 4,
+        "golTrasferta": 4
+      },
+      {
+        "casa": "Napoli",
+        "trasferta": "Lecce",
+        "golCasa": 0,
+        "golTrasferta": 1
+      },
+      {
+        "casa": "Genoa",
+        "trasferta": "Torino",
+        "golCasa": 2,
+        "golTrasferta": 2
+      },
+      {
+        "casa": "Lazio",
+        "trasferta": "Atalanta",
+        "golCasa": 2,
+        "golTrasferta": 2
+      },
+      {
+        "casa": "Juventus",
+        "trasferta": "Udinese",
+        "golCasa": 0,
+        "golTrasferta": 0
+      },
+      {
+        "casa": "Milan",
+        "trasferta": "Parma",
+        "golCasa": 0,
+        "golTrasferta": 0
+      },
+      {
+        "casa": "Venezia",
+        "trasferta": "Sassuolo",
+        "golCasa": 0,
+        "golTrasferta": 0
+      },
+      {
+        "casa": "Fiorentina",
+        "trasferta": "Cagliari",
+        "golCasa": 0,
+        "golTrasferta": 0
       }
     ]
   }

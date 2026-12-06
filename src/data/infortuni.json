@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-05T22:56:31.282Z",
+  "aggiornato": "2026-12-06T16:10:06.305Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -55,6 +55,12 @@
       "stato": "dubbio",
       "rientro": "In settimana",
       "descrizione": "il centrocampista frenato da noie fisiche, da valutare in vista di lunedì nella 14a di campionato contro la Fiorentina."
+    },
+    "Kofler": {
+      "squadra": "Cagliari",
+      "stato": "out",
+      "rientro": "01/11",
+      "descrizione": "il difensore si è fermato il 30 novembre contro il Milan a causa di unnsovraccarico post-traumatico al ginocchio destro. Da sabato lavoro parziale col gruppo, convocabile nella 15a giornata di campionato."
     },
     "Mina": {
       "squadra": "Cagliari",
@@ -352,21 +358,15 @@
     },
     "Rodriguez R.": {
       "squadra": "Torino",
-      "stato": "dubbio",
-      "rientro": "01/12",
-      "descrizione": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre. Da valutare per domenica a Genova."
+      "stato": "out",
+      "rientro": "15/12",
+      "descrizione": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dalla metà di dicembre."
     },
     "Cacciamani": {
       "squadra": "Torino",
       "stato": "dubbio",
       "rientro": "15/12",
       "descrizione": "l'ala dei granata KO il 28 novembre contro la Lazio vittima di un'elongazione al bicipite femorale della coscia sinistra. Assente di certo domenica a Genova contro il Grifone, da valutare convocazione dalla metà di dicembre."
-    },
-    "Ismajli": {
-      "squadra": "Torino",
-      "stato": "out",
-      "rientro": "15/12",
-      "descrizione": "il difensore ai box per una distrazione di basso grado agli adduttori della coscia sinistra, tentativo di rientro dalla seconda metà di dicembre."
     },
     "Bertola": {
       "squadra": "Udinese",

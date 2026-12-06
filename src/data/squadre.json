@@ -1,18 +1,18 @@
 {
-  "aggiornato": "2026-12-05T22:56:25.966Z",
+  "aggiornato": "2026-12-06T16:10:00.609Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
-      "punti": 35,
-      "g": 13,
-      "gf": 30,
-      "gs": 10,
+      "punti": 36,
+      "g": 14,
+      "gf": 32,
+      "gs": 12,
       "forma": [
-        "W",
         "W",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ]
     },
     "Roma": {
@@ -120,29 +120,29 @@
       ]
     },
     "Atalanta": {
-      "punti": 18,
-      "g": 13,
-      "gf": 23,
-      "gs": 25,
+      "punti": 19,
+      "g": 14,
+      "gf": 25,
+      "gs": 27,
       "forma": [
-        "D",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     "Genoa": {
-      "punti": 16,
-      "g": 13,
-      "gf": 13,
-      "gs": 20,
+      "punti": 17,
+      "g": 14,
+      "gf": 15,
+      "gs": 22,
       "forma": [
-        "W",
         "W",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ]
     },
     "Cagliari": {
@@ -159,16 +159,16 @@
       ]
     },
     "Torino": {
-      "punti": 14,
-      "g": 13,
-      "gf": 16,
-      "gs": 20,
+      "punti": 15,
+      "g": 14,
+      "gf": 18,
+      "gs": 22,
       "forma": [
-        "L",
         "L",
         "D",
         "L",
-        "L"
+        "L",
+        "D"
       ]
     },
     "Monza": {
