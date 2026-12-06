@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T16:10:00.609Z",
+  "aggiornato": "2026-12-06T23:05:47.088Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -42,12 +42,12 @@
       ]
     },
     "Milan": {
-      "punti": 30,
-      "g": 13,
-      "gf": 29,
+      "punti": 33,
+      "g": 14,
+      "gf": 30,
       "gs": 14,
       "forma": [
-        "L",
+        "W",
         "W",
         "W",
         "W",
@@ -80,6 +80,19 @@
         "D"
       ]
     },
+    "Juventus": {
+      "punti": 24,
+      "g": 14,
+      "gf": 23,
+      "gs": 15,
+      "forma": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ]
+    },
     "Bologna": {
       "punti": 22,
       "g": 14,
@@ -91,19 +104,6 @@
         "D",
         "D",
         "W"
-      ]
-    },
-    "Juventus": {
-      "punti": 21,
-      "g": 13,
-      "gf": 19,
-      "gs": 15,
-      "forma": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "L"
       ]
     },
     "Napoli": {
@@ -210,19 +210,6 @@
         "L"
       ]
     },
-    "Udinese": {
-      "punti": 9,
-      "g": 13,
-      "gf": 14,
-      "gs": 26,
-      "forma": [
-        "D",
-        "L",
-        "L",
-        "D",
-        "W"
-      ]
-    },
     "Sassuolo": {
       "punti": 9,
       "g": 13,
@@ -236,14 +223,27 @@
         "D"
       ]
     },
-    "Parma": {
-      "punti": 8,
-      "g": 13,
-      "gf": 10,
-      "gs": 25,
+    "Udinese": {
+      "punti": 9,
+      "g": 14,
+      "gf": 14,
+      "gs": 30,
       "forma": [
+        "L",
+        "L",
         "D",
         "W",
+        "L"
+      ]
+    },
+    "Parma": {
+      "punti": 8,
+      "g": 14,
+      "gf": 10,
+      "gs": 26,
+      "forma": [
+        "W",
+        "L",
         "L",
         "L",
         "L"

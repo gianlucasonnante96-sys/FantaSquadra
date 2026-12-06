@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T16:09:26.744Z",
+  "aggiornato": "2026-12-06T23:05:13.281Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -26666,57 +26666,57 @@
         "giocatori": [
           {
             "nome": "Maignan",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Tomori",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "De Winter",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Diawara S.",
-            "perc": 60,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Moreira",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Musah",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Modric",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Bartesaghi",
-            "perc": 55,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Rabiot",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Pulisic",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ramos G.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -26772,57 +26772,57 @@
         "giocatori": [
           {
             "nome": "Daffara",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Delprato",
-            "perc": 90,
+            "nome": "Diego Carlos",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Troilo",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ndiaye",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Cremaschi",
-            "perc": 75,
-            "starter": true
-          },
-          {
-            "nome": "Fabbian",
-            "perc": 80,
+            "nome": "Delprato",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Keita M.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Bernabè",
-            "perc": 55,
+            "nome": "Nicolussi Caviglia",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Ordonez C.",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Valeri",
-            "perc": 60,
-            "starter": true
-          },
-          {
-            "nome": "Tourè E.",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Elphege",
-            "perc": 60,
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Lontani",
+            "perc": 100,
             "starter": true
           },
           {
@@ -26841,28 +26841,28 @@
             "starter": false
           },
           {
-            "nome": "Diego Carlos",
-            "perc": 40,
-            "starter": false
-          },
-          {
             "nome": "Drobnic",
             "perc": 30,
             "starter": false
           },
           {
-            "nome": "Nicolussi Caviglia",
+            "nome": "Fabbian",
             "perc": 60,
-            "starter": false
-          },
-          {
-            "nome": "Ordonez C.",
-            "perc": 30,
             "starter": false
           },
           {
             "nome": "Konate A.",
             "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Cremaschi",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Bernabè",
+            "perc": 55,
             "starter": false
           },
           {
@@ -26881,6 +26881,11 @@
             "starter": false
           },
           {
+            "nome": "Tourè E.",
+            "perc": 60,
+            "starter": false
+          },
+          {
             "nome": "Frigan",
             "perc": 60,
             "starter": false
@@ -26888,11 +26893,6 @@
           {
             "nome": "Romero D.",
             "perc": 35,
-            "starter": false
-          },
-          {
-            "nome": "Lontani",
-            "perc": 60,
             "starter": false
           }
         ]
@@ -26965,11 +26965,6 @@
             "starter": false
           },
           {
-            "nome": "Grandi",
-            "perc": 1,
-            "starter": false
-          },
-          {
             "nome": "Schingtienne",
             "perc": 35,
             "starter": false
@@ -26992,6 +26987,11 @@
           {
             "nome": "Sagrado",
             "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Correia T.",
+            "perc": 25,
             "starter": false
           },
           {
@@ -27398,6 +27398,11 @@
           {
             "nome": "Trepy",
             "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Sugamele",
+            "perc": 15,
             "starter": false
           },
           {
