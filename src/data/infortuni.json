@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-06T23:05:52.651Z",
+  "aggiornato": "2026-12-07T20:32:14.322Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -116,17 +116,17 @@
       "rientro": "15/12",
       "descrizione": "l'attaccante alle prese con un guaio muscolare al bicipite femorale destro, non ci sarà sabato contro l'Inter. Tempi di recupero da valutare, ma punta a tornare convocabile dalla metà di dicembre."
     },
-    "Ostigard": {
-      "squadra": "Genoa",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "Il difensore alle prese con un problema fisico, non ci sarà neppure nel prossimo turno di campionato. Tempi di recupero da valutare, ma ipotizziamo un suo rientro solamente dalla sosta natalizia."
-    },
     "Colombo": {
       "squadra": "Genoa",
       "stato": "out-lungo",
       "rientro": "01/11",
       "descrizione": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro. Operato il 3 dicembre a Lione, il suo campionato si è chiuso anzitempo."
+    },
+    "Ostigard": {
+      "squadra": "Genoa",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore alle prese con un problema fisico, non ci sarà neppure nel prossimo turno di campionato. Tempi di recupero da valutare, ma ipotizziamo un suo rientro solamente dalla sosta natalizia."
     },
     "Bastoni": {
       "squadra": "Inter",
@@ -146,11 +146,11 @@
       "rientro": "15/12",
       "descrizione": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre."
     },
-    "Cabal": {
+    "Locatelli": {
       "squadra": "Juventus",
       "stato": "out-lungo",
-      "rientro": "01/12",
-      "descrizione": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore. Assente in campionato domenica contro l'Udinese, verrà operato nei prossimi giorni e verranno poi valutati i tempi di recupero."
+      "rientro": "01/02",
+      "descrizione": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
     },
     "Grabara": {
       "squadra": "Juventus",
@@ -170,11 +170,11 @@
       "rientro": "15/01",
       "descrizione": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, ipotizziamo un rientro da metà gennaio."
     },
-    "Locatelli": {
+    "Cabal": {
       "squadra": "Juventus",
       "stato": "out-lungo",
-      "rientro": "01/02",
-      "descrizione": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
+      "rientro": "01/12",
+      "descrizione": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore. Assente in campionato domenica contro l'Udinese, verrà operato nei prossimi giorni e verranno poi valutati i tempi di recupero."
     },
     "Tavares N.": {
       "squadra": "Lazio",
