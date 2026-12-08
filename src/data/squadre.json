@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-07T20:32:08.495Z",
+  "aggiornato": "2026-12-08T06:59:55.043Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -147,13 +147,13 @@
     },
     "Cagliari": {
       "punti": 16,
-      "g": 13,
-      "gf": 10,
-      "gs": 18,
+      "g": 14,
+      "gf": 11,
+      "gs": 21,
       "forma": [
         "L",
-        "L",
         "W",
+        "L",
         "L",
         "L"
       ]
@@ -197,6 +197,19 @@
         "W"
       ]
     },
+    "Fiorentina": {
+      "punti": 12,
+      "g": 14,
+      "gf": 20,
+      "gs": 30,
+      "forma": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "W"
+      ]
+    },
     "Venezia": {
       "punti": 10,
       "g": 14,
@@ -208,19 +221,6 @@
         "L",
         "D",
         "W"
-      ]
-    },
-    "Fiorentina": {
-      "punti": 9,
-      "g": 13,
-      "gf": 17,
-      "gs": 29,
-      "forma": [
-        "D",
-        "W",
-        "D",
-        "L",
-        "L"
       ]
     },
     "Sassuolo": {
