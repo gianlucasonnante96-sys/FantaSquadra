@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-09T05:20:28.967Z",
+  "aggiornato": "2026-12-09T22:05:27.246Z",
   "fonte": "fantacalcio.it",
   "statistiche": {
     "Adorante": {
@@ -1136,13 +1136,6 @@
       "fantamedia": 6.29,
       "partiteGiocate": 14
     },
-    "Berardi": {
-      "ruolo": "A",
-      "squadra": "SAS",
-      "mediaVoto": 5.83,
-      "fantamedia": 6.29,
-      "partiteGiocate": 12
-    },
     "Goncalves P.": {
       "ruolo": "C",
       "squadra": "FIO",
@@ -1205,6 +1198,13 @@
       "mediaVoto": 6,
       "fantamedia": 6.25,
       "partiteGiocate": 2
+    },
+    "Berardi": {
+      "ruolo": "A",
+      "squadra": "SAS",
+      "mediaVoto": 5.83,
+      "fantamedia": 6.25,
+      "partiteGiocate": 12
     },
     "Leysen F.": {
       "ruolo": "D",

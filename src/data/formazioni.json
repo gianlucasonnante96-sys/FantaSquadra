@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-09T05:20:00.676Z",
+  "aggiornato": "2026-12-09T22:04:58.744Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -28040,6 +28040,11 @@
             "starter": false
           },
           {
+            "nome": "Kaba",
+            "perc": 25,
+            "starter": false
+          },
+          {
             "nome": "Fatah",
             "perc": 60,
             "starter": false
@@ -28206,7 +28211,7 @@
           },
           {
             "nome": "Couto",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -28220,8 +28225,8 @@
             "starter": true
           },
           {
-            "nome": "Valle",
-            "perc": 60,
+            "nome": "Kaiki",
+            "perc": 75,
             "starter": true
           },
           {
@@ -28231,7 +28236,7 @@
           },
           {
             "nome": "Da Cunha",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -28241,22 +28246,22 @@
           },
           {
             "nome": "Paz N.",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
             "nome": "Baturina",
-            "perc": 80,
+            "perc": 90,
             "starter": true
           },
           {
             "nome": "Douvikas",
-            "perc": 85,
+            "perc": 90,
             "starter": true
           },
           {
             "nome": "Sanchez Ro.",
-            "perc": 5,
+            "perc": 30,
             "starter": false
           },
           {
@@ -28270,7 +28275,7 @@
             "starter": false
           },
           {
-            "nome": "Kaiki",
+            "nome": "Valle",
             "perc": 60,
             "starter": false
           },
@@ -28486,7 +28491,7 @@
           },
           {
             "nome": "Tavares N.",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
@@ -28501,7 +28506,7 @@
           },
           {
             "nome": "Taylor K.",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -29136,6 +29141,11 @@
             "starter": false
           },
           {
+            "nome": "Viery",
+            "perc": 30,
+            "starter": false
+          },
+          {
             "nome": "Njie",
             "perc": 60,
             "starter": false
@@ -29201,7 +29211,7 @@
           },
           {
             "nome": "Gilmour",
-            "perc": 90,
+            "perc": 60,
             "starter": true
           },
           {
@@ -29231,7 +29241,7 @@
           },
           {
             "nome": "Marin R.",
-            "perc": 40,
+            "perc": 35,
             "starter": false
           },
           {
@@ -29246,12 +29256,12 @@
           },
           {
             "nome": "Badiashile",
-            "perc": 35,
+            "perc": 40,
             "starter": false
           },
           {
             "nome": "Marianucci",
-            "perc": 35,
+            "perc": 25,
             "starter": false
           },
           {
@@ -29260,7 +29270,17 @@
             "starter": false
           },
           {
+            "nome": "Lobotka",
+            "perc": 50,
+            "starter": false
+          },
+          {
             "nome": "Giovane",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Santos A.",
             "perc": 55,
             "starter": false
           },
@@ -29292,7 +29312,7 @@
           },
           {
             "nome": "Pavlovic",
-            "perc": 60,
+            "perc": 70,
             "starter": true
           },
           {
