@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-10T23:46:21.832Z",
+  "aggiornato": "2026-12-12T00:12:21.823Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -68,16 +68,16 @@
       ]
     },
     "Frosinone": {
-      "punti": 24,
-      "g": 14,
-      "gf": 32,
-      "gs": 24,
+      "punti": 27,
+      "g": 15,
+      "gf": 35,
+      "gs": 26,
       "forma": [
-        "W",
         "L",
         "L",
         "W",
-        "D"
+        "D",
+        "W"
       ]
     },
     "Juventus": {
@@ -238,14 +238,14 @@
     },
     "Udinese": {
       "punti": 9,
-      "g": 14,
-      "gf": 14,
-      "gs": 30,
+      "g": 15,
+      "gf": 16,
+      "gs": 33,
       "forma": [
-        "L",
         "L",
         "D",
         "W",
+        "L",
         "L"
       ]
     },
