@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16T02:49:13.513Z",
+  "aggiornato": "2026-12-16T17:47:13.520Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -30052,7 +30052,7 @@
           },
           {
             "nome": "Zaccagni",
-            "perc": 90,
+            "perc": 75,
             "starter": true
           },
           {
@@ -30176,7 +30176,7 @@
           },
           {
             "nome": "N'Dri",
-            "perc": 80,
+            "perc": 60,
             "starter": true
           },
           {
@@ -30186,7 +30186,7 @@
           },
           {
             "nome": "Monteiro J.",
-            "perc": 80,
+            "perc": 60,
             "starter": true
           },
           {
@@ -30725,6 +30725,11 @@
             "starter": false
           },
           {
+            "nome": "Loftus-Cheek",
+            "perc": 30,
+            "starter": false
+          },
+          {
             "nome": "Camarda",
             "perc": 50,
             "starter": false
@@ -30886,7 +30891,7 @@
           },
           {
             "nome": "Ghilardi",
-            "perc": 65,
+            "perc": 60,
             "starter": true
           },
           {
@@ -31207,17 +31212,17 @@
           },
           {
             "nome": "Darmian",
-            "perc": 85,
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Casale",
-            "perc": 90,
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Theate",
-            "perc": 75,
+            "perc": 80,
             "starter": true
           },
           {
@@ -31242,7 +31247,7 @@
           },
           {
             "nome": "Bernardeschi",
-            "perc": 60,
+            "perc": 90,
             "starter": true
           },
           {
@@ -31298,11 +31303,6 @@
           {
             "nome": "Mbangula",
             "perc": 60,
-            "starter": false
-          },
-          {
-            "nome": "Orsolini",
-            "perc": 50,
             "starter": false
           },
           {
@@ -31821,13 +31821,13 @@
             "starter": false
           },
           {
-            "nome": "Colpani",
-            "perc": 25,
+            "nome": "Akinsanmiro",
+            "perc": 60,
             "starter": false
           },
           {
-            "nome": "Akinsanmiro",
-            "perc": 55,
+            "nome": "Colpani",
+            "perc": 25,
             "starter": false
           },
           {
@@ -31997,7 +31997,7 @@
           },
           {
             "nome": "Solet",
-            "perc": 90,
+            "perc": 80,
             "starter": true
           },
           {

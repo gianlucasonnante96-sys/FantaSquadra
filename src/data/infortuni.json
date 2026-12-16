@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16T02:49:54.602Z",
+  "aggiornato": "2026-12-16T17:47:52.602Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -31,6 +31,12 @@
       "stato": "dubbio",
       "rientro": "In settimana",
       "descrizione": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out nelle precedenti sette gare di campionato, forfait anche per domenica a Firenze. Da valutare rientro tra i convocati in vista della 17a giornata."
+    },
+    "Orsolini": {
+      "squadra": "Bologna",
+      "stato": "dubbio",
+      "rientro": "01/12",
+      "descrizione": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione alla schiena e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata."
     },
     "Ferguson": {
       "squadra": "Bologna",
@@ -211,12 +217,6 @@
       "stato": "out-lungo",
       "rientro": "01/04",
       "descrizione": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile."
-    },
-    "Loftus-Cheek": {
-      "squadra": "Milan",
-      "stato": "dubbio",
-      "rientro": "15/12",
-      "descrizione": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre). Recuperabile dalla seconda metà di dicembre, ma da valutare la convocazione già sabato contro il Como."
     },
     "Saelemaekers": {
       "squadra": "Milan",
