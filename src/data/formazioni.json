@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-16T17:47:13.520Z",
+  "aggiornato": "2026-12-17T00:45:09.453Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -30145,13 +30145,13 @@
             "starter": true
           },
           {
-            "nome": "Tiago Gabriel",
-            "perc": 80,
+            "nome": "Siebert",
+            "perc": 55,
             "starter": true
           },
           {
-            "nome": "Gaspar K.",
-            "perc": 55,
+            "nome": "Tiago Gabriel",
+            "perc": 80,
             "starter": true
           },
           {
@@ -30200,6 +30200,11 @@
             "starter": false
           },
           {
+            "nome": "Gaspar K.",
+            "perc": 55,
+            "starter": false
+          },
+          {
             "nome": "Dembelè A.",
             "perc": 60,
             "starter": false
@@ -30207,11 +30212,6 @@
           {
             "nome": "Ndaba",
             "perc": 35,
-            "starter": false
-          },
-          {
-            "nome": "Siebert",
-            "perc": 55,
             "starter": false
           },
           {
@@ -31106,12 +31106,12 @@
           },
           {
             "nome": "Jimenez A.",
-            "perc": 90,
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Dragusin",
-            "perc": 90,
+            "perc": 85,
             "starter": true
           },
           {
@@ -31121,7 +31121,7 @@
           },
           {
             "nome": "Joao Mario",
-            "perc": 80,
+            "perc": 90,
             "starter": true
           },
           {
@@ -31131,12 +31131,12 @@
           },
           {
             "nome": "Oulai",
-            "perc": 60,
+            "perc": 85,
             "starter": true
           },
           {
             "nome": "Brescianini",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -31146,7 +31146,7 @@
           },
           {
             "nome": "Atta",
-            "perc": 65,
+            "perc": 60,
             "starter": true
           },
           {
@@ -31166,32 +31166,32 @@
           },
           {
             "nome": "Dodò",
-            "perc": 55,
-            "starter": false
-          },
-          {
-            "nome": "Viery",
             "perc": 40,
             "starter": false
           },
           {
+            "nome": "Viery",
+            "perc": 50,
+            "starter": false
+          },
+          {
             "nome": "Fagioli",
-            "perc": 60,
+            "perc": 35,
             "starter": false
           },
           {
             "nome": "Njie",
-            "perc": 50,
+            "perc": 60,
             "starter": false
           },
           {
             "nome": "Goncalves P.",
-            "perc": 50,
+            "perc": 60,
             "starter": false
           },
           {
             "nome": "Gnonto",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -31416,7 +31416,7 @@
           },
           {
             "nome": "Cacciamani",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           },
           {
@@ -32242,7 +32242,7 @@
           },
           {
             "nome": "Di Lorenzo",
-            "perc": 90,
+            "perc": 80,
             "starter": true
           },
           {
@@ -32261,13 +32261,13 @@
             "starter": true
           },
           {
-            "nome": "Zambo Anguissa",
-            "perc": 70,
+            "nome": "Gilmour",
+            "perc": 85,
             "starter": true
           },
           {
-            "nome": "Gilmour",
-            "perc": 60,
+            "nome": "Lobotka",
+            "perc": 70,
             "starter": true
           },
           {
@@ -32297,7 +32297,7 @@
           },
           {
             "nome": "Marin R.",
-            "perc": 35,
+            "perc": 40,
             "starter": false
           },
           {
@@ -32312,7 +32312,7 @@
           },
           {
             "nome": "Marianucci",
-            "perc": 20,
+            "perc": 30,
             "starter": false
           },
           {
@@ -32321,13 +32321,8 @@
             "starter": false
           },
           {
-            "nome": "Lobotka",
-            "perc": 55,
-            "starter": false
-          },
-          {
-            "nome": "Giovane",
-            "perc": 40,
+            "nome": "Zambo Anguissa",
+            "perc": 20,
             "starter": false
           },
           {
@@ -32337,7 +32332,7 @@
           },
           {
             "nome": "Lucca",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           }
         ]
