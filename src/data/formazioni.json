@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-17T00:45:09.453Z",
+  "aggiornato": "2026-12-17T13:59:15.900Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -30022,7 +30022,7 @@
           },
           {
             "nome": "Tavares N.",
-            "perc": 80,
+            "perc": 60,
             "starter": true
           },
           {
@@ -30052,7 +30052,7 @@
           },
           {
             "nome": "Zaccagni",
-            "perc": 75,
+            "perc": 60,
             "starter": true
           },
           {
@@ -30082,12 +30082,12 @@
           },
           {
             "nome": "Pellegrini Lu.",
-            "perc": 25,
+            "perc": 40,
             "starter": false
           },
           {
             "nome": "Pedraza",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -30343,6 +30343,11 @@
           {
             "nome": "Luis Henrique",
             "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Diouf",
+            "perc": 30,
             "starter": false
           },
           {
@@ -31181,7 +31186,7 @@
           },
           {
             "nome": "Njie",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -31997,7 +32002,7 @@
           },
           {
             "nome": "Solet",
-            "perc": 80,
+            "perc": 65,
             "starter": true
           },
           {
@@ -32322,7 +32327,7 @@
           },
           {
             "nome": "Zambo Anguissa",
-            "perc": 20,
+            "perc": 50,
             "starter": false
           },
           {
