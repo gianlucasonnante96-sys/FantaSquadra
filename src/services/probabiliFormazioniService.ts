@@ -1,6 +1,7 @@
 // src/services/probabiliFormazioniService.ts
 import { Player } from '../types';
 import formazioniData from '../data/formazioni.json';
+import { nomeDaSigla } from '../utils/squadre';
 
 // === TIPI ===
 
@@ -50,22 +51,13 @@ function safeFullName(player: Player): string {
 
 // === SIGLE SQUADRE ===
 
-const SIGLA_TO_NOME: Record<string, string> = {
-  'ATA': 'Atalanta', 'BOL': 'Bologna', 'CAG': 'Cagliari', 'COM': 'Como',
-  'FIO': 'Fiorentina', 'FRO': 'Frosinone', 'GEN': 'Genoa', 'INT': 'Inter',
-  'JUV': 'Juventus', 'LAZ': 'Lazio', 'LEC': 'Lecce', 'MIL': 'Milan',
-  'MON': 'Monza', 'NAP': 'Napoli', 'PAR': 'Parma', 'ROM': 'Roma',
-  'SAS': 'Sassuolo', 'TOR': 'Torino', 'UDI': 'Udinese', 'VEN': 'Venezia',
-};
 
 function normalizzaTeam(team: string | undefined | null): string {
   const safe = safeLower(team);
   if (!safe) return '';
   
-  const upper = safe.toUpperCase();
-  if (SIGLA_TO_NOME[upper]) {
-    return SIGLA_TO_NOME[upper];
-  }
+  const daSigla = nomeDaSigla(safe);
+  if (daSigla) return daSigla;
   
   return safe.charAt(0).toUpperCase() + safe.slice(1);
 }

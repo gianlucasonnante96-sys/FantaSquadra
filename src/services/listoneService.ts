@@ -53,18 +53,12 @@ function safeString(valore: unknown): string {
   try { return String(valore); } catch { return ''; }
 }
 
-const SIGLA_TO_NOME: Record<string, string> = {
-  'ATA': 'Atalanta', 'BOL': 'Bologna', 'CAG': 'Cagliari', 'COM': 'Como',
-  'FIO': 'Fiorentina', 'FRO': 'Frosinone', 'GEN': 'Genoa', 'INT': 'Inter',
-  'JUV': 'Juventus', 'LAZ': 'Lazio', 'LEC': 'Lecce', 'MIL': 'Milan',
-  'MON': 'Monza', 'NAP': 'Napoli', 'PAR': 'Parma', 'ROM': 'Roma',
-  'SAS': 'Sassuolo', 'TOR': 'Torino', 'UDI': 'Udinese', 'VEN': 'Venezia',
-};
 
 function normalizzaTeam(team: string | undefined | null): string {
   const safe = safeString(team).trim().toUpperCase();
   if (!safe) return '';
-  if (SIGLA_TO_NOME[safe]) return SIGLA_TO_NOME[safe];
+  const daSigla = nomeDaSigla(safe);
+  if (daSigla) return daSigla;
   return safe.charAt(0).toUpperCase() + safe.slice(1).toLowerCase();
 }
 
@@ -301,6 +295,7 @@ export function exportToJSON(players: Player[]): string {
 // ============================================================
 
 import { getAvversario } from './calendarService';
+import { nomeDaSigla } from '../utils/squadre';
 
 export function updateAvversari(players: Player[], giornata: number): Player[] {
   if (!Array.isArray(players)) return [];

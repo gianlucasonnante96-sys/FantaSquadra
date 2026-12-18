@@ -11,7 +11,7 @@ dati presenti nel repository **prima** del fischio d'inizio.
 
 ```bash
 git fetch --depth=3000 origin main      # serve la storia dei commit
-npm i -g tsx                            # se non è già installato
+npm install                             # installa anche tsx
 node scripts/backtest/backtest.mjs                 # codice attuale (cartella src/)
 node scripts/backtest/backtest.mjs origin/main     # versione pubblicata, per confronto
 ```

@@ -10,7 +10,7 @@
 // Uso:
 //   node scripts/backtest/backtest.mjs [codice] [cartella-lavoro]
 //     codice: "attuale" (cartella src/ di lavoro, default) oppure un ref git, es. origin/main
-// Richiede: git fetch --depth=3000 origin main, e tsx (npm i -g tsx).
+// Richiede: git fetch --depth=3000 origin main e npm install (tsx è tra le devDependencies).
 
 import { execFileSync, execFile } from 'node:child_process';
 import { promisify } from 'node:util';
@@ -68,7 +68,10 @@ mkdirSync(cartellaCodice, { recursive: true });
 if (codice === 'attuale') {
   cpSync(join(repo, 'src'), join(cartellaCodice, 'src'), { recursive: true });
 } else {
-  execFileSync('sh', ['-c', `git archive ${codice} src | tar -x -C "${cartellaCodice}"`]);
+  // git archive + tar con percorso relativo: funziona anche su Windows
+  execFileSync('git', ['archive', '--format=tar', '-o', join(cartellaCodice, 'src.tar'), codice, 'src'], { cwd: repo });
+  execFileSync('tar', ['-xf', 'src.tar'], { cwd: cartellaCodice });
+  rmSync(join(cartellaCodice, 'src.tar'));
 }
 cpSync(join(repo, 'scripts/backtest/predici.ts'), join(cartellaCodice, 'predici.ts'));
 
@@ -90,7 +93,7 @@ async function prevedi(gruppo, indice) {
     if (contenuto) writeFileSync(join(dir, 'src/data', `${f}.json`), JSON.stringify(contenuto));
   }
   const out = join(dir, 'previsioni.json');
-  await execFileP('tsx', ['predici.ts', String(gruppo.giornata), gruppo.squadre.join(','), out], { cwd: dir });
+  await execFileP(process.execPath, ['--import', 'tsx', 'predici.ts', String(gruppo.giornata), gruppo.squadre.join(','), out], { cwd: dir });
   const previsioni = JSON.parse(readFileSync(out, 'utf8'));
   rmSync(dir, { recursive: true, force: true });
   return previsioni;

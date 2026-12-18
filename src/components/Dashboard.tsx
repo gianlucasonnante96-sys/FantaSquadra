@@ -6,6 +6,13 @@ import { getAvversario } from '../services/calendarService';
 import { calculateDifficulty } from '../services/apiService';
 import { determinaGiornataCorrente } from '../utils/giornataCorrente';
 import { cercaInfortunio, Infortunio } from '../utils/infortuni';
+import {
+  formazioneInTesto,
+  nomeBreve,
+  creaFormazioneSalvata,
+  cambiamentiDallaFormazioneSalvata,
+  FormazioneSalvata,
+} from '../utils/formazioneSalvata';
 
 const MEDIA_RUOLO: Record<string, number> = { P: 4.8, D: 6.0, C: 6.4, A: 6.9 };
 
@@ -17,6 +24,42 @@ interface DashboardProps {
 }
 
 const GIORNATA_KEY = 'fantaconsiglio_giornata';
+const SCELTE_KEY = 'fantaconsiglio_scelte';
+const SALVATA_KEY = 'fantaconsiglio_formazione_salvata';
+
+interface Scelte { bloccati: string[]; esclusi: string[] }
+
+function leggiJson<T>(key: string, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? (JSON.parse(raw) as T) : fallback;
+  } catch (e) {
+    return fallback;
+  }
+}
+
+const isInfortunato = (p: Player) => !!cercaInfortunio(p);
+
+async function copiaNegliAppunti(testo: string): Promise<boolean> {
+  try {
+    await navigator.clipboard.writeText(testo);
+    return true;
+  } catch (e) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = testo;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e2) {
+      return false;
+    }
+  }
+}
 
 function determinaGiornataIniziale(): number {
   try {
@@ -36,7 +79,13 @@ function determinaGiornataIniziale(): number {
 }
 
 export default function Dashboard({ roster, rules, onBack, onReset }: DashboardProps) {
-  const [selectedFormationIdx, setSelectedFormationIdx] = useState(0);
+  const [selectedModulo, setSelectedModulo] = useState<string | null>(null);
+  const [scelte, setScelte] = useState<Scelte>(() => {
+    const s = leggiJson<Scelte>(SCELTE_KEY, { bloccati: [], esclusi: [] });
+    return { bloccati: Array.isArray(s.bloccati) ? s.bloccati : [], esclusi: Array.isArray(s.esclusi) ? s.esclusi : [] };
+  });
+  const [salvata, setSalvata] = useState<FormazioneSalvata | null>(() => leggiJson<FormazioneSalvata | null>(SALVATA_KEY, null));
+  const [messaggioCopia, setMessaggioCopia] = useState<string | null>(null);
   const [showAllFormations, setShowAllFormations] = useState(false);
   const [giornata, setGiornata] = useState<number>(() => determinaGiornataIniziale());
   const [selectedPlayer, setSelectedPlayer] = useState<Player | null>(null);
@@ -60,6 +109,23 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
   useEffect(() => {
     try { localStorage.setItem(GIORNATA_KEY, String(giornata)); } catch (e) {}
   }, [giornata]);
+
+  useEffect(() => {
+    try { localStorage.setItem(SCELTE_KEY, JSON.stringify(scelte)); } catch (e) {}
+  }, [scelte]);
+
+  const toggleScelta = (tipo: keyof Scelte, id: string) => {
+    setScelte(prev => {
+      const altro: keyof Scelte = tipo === 'bloccati' ? 'esclusi' : 'bloccati';
+      const attivo = prev[tipo].includes(id);
+      return {
+        ...prev,
+        [tipo]: attivo ? prev[tipo].filter(x => x !== id) : [...prev[tipo], id],
+        // bloccato ed escluso si escludono a vicenda
+        [altro]: prev[altro].filter(x => x !== id),
+      } as Scelte;
+    });
+  };
 
   const rosterWithAvversari = useMemo(() => {
     if (!Array.isArray(roster)) return [];
@@ -87,12 +153,31 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
 
   const { formations, best } = useMemo(() => {
     try {
-      const result = optimizeFormation(filteredRoster, rules);
+      const result = optimizeFormation(filteredRoster, rules, scelte);
       return { formations: Array.isArray(result?.formations) ? result.formations : [], best: result?.best || null };
     } catch (e) { return { formations: [], best: null }; }
-  }, [filteredRoster, rules]);
+  }, [filteredRoster, rules, scelte]);
 
-  const currentFormation = formations[selectedFormationIdx] || best;
+  const currentFormation = formations.find(f => f.modulo === selectedModulo) || best;
+
+  const avvisiCambiamenti = useMemo(() => {
+    if (!salvata || salvata.giornata !== giornata) return [];
+    try {
+      return cambiamentiDallaFormazioneSalvata(salvata, filteredRoster, isInfortunato);
+    } catch (e) { return []; }
+  }, [salvata, giornata, filteredRoster]);
+
+  const giocatoriEsclusi = filteredRoster.filter(p => scelte.esclusi.includes(p.id));
+
+  const handleCopia = async () => {
+    if (!currentFormation) return;
+    const ok = await copiaNegliAppunti(formazioneInTesto(currentFormation, giornata));
+    const nuova = creaFormazioneSalvata(currentFormation, giornata, isInfortunato);
+    setSalvata(nuova);
+    try { localStorage.setItem(SALVATA_KEY, JSON.stringify(nuova)); } catch (e) {}
+    setMessaggioCopia(ok ? '✅ Formazione copiata! Ti avviserò se cambiano le probabili.' : '⚠️ Copia non riuscita: formazione comunque salvata.');
+    setTimeout(() => setMessaggioCopia(null), 3500);
+  };
 
   if (!currentFormation) {
     return (
@@ -201,6 +286,23 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
           </div>
         </div>
 
+        {avvisiCambiamenti.length > 0 && (
+          <div className="bg-amber-500/10 border border-amber-500/40 rounded-xl md:rounded-2xl p-3 md:p-4 mb-4 md:mb-6 animate-fadeIn">
+            <div className="flex items-start gap-2 md:gap-3">
+              <span className="text-xl md:text-2xl">🔔</span>
+              <div className="min-w-0 flex-1">
+                <h3 className="text-amber-300 font-bold mb-1 text-xs md:text-sm tracking-wide uppercase">
+                  Cambiamenti dalla formazione che hai copiato ({salvata?.modulo})
+                </h3>
+                <ul className="text-slate-200 text-xs md:text-sm space-y-0.5">
+                  {avvisiCambiamenti.map(a => <li key={a}>• {a}</li>)}
+                </ul>
+                <p className="text-slate-400 text-[10px] md:text-xs mt-1.5">Controlla la formazione qui sotto e ricopiala se serve.</p>
+              </div>
+            </div>
+          </div>
+        )}
+
         <div className="bg-gradient-to-r from-emerald-500/10 via-green-500/5 to-transparent backdrop-blur-md rounded-xl md:rounded-2xl border border-emerald-500/20 p-3 md:p-4 mb-4 md:mb-6 relative overflow-hidden">
           <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-emerald-400 to-green-600"></div>
           <div className="flex items-start gap-2 md:gap-3 pl-2">
@@ -213,12 +315,12 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
         </div>
 
         <div className="flex gap-2 mb-4 md:mb-6 overflow-x-auto pb-2 scrollbar-hide">
-          {formations.map((f, i) => (
+          {formations.map((f) => (
             <button
               key={f.modulo}
-              onClick={() => setSelectedFormationIdx(i)}
+              onClick={() => setSelectedModulo(f.modulo)}
               className={`px-3 md:px-4 py-2.5 min-h-[44px] rounded-xl font-bold whitespace-nowrap transition-all text-xs md:text-sm ${
-                selectedFormationIdx === i
+                currentFormation.modulo === f.modulo
                   ? 'bg-gradient-to-r from-emerald-400 to-green-600 text-black shadow-lg shadow-emerald-500/50'
                   : 'bg-slate-900/60 backdrop-blur-md text-slate-300 border border-white/10'
               }`}
@@ -235,13 +337,25 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
               <div className="text-emerald-400 font-black text-lg md:text-2xl tracking-tight">{currentFormation.modulo}</div>
               <div className="text-slate-400 text-[10px] md:text-xs uppercase tracking-widest">Expected Score</div>
             </div>
+            <button
+              onClick={handleCopia}
+              className="px-3 py-2 min-h-[40px] bg-emerald-500 hover:bg-emerald-400 active:bg-emerald-600 text-black font-bold rounded-lg transition-colors text-xs md:text-sm"
+            >
+              📋 Copia
+            </button>
             <div className="text-right">
               <div className="text-2xl md:text-4xl font-black text-white">{currentFormation.totalScore.toFixed(1)}</div>
               {currentFormation.modificatoreBonus > 0 && (
-                <div className="text-emerald-300 text-[10px] md:text-xs">+{currentFormation.modificatoreBonus} mod.</div>
+                <div className="text-emerald-300 text-[10px] md:text-xs">+{currentFormation.modificatoreBonus.toFixed(1)} mod.</div>
               )}
             </div>
           </div>
+
+          {messaggioCopia && (
+            <div className="px-3 md:px-6 py-2 bg-emerald-500/10 text-emerald-300 text-xs md:text-sm border-b border-emerald-500/20 animate-fadeIn">
+              {messaggioCopia}
+            </div>
+          )}
 
           <div className="relative p-3 md:p-10" style={{ background: 'linear-gradient(180deg, #0f1f15 0%, #163020 50%, #0f1f15 100%)', minHeight: '420px' }}>
             <div className="absolute inset-2 md:inset-4 border-2 border-white/20 rounded-lg pointer-events-none"></div>
@@ -324,6 +438,24 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
           </div>
         </div>
 
+        {giocatoriEsclusi.length > 0 && (
+          <div className="bg-slate-900/60 backdrop-blur-md rounded-xl md:rounded-2xl border border-red-500/20 p-3 md:p-4 mb-4 md:mb-6">
+            <h3 className="text-red-300 font-bold text-xs md:text-sm tracking-wide uppercase mb-2">🚫 Esclusi da te</h3>
+            <div className="flex flex-wrap gap-2">
+              {giocatoriEsclusi.map(p => (
+                <button
+                  key={p.id}
+                  onClick={() => toggleScelta('esclusi', p.id)}
+                  className="px-3 py-1.5 min-h-[36px] rounded-lg bg-slate-800/80 border border-white/10 text-slate-200 text-xs md:text-sm hover:border-emerald-500/50"
+                  title="Tocca per rimetterlo tra i convocabili"
+                >
+                  {nomeBreve(p)} <span className="text-slate-500">({p.role})</span> ↩︎
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div className="bg-slate-900/60 backdrop-blur-md rounded-xl md:rounded-2xl border border-white/10 overflow-hidden mb-4 md:mb-6">
           <button onClick={() => setShowAllFormations(!showAllFormations)} className="w-full px-3 md:px-6 py-3 md:py-4 min-h-[56px] flex items-center justify-between text-white active:bg-slate-800/30 transition-colors">
             <h3 className="font-bold flex items-center gap-2 text-xs md:text-sm tracking-wide uppercase">
@@ -335,14 +467,14 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
           {showAllFormations && (
             <div className="p-3 md:p-4 border-t border-white/10 animate-fadeIn">
               <div className="space-y-2">
-                {formations.map((f, i) => (
-                  <div key={f.modulo} className={`p-3 md:p-4 rounded-xl border-2 transition-all ${i === selectedFormationIdx ? 'border-emerald-500/60 bg-emerald-500/5' : 'border-slate-700/30 bg-slate-800/30'}`}>
+                {formations.map((f) => (
+                  <div key={f.modulo} className={`p-3 md:p-4 rounded-xl border-2 transition-all ${f.modulo === currentFormation.modulo ? 'border-emerald-500/60 bg-emerald-500/5' : 'border-slate-700/30 bg-slate-800/30'}`}>
                     <div className="flex items-center justify-between mb-1.5 md:mb-2">
                       <div>
                         <span className="text-white font-bold text-sm md:text-base">{f.modulo}</span>
                         {f.modificatoreBonus > 0 && (
                           <span className="ml-1.5 md:ml-2 text-[10px] md:text-xs text-emerald-400 bg-emerald-500/20 px-1.5 md:px-2 py-0.5 rounded font-bold">
-                            +{f.modificatoreBonus}
+                            +{f.modificatoreBonus.toFixed(1)}
                           </span>
                         )}
                       </div>
@@ -369,7 +501,16 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
       </div>
 
       {selectedPlayer && (
-        <PlayerDetailModal player={selectedPlayer} onClose={() => setSelectedPlayer(null)} getRoleGradient={getRoleGradient} getDifficultyColor={getDifficultyColor} />
+        <PlayerDetailModal
+          player={selectedPlayer}
+          onClose={() => setSelectedPlayer(null)}
+          getRoleGradient={getRoleGradient}
+          getDifficultyColor={getDifficultyColor}
+          bloccato={scelte.bloccati.includes(selectedPlayer.id)}
+          escluso={scelte.esclusi.includes(selectedPlayer.id)}
+          onToggleBlocco={() => toggleScelta('bloccati', selectedPlayer.id)}
+          onToggleEscluso={() => toggleScelta('esclusi', selectedPlayer.id)}
+        />
       )}
     </div>
   );
@@ -380,7 +521,7 @@ export default function Dashboard({ roster, rules, onBack, onReset }: DashboardP
 // ============================================================
 
 interface PlayerOnFieldProps {
-  slot: { player: Player; expectedScore: number; position: string };
+  slot: { player: Player; expectedScore: number; position: string; locked?: boolean };
   getRoleGradient: (role: string) => string;
   getVPColor: (vp: number, role?: string) => string;
   onClick: () => void;
@@ -395,8 +536,13 @@ function PlayerOnField({ slot, getRoleGradient, getVPColor, onClick }: PlayerOnF
   return (
     <button onClick={onClick} className="flex flex-col items-center gap-0.5 md:gap-1 active:scale-95 transition-transform">
       <div className={`relative w-11 h-11 md:w-16 md:h-16 rounded-full bg-gradient-to-br ${getRoleGradient(player.role)} flex items-center justify-center shadow-xl border-2 ${infortunio ? 'border-red-500' : 'border-white/20'} ${isHighVP ? 'animate-pulse-green' : ''}`}>
-        <span className="text-black font-black text-base md:text-xl">{player.surname?.[0] || '?'}</span>
+        <span className="text-black font-black text-base md:text-xl">{nomeBreve(player)[0]}</span>
         <div className={`absolute -bottom-0.5 -right-0.5 w-3 h-3 md:w-4 md:h-4 rounded-full border-2 border-black ${titolarita > 80 ? 'bg-emerald-400' : titolarita > 50 ? 'bg-yellow-400' : 'bg-red-500'}`}></div>
+        {slot.locked && (
+          <div className="absolute -top-1 -right-1 w-5 h-5 md:w-6 md:h-6 rounded-full bg-slate-900 flex items-center justify-center text-[10px] md:text-xs border-2 border-emerald-400" title="Bloccato da te">
+            📌
+          </div>
+        )}
         {infortunio && (
           <div className="absolute -top-1 -left-1 w-5 h-5 md:w-6 md:h-6 rounded-full bg-red-500 flex items-center justify-center text-[10px] md:text-xs border-2 border-black">
             🏥
@@ -405,7 +551,7 @@ function PlayerOnField({ slot, getRoleGradient, getVPColor, onClick }: PlayerOnF
       </div>
       
       <div className="bg-black/80 backdrop-blur-sm px-1.5 md:px-2 py-0.5 rounded text-[8px] md:text-xs text-white font-bold max-w-[60px] md:max-w-[100px] truncate border border-white/10">
-        {player.surname?.length > 8 ? player.surname.slice(0, 7) + '.' : (player.surname || player.name)}
+        {nomeBreve(player).length > 9 ? nomeBreve(player).slice(0, 8) + '.' : nomeBreve(player)}
       </div>
 
       <div className="bg-slate-900/90 px-1 md:px-1.5 py-0.5 rounded text-[7px] md:text-[10px] text-emerald-400 font-bold border border-emerald-500/30">
@@ -428,9 +574,13 @@ interface PlayerDetailModalProps {
   onClose: () => void;
   getRoleGradient: (role: string) => string;
   getDifficultyColor: (d: number) => string;
+  bloccato: boolean;
+  escluso: boolean;
+  onToggleBlocco: () => void;
+  onToggleEscluso: () => void;
 }
 
-function PlayerDetailModal({ player, onClose, getRoleGradient, getDifficultyColor }: PlayerDetailModalProps) {
+function PlayerDetailModal({ player, onClose, getRoleGradient, getDifficultyColor, bloccato, escluso, onToggleBlocco, onToggleEscluso }: PlayerDetailModalProps) {
   const titolarita = player?.titolarita ?? 50;
   const difficulty = player.difficoltaAvversario ?? 3;
   
@@ -594,6 +744,25 @@ function PlayerDetailModal({ player, onClose, getRoleGradient, getDifficultyColo
               </div>
             )}
           </div>
+        </div>
+
+        <div className="grid grid-cols-2 gap-2 mb-2">
+          <button
+            onClick={onToggleBlocco}
+            className={`py-3 min-h-[48px] rounded-xl font-semibold text-xs md:text-sm transition-colors border ${
+              bloccato ? 'bg-emerald-500 text-black border-emerald-400' : 'bg-slate-800 text-white border-white/10 hover:bg-slate-700'
+            }`}
+          >
+            {bloccato ? '📌 Bloccato titolare' : '📌 Schiera sempre'}
+          </button>
+          <button
+            onClick={onToggleEscluso}
+            className={`py-3 min-h-[48px] rounded-xl font-semibold text-xs md:text-sm transition-colors border ${
+              escluso ? 'bg-red-500 text-white border-red-400' : 'bg-slate-800 text-white border-white/10 hover:bg-slate-700'
+            }`}
+          >
+            {escluso ? '🚫 Escluso' : '🚫 Non schierare'}
+          </button>
         </div>
 
         <button onClick={onClose} className="w-full py-3 min-h-[48px] bg-slate-800 active:bg-slate-700 md:hover:bg-slate-700 text-white font-semibold rounded-xl transition-colors text-sm">
