@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-18T00:13:16.233Z",
+  "aggiornato": "2026-12-18T13:40:05.594Z",
   "fonte": "fantacalcio.it",
   "statistiche": {
     "Adorante": {
@@ -4240,6 +4240,13 @@
     "Neto": {
       "ruolo": "P",
       "squadra": "JUV",
+      "mediaVoto": 0,
+      "fantamedia": 0,
+      "partiteGiocate": 0
+    },
+    "Vinciati": {
+      "ruolo": "A",
+      "squadra": "UDI",
       "mediaVoto": 0,
       "fantamedia": 0,
       "partiteGiocate": 0

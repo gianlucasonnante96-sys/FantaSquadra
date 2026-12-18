@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-18T00:13:01.742Z",
+  "aggiornato": "2026-12-18T13:39:51.064Z",
   "fonte": "fantacalcio.it",
   "giocatori": [
     {
@@ -4846,6 +4846,14 @@
       "nome": "Vasquez D.",
       "squadra": "ROM",
       "ruolo": "P",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 1,
+      "fvm": 1
+    },
+    {
+      "nome": "Vinciati",
+      "squadra": "UDI",
+      "ruolo": "A",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 1,
       "fvm": 1
