@@ -1,18 +1,7 @@
 import { calendarioSerieA } from '../services/calendarService';
 import formazioniData from '../data/formazioni.json';
 
-// Mappa nome squadra → sigla (come su Fantacalcio.it)
-const SIGLE: Record<string, string> = {
-  'Atalanta': 'ATA', 'Bologna': 'BOL', 'Cagliari': 'CAG', 'Como': 'COM',
-  'Fiorentina': 'FIO', 'Frosinone': 'FRO', 'Genoa': 'GEN', 'Inter': 'INT',
-  'Juventus': 'JUV', 'Lazio': 'LAZ', 'Lecce': 'LEC', 'Milan': 'MIL',
-  'Monza': 'MON', 'Napoli': 'NAP', 'Parma': 'PAR', 'Roma': 'ROM',
-  'Sassuolo': 'SAS', 'Torino': 'TOR', 'Udinese': 'UDI', 'Venezia': 'VEN',
-};
-
-function sigla(nomeSquadra: string): string {
-  return SIGLE[nomeSquadra] || nomeSquadra.substring(0, 3).toUpperCase();
-}
+import { siglaSquadra as sigla } from './squadre';
 
 /**
  * 🔥 Determina la giornata corrente confrontando le partite in formazioni.json

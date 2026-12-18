@@ -236,6 +236,25 @@ export default function Setup({ rules, onSave, onNext, onBack }: SetupProps) {
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4">
 
+              <div className="bg-slate-800/60 backdrop-blur-md p-3 md:p-4 rounded-xl border border-white/5 md:col-span-2">
+                <label className="text-slate-300 text-xs md:text-sm font-bold tracking-wide">Panchinari ammessi</label>
+                <div className="flex gap-2 mt-2 md:mt-3 flex-wrap">
+                  {[0, 7, 9, 11, 12].map(val => (
+                    <button
+                      key={val}
+                      onClick={() => updateRules({ panchinari: val })}
+                      className={`flex-1 px-3 py-2 min-h-[44px] rounded-lg text-xs md:text-sm font-bold transition-all ${
+                        (localRules.panchinari ?? 0) === val
+                          ? 'bg-gradient-to-r from-emerald-400 to-green-600 text-black shadow-lg shadow-emerald-500/30'
+                          : 'bg-slate-900/80 text-slate-400 hover:bg-slate-700/80 hover:text-white border border-slate-700/50'
+                      }`}
+                    >
+                      {val === 0 ? 'Tutti' : val}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
               <div className="bg-slate-800/60 backdrop-blur-md p-3 md:p-4 rounded-xl border border-white/5">
                 <label className="text-slate-300 text-xs md:text-sm font-bold tracking-wide">Bonus Assist</label>
                 <div className="flex gap-2 mt-2 md:mt-3">

@@ -2,6 +2,7 @@ import { Player, LeagueRules, FormationSlot } from '../types';
 import { cercaInfortunio } from './infortuni';
 import squadreData from '../data/squadre.json';
 import risultatiData from '../data/risultati.json';
+import { nomeDaSigla } from './squadre';
 
 // ============================================================
 // CONFIGURAZIONE
@@ -41,6 +42,11 @@ const CONFIG = {
 
   pesoMomentum: 0.2,
 
+  // Modificatore difesa: quanto la forza delle squadre sposta il voto in pagella
+  // e quanto oscilla la media (portiere + 3 difensori) attorno al valore previsto.
+  pesoForzaPagella: 0.3,
+  sdMediaModificatore: 0.35,
+
   sosPeso: 0.5,
   sosMinPartite: 3,
   strengthRange: [0.55, 1.40] as [number, number],
@@ -53,16 +59,7 @@ const CONFIG = {
 function normalizzaNomeSquadra(nome: string | undefined): string {
   if (!nome) return '';
   const n = nome.trim();
-  const SIGLE: Record<string, string> = {
-    'ATA': 'Atalanta', 'BOL': 'Bologna', 'CAG': 'Cagliari', 'COM': 'Como',
-    'FIO': 'Fiorentina', 'FRO': 'Frosinone', 'GEN': 'Genoa', 'INT': 'Inter',
-    'JUV': 'Juventus', 'LAZ': 'Lazio', 'LEC': 'Lecce', 'MIL': 'Milan',
-    'MON': 'Monza', 'NAP': 'Napoli', 'PAR': 'Parma', 'ROM': 'Roma',
-    'SAS': 'Sassuolo', 'TOR': 'Torino', 'UDI': 'Udinese', 'VEN': 'Venezia',
-  };
-  const upper = n.toUpperCase();
-  if (SIGLE[upper]) return SIGLE[upper];
-  return n;
+  return nomeDaSigla(n) ?? n;
 }
 
 // ============================================================
@@ -402,47 +399,93 @@ export function calculateExpectedScore(player: Player, rules: LeagueRules): numb
   return Math.round(valore * 100) / 100;
 }
 
+// ============================================================
+// MODIFICATORE DIFESA
+// ============================================================
+
+/** Soglie del modificatore "standard" (media voti portiere + 3 migliori difensori). */
+export const SOGLIE_MODIFICATORE_STANDARD = [
+  { threshold: 6.0, bonus: 1 },
+  { threshold: 6.5, bonus: 3 },
+  { threshold: 7.0, bonus: 6 },
+];
+
+/**
+ * Voto in pagella atteso (senza bonus/malus): è quello che conta per il modificatore.
+ * La media voto viene "prudenziata" verso 6 se il giocatore ha poche partite e
+ * corretta un po' per la forza delle due squadre. Se il giocatore non gioca entra
+ * un sostituto, che in media prende circa 6.
+ */
+export function calcolaVotoPagellaAtteso(player: Player): number {
+  if (!player) return 6;
+  const base = 6;
+  const mv = (player.mediaVoto ?? 0) > 0 ? player.mediaVoto : base;
+  const partite = (player.mediaVoto ?? 0) > 0 ? Math.max(0, player.partiteGiocate ?? 0) : 0;
+  const k = CONFIG.partiteVirtuali;
+  let voto = (mv * partite + base * k) / (partite + k);
+
+  if (player.avversario) {
+    voto += CONFIG.pesoForzaPagella * (getTeamStrength(player.team) - 1);
+    voto -= CONFIG.pesoForzaPagella * (getTeamStrength(player.avversario) - 1);
+  }
+
+  const prob = calcolaProbabilitaGioca(player);
+  const valore = prob * voto + (1 - prob) * base;
+  return Number.isFinite(valore) ? valore : base;
+}
+
+/** Funzione di ripartizione della normale standard (approssimazione di Abramowitz-Stegun). */
+function normaleCdf(z: number): number {
+  const t = 1 / (1 + 0.2316419 * Math.abs(z));
+  const d = 0.3989423 * Math.exp((-z * z) / 2);
+  const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+  return z > 0 ? 1 - p : p;
+}
+
+/**
+ * Bonus del modificatore difesa ATTESO.
+ * La media dei voti non è un numero fisso: oscilla attorno al valore previsto.
+ * Invece di applicare le soglie alla media prevista (che dà quasi sempre +1 fisso),
+ * si somma ogni gradino moltiplicato per la probabilità di superarlo.
+ * Vale solo con almeno 4 difensori schierati, come da regolamento.
+ */
 export function calculateModificatoreBonus(
   defenders: FormationSlot[],
   goalkeeper: FormationSlot | null,
   rules: LeagueRules
 ): number {
   if (rules.modificatoreDifesa === 'off') return 0;
-  if (!Array.isArray(defenders) || defenders.length === 0) return 0;
-  if (defenders.length !== 4 && defenders.length !== 5) return 0;
+  if (!Array.isArray(defenders)) return 0;
 
   const validDefenders = defenders.filter(d => d && d.player);
-  if (validDefenders.length < 3) return 0;
+  if (validDefenders.length < 4) return 0;
 
-  const sortedDefenders = [...validDefenders].sort(
-    (a, b) => (b.expectedScore ?? 6) - (a.expectedScore ?? 6)
-  );
-  const top3Defenders = sortedDefenders.slice(0, 3);
+  const votiDifensori = validDefenders
+    .map(d => calcolaVotoPagellaAtteso(d.player))
+    .sort((a, b) => b - a)
+    .slice(0, 3);
 
-  let totalVP = top3Defenders.reduce((sum, d) => sum + (d.expectedScore ?? 6), 0);
-  let count = 3;
+  const voti = goalkeeper?.player
+    ? [...votiDifensori, calcolaVotoPagellaAtteso(goalkeeper.player)]
+    : votiDifensori;
+  const media = voti.reduce((a, b) => a + b, 0) / voti.length;
 
-  if (goalkeeper && goalkeeper.player) {
-    totalVP += goalkeeper.expectedScore ?? 6;
-    count = 4;
+  const soglie = (rules.modificatoreDifesa === 'standard'
+    ? SOGLIE_MODIFICATORE_STANDARD
+    : rules.modificatoreCustom ?? []
+  )
+    .filter(s => Number.isFinite(s.threshold) && Number.isFinite(s.bonus))
+    .sort((a, b) => a.threshold - b.threshold);
+
+  let atteso = 0;
+  let bonusPrecedente = 0;
+  for (const s of soglie) {
+    const pSupera = 1 - normaleCdf((s.threshold - media) / CONFIG.sdMediaModificatore);
+    atteso += (s.bonus - bonusPrecedente) * pSupera;
+    bonusPrecedente = s.bonus;
   }
 
-  const avgVP = totalVP / count;
-
-  if (rules.modificatoreDifesa === 'standard') {
-    if (avgVP >= 7.0) return 6;
-    if (avgVP >= 6.5) return 3;
-    if (avgVP >= 6.0) return 1;
-    return 0;
-  }
-
-  let bonus = 0;
-  for (const threshold of rules.modificatoreCustom) {
-    if (avgVP >= threshold.threshold) {
-      bonus = threshold.bonus;
-    }
-  }
-  return bonus;
+  return Math.round(atteso * 100) / 100;
 }
 
 // ============================================================

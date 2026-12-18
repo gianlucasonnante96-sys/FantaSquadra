@@ -27,6 +27,8 @@ export interface LeagueRules {
   golSubito: number;
   rigoreParato: number;
   rigoreSbagliato: number;
+  /** Numero di panchinari ammessi dalla lega (vuoto o 0 = tutta la rosa). */
+  panchinari?: number;
 }
 
 export interface FormationSlot {

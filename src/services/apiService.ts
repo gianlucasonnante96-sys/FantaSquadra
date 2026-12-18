@@ -1,5 +1,7 @@
 import { Player } from '../types';
 import { loadFormazioniDaFile } from './probabiliFormazioniService';
+import { nomeDaSigla } from '../utils/squadre';
+import { getTeamStrength } from '../utils/scoring';
 
 const API_FOOTBALL_KEY = import.meta.env.VITE_API_FOOTBALL_KEY || '';
 const API_BASE_URL = 'https://v3.football.api-sports.io';
@@ -52,27 +54,20 @@ export async function getCurrentMatchDay(): Promise<MatchDay | null> {
 }
 
 export function calculateDifficulty(opponent: string, isHome: boolean): number {
-  const topTeams = ['Inter', 'Juventus', 'Milan', 'Napoli', 'Atalanta', 'Roma', 'Lazio'];
-  const midTeams = ['Fiorentina', 'Bologna', 'Torino', 'Sassuolo'];
-  
-  if (topTeams.includes(opponent)) return isHome ? 3 : 5;
-  if (midTeams.includes(opponent)) return isHome ? 2 : 4;
-  return isHome ? 1 : 3;
+  // Difficoltà 1-5 calcolata dalla forza reale dell'avversario (classifica e gol),
+  // non da una lista fissa di squadre "forti": si aggiorna da sola durante la stagione.
+  const forza = getTeamStrength(opponent) * (isHome ? 0.9 : 1.1);
+  if (forza < 0.8) return 1;
+  if (forza < 0.95) return 2;
+  if (forza < 1.08) return 3;
+  if (forza < 1.2) return 4;
+  return 5;
 }
 
-const SIGLA_TO_NOME: Record<string, string> = {
-  'ATA': 'Atalanta', 'BOL': 'Bologna', 'CAG': 'Cagliari', 'COM': 'Como',
-  'FIO': 'Fiorentina', 'FRO': 'Frosinone', 'GEN': 'Genoa', 'INT': 'Inter',
-  'JUV': 'Juventus', 'LAZ': 'Lazio', 'LEC': 'Lecce', 'MIL': 'Milan',
-  'MON': 'Monza', 'NAP': 'Napoli', 'PAR': 'Parma', 'ROM': 'Roma',
-  'SAS': 'Sassuolo', 'TOR': 'Torino', 'UDI': 'Udinese', 'VEN': 'Venezia',
-};
 
 function normalizzaTeamApi(team: string | undefined | null): string {
   if (typeof team !== 'string' || !team) return '';
-  const upper = team.trim().toUpperCase();
-  if (SIGLA_TO_NOME[upper]) return SIGLA_TO_NOME[upper];
-  return team.trim();
+  return nomeDaSigla(team) ?? team.trim();
 }
 
 function normalizzaNome(valore: unknown): string {

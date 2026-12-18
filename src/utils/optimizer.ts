@@ -1,6 +1,6 @@
 
 import { Player, LeagueRules, Formation, FormationSlot } from '../types';
-import { calculateExpectedScore, calculateModificatoreBonus } from './scoring';
+import { calculateExpectedScore, calculateModificatoreBonus, calcolaProbabilitaGioca, calcolaVotoSeGioca } from './scoring';
 
 interface ModuleConfig {
   name: string;
@@ -38,88 +38,147 @@ const MODULES: ModuleConfig[] = [
     { role: 'C', count: 5, label: 'CEN' },
     { role: 'A', count: 2, label: 'ATT' },
   ]},
+  { name: '4-5-1', positions: [
+    { role: 'P', count: 1, label: 'POR' },
+    { role: 'D', count: 4, label: 'DIF' },
+    { role: 'C', count: 5, label: 'CEN' },
+    { role: 'A', count: 1, label: 'ATT' },
+  ]},
+  { name: '5-4-1', positions: [
+    { role: 'P', count: 1, label: 'POR' },
+    { role: 'D', count: 5, label: 'DIF' },
+    { role: 'C', count: 4, label: 'CEN' },
+    { role: 'A', count: 1, label: 'ATT' },
+  ]},
 ];
+
+export interface OpzioniOttimizzazione {
+  /** Giocatori da schierare per forza titolari (id). */
+  bloccati?: string[];
+  /** Giocatori da non schierare né mettere in panchina (id). */
+  esclusi?: string[];
+}
+
+type PlayerConScore = { player: Player; votoPrevisto: number; valorePanchina: number };
+
+const ORDINE_RUOLI = ['P', 'D', 'C', 'A'] as const;
+
+/**
+ * Sceglie la panchina tra i giocatori rimasti.
+ * Un panchinaro conta solo se entra al posto di un titolare: vale quanto
+ * "probabilità che giochi × voto se gioca". Con una panchina corta si garantisce
+ * almeno un giocatore per ruolo (prima il portiere), poi si riempie per valore.
+ */
+function scegliPanchina(rimasti: PlayerConScore[], limite: number | undefined): PlayerConScore[] {
+  const ordinati = [...rimasti].sort((a, b) => b.valorePanchina - a.valorePanchina);
+  const max = limite && limite > 0 ? limite : ordinati.length;
+
+  const scelti: PlayerConScore[] = [];
+  const presi = new Set<string>();
+  if (max >= ORDINE_RUOLI.length) {
+    for (const ruolo of ORDINE_RUOLI) {
+      const migliore = ordinati.find(r => r.player.role === ruolo);
+      if (migliore && scelti.length < max) {
+        scelti.push(migliore);
+        presi.add(migliore.player.id);
+      }
+    }
+  }
+  for (const r of ordinati) {
+    if (scelti.length >= max) break;
+    if (!presi.has(r.player.id)) {
+      scelti.push(r);
+      presi.add(r.player.id);
+    }
+  }
+
+  // Ordine finale: per ruolo (P, D, C, A), dentro il ruolo dal più utile
+  return scelti.sort((a, b) => {
+    const ra = ORDINE_RUOLI.indexOf(a.player.role);
+    const rb = ORDINE_RUOLI.indexOf(b.player.role);
+    return ra !== rb ? ra - rb : b.valorePanchina - a.valorePanchina;
+  });
+}
 
 export function optimizeFormation(
   roster: Player[],
-  rules: LeagueRules
+  rules: LeagueRules,
+  opzioni: OpzioniOttimizzazione = {}
 ): { formations: Formation[]; best: Formation } {
   const allowedModules = MODULES.filter(m => rules.moduliConsentiti.includes(m.name));
+  const bloccati = new Set(opzioni.bloccati ?? []);
+  const esclusi = new Set(opzioni.esclusi ?? []);
 
-  // Calcola Voto Previsto per tutti i giocatori
-  const playersWithScore = roster.map(p => ({
-    player: p,
-    votoPrevisto: calculateExpectedScore(p, rules),
-  }));
+  // Calcola Voto Previsto per tutti i giocatori (gli esclusi non si considerano)
+  const playersWithScore: PlayerConScore[] = roster
+    .filter(p => p && !esclusi.has(p.id))
+    .map(p => ({
+      player: p,
+      votoPrevisto: calculateExpectedScore(p, rules),
+      valorePanchina: calcolaProbabilitaGioca(p) * calcolaVotoSeGioca(p, rules),
+    }));
 
-  const formations: Formation[] = [];
-
-  for (const module of allowedModules) {
+  const costruisci = (module: ModuleConfig, rispettaBlocchi: boolean): Formation | null => {
     const slots: FormationSlot[] = [];
     const usedIds = new Set<string>();
     let totalScore = 0;
 
     for (const pos of module.positions) {
-      const available = playersWithScore
-        .filter(ps => ps.player.role === pos.role && !usedIds.has(ps.player.id))
+      const delRuolo = playersWithScore
+        .filter(ps => ps.player.role === pos.role)
         .sort((a, b) => b.votoPrevisto - a.votoPrevisto);
+      const forzati = rispettaBlocchi ? delRuolo.filter(ps => bloccati.has(ps.player.id)) : [];
+      if (forzati.length > pos.count) return null; // troppi bloccati per questo modulo
 
-      const selected = available.slice(0, pos.count);
+      const liberi = delRuolo.filter(ps => !forzati.includes(ps));
+      const selected = [...forzati, ...liberi.slice(0, pos.count - forzati.length)];
+
       for (const sel of selected) {
         usedIds.add(sel.player.id);
-        const slot: FormationSlot = {
+        slots.push({
           player: sel.player,
           expectedScore: sel.votoPrevisto,
           position: pos.label,
-        };
-        slots.push(slot);
+          locked: bloccati.has(sel.player.id),
+        });
         totalScore += sel.votoPrevisto;
       }
     }
 
-    // Calculate modificatore bonus
     const defenders = slots.filter(s => s.player.role === 'D');
     const goalkeeper = slots.find(s => s.player.role === 'P') || null;
     const modificatoreBonus = calculateModificatoreBonus(defenders, goalkeeper, rules);
 
-    // Build bench from remaining players
-    const bench: FormationSlot[] = [];
-    const remaining = playersWithScore
-      .filter(ps => !usedIds.has(ps.player.id))
-      .sort((a, b) => {
-        // Prioritize by titolarità for bench (safe subs)
-        const aScore = a.votoPrevisto * 0.6 + (a.player.titolarita / 100) * 0.4;
-        const bScore = b.votoPrevisto * 0.6 + (b.player.titolarita / 100) * 0.4;
-        return bScore - aScore;
-      });
+    const bench: FormationSlot[] = scegliPanchina(
+      playersWithScore.filter(ps => !usedIds.has(ps.player.id)),
+      rules.panchinari
+    ).map(r => ({ player: r.player, expectedScore: r.votoPrevisto, position: r.player.role }));
 
-    // Bench order: P, D, C, A with high titolarità first
-    const benchByRole = { P: [] as typeof remaining, D: [] as typeof remaining, C: [] as typeof remaining, A: [] as typeof remaining };
-    for (const r of remaining) {
-      benchByRole[r.player.role].push(r);
-    }
-
-    for (const role of ['P', 'D', 'C', 'A'] as const) {
-      for (const r of benchByRole[role]) {
-        bench.push({
-          player: r.player,
-          expectedScore: r.votoPrevisto,
-          position: role,
-        });
-      }
-    }
-
-    formations.push({
+    return {
       modulo: module.name,
       slots,
       bench,
       totalScore: totalScore + modificatoreBonus,
       modificatoreBonus,
       explanation: generateExplanation(module.name, slots, modificatoreBonus, rules),
-    });
+    };
+  };
+
+  let formations = allowedModules
+    .map(m => costruisci(m, true))
+    .filter((f): f is Formation => f !== null);
+
+  // Se i giocatori bloccati non entrano in nessun modulo consentito, si ignorano i blocchi
+  if (formations.length === 0 && bloccati.size > 0) {
+    formations = allowedModules
+      .map(m => costruisci(m, false))
+      .filter((f): f is Formation => f !== null)
+      .map(f => ({
+        ...f,
+        explanation: '⚠️ I giocatori bloccati non entrano in nessun modulo consentito: blocchi ignorati. ' + f.explanation,
+      }));
   }
 
-  // Sort by total score
   formations.sort((a, b) => b.totalScore - a.totalScore);
 
   return { formations, best: formations[0] };
@@ -138,7 +197,7 @@ function generateExplanation(
   let explanation = `Il modulo ${modulo} è stato selezionato come ottimale. `;
 
   if (modificatoreBonus > 0) {
-    explanation += `La difesa garantisce un bonus modificatore di +${modificatoreBonus} punti grazie alle prestazioni attese dei difensori. `;
+    explanation += `La difesa garantisce un bonus modificatore di +${modificatoreBonus.toFixed(1)} punti attesi grazie ai voti previsti di portiere e difensori. `;
   }
 
   // Find best performer
