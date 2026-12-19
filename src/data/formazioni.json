@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T00:06:46.683Z",
+  "aggiornato": "2026-12-19T12:57:15.375Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -30727,12 +30727,12 @@
           },
           {
             "nome": "Couto",
-            "perc": 90,
+            "perc": 55,
             "starter": true
           },
           {
             "nome": "Chalobah T.",
-            "perc": 60,
+            "perc": 80,
             "starter": true
           },
           {
@@ -30742,7 +30742,7 @@
           },
           {
             "nome": "Valle",
-            "perc": 70,
+            "perc": 80,
             "starter": true
           },
           {
@@ -30766,7 +30766,7 @@
             "starter": true
           },
           {
-            "nome": "Baturina",
+            "nome": "Caqueret",
             "perc": 60,
             "starter": true
           },
@@ -30821,7 +30821,7 @@
             "starter": false
           },
           {
-            "nome": "Caqueret",
+            "nome": "Baturina",
             "perc": 60,
             "starter": false
           },
@@ -30866,11 +30866,11 @@
           },
           {
             "nome": "Hermoso",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
-            "nome": "Ghilardi",
+            "nome": "Rensch",
             "perc": 60,
             "starter": true
           },
@@ -30881,7 +30881,7 @@
           },
           {
             "nome": "Konè M.",
-            "perc": 90,
+            "perc": 70,
             "starter": true
           },
           {
@@ -30905,7 +30905,7 @@
             "starter": true
           },
           {
-            "nome": "Gollini",
+            "nome": "Vasquez D.",
             "perc": 5,
             "starter": false
           },
@@ -30920,7 +30920,7 @@
             "starter": false
           },
           {
-            "nome": "Rensch",
+            "nome": "Ghilardi",
             "perc": 60,
             "starter": false
           },
@@ -30987,12 +30987,12 @@
           },
           {
             "nome": "Cambiaso",
-            "perc": 60,
+            "perc": 85,
             "starter": true
           },
           {
             "nome": "Conceicao",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -31002,7 +31002,7 @@
           },
           {
             "nome": "Kolo Muani",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -31056,13 +31056,8 @@
             "starter": false
           },
           {
-            "nome": "Yildiz",
-            "perc": 25,
-            "starter": false
-          },
-          {
             "nome": "Ekhator",
-            "perc": 25,
+            "perc": 35,
             "starter": false
           },
           {
@@ -31502,12 +31497,12 @@
           },
           {
             "nome": "Mina",
-            "perc": 40,
+            "perc": 55,
             "starter": false
           },
           {
             "nome": "Sugawara",
-            "perc": 55,
+            "perc": 40,
             "starter": false
           },
           {
@@ -31541,13 +31536,8 @@
             "starter": false
           },
           {
-            "nome": "Trepy",
-            "perc": 60,
-            "starter": false
-          },
-          {
             "nome": "Sugamele",
-            "perc": 30,
+            "perc": 60,
             "starter": false
           },
           {
@@ -32301,11 +32291,6 @@
             "starter": false
           },
           {
-            "nome": "Rrahmani",
-            "perc": 15,
-            "starter": false
-          },
-          {
             "nome": "Marianucci",
             "perc": 40,
             "starter": false
@@ -32316,23 +32301,13 @@
             "starter": false
           },
           {
-            "nome": "De Bruyne",
-            "perc": 30,
-            "starter": false
-          },
-          {
             "nome": "Santos A.",
             "perc": 60,
             "starter": false
           },
           {
-            "nome": "Lucca",
-            "perc": 25,
-            "starter": false
-          },
-          {
             "nome": "Neres",
-            "perc": 30,
+            "perc": 50,
             "starter": false
           }
         ]

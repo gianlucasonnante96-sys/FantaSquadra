@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T00:07:26.675Z",
+  "aggiornato": "2026-12-19T12:57:55.291Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -60,7 +60,7 @@
       "squadra": "Cagliari",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "il centrocampista frenato da noie fisiche, da valutare in vista di domenica nella 16a di campionato contro il Torino."
+      "descrizione": "il centrocampista frenato da noie fisiche, da valutare in vista della 17a di campionato."
     },
     "Felici": {
       "squadra": "Cagliari",
@@ -145,6 +145,12 @@
       "stato": "out-lungo",
       "rientro": "01/04",
       "descrizione": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
+    },
+    "Yildiz": {
+      "squadra": "Juventus",
+      "stato": "out",
+      "rientro": "N/D",
+      "descrizione": "il turco non al meglio per una sindrome influenzale lamentata venerdì, non convocato per sabato sera a Roma. Rientro dalla 17a giornata di campionato."
     },
     "Thuram K.": {
       "squadra": "Juventus",
@@ -259,6 +265,12 @@
       "stato": "out-lungo",
       "rientro": "01/02",
       "descrizione": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
+    },
+    "De Bruyne": {
+      "squadra": "Napoli",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "il belga condizionato da un fastidio alla caviglia, ancora venerdì ha lavorato in personalizzato a Castelvolturno. Assente per domenica a Bergamo. Da valutare."
     },
     "Giovane": {
       "squadra": "Napoli",
