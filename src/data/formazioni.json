@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-18T19:29:51.918Z",
+  "aggiornato": "2026-12-19T00:06:46.683Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -30566,18 +30566,13 @@
             "starter": false
           },
           {
-            "nome": "Britschgi",
-            "perc": 60,
-            "starter": false
-          },
-          {
             "nome": "Konate A.",
             "perc": 15,
             "starter": false
           },
           {
             "nome": "Cremaschi",
-            "perc": 55,
+            "perc": 60,
             "starter": false
           },
           {
@@ -30587,7 +30582,7 @@
           },
           {
             "nome": "Sierro",
-            "perc": 40,
+            "perc": 50,
             "starter": false
           },
           {
@@ -32246,13 +32241,13 @@
             "starter": true
           },
           {
-            "nome": "Rrahmani",
-            "perc": 90,
+            "nome": "Marin R.",
+            "perc": 60,
             "starter": true
           },
           {
             "nome": "Badiashile",
-            "perc": 60,
+            "perc": 85,
             "starter": true
           },
           {
@@ -32296,11 +32291,6 @@
             "starter": false
           },
           {
-            "nome": "Marin R.",
-            "perc": 35,
-            "starter": false
-          },
-          {
             "nome": "Olivera",
             "perc": 55,
             "starter": false
@@ -32311,8 +32301,13 @@
             "starter": false
           },
           {
+            "nome": "Rrahmani",
+            "perc": 15,
+            "starter": false
+          },
+          {
             "nome": "Marianucci",
-            "perc": 25,
+            "perc": 40,
             "starter": false
           },
           {
@@ -32332,12 +32327,12 @@
           },
           {
             "nome": "Lucca",
-            "perc": 55,
+            "perc": 25,
             "starter": false
           },
           {
             "nome": "Neres",
-            "perc": 25,
+            "perc": 30,
             "starter": false
           }
         ]

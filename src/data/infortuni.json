@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-18T19:30:32.691Z",
+  "aggiornato": "2026-12-19T00:07:26.675Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -272,6 +272,12 @@
       "rientro": "15/01",
       "descrizione": "Il difensore si è fermato nell'allenamento del 12 dicembre vittima di una lesione di basso grado del muscolo pettineo della coscia sinistra, recuperabile dalla prima metà di gennaio."
     },
+    "Britschgi": {
+      "squadra": "Parma",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore si è fermato nella rifinitura di venerdì pomeriggio per un affaticamento muscolare alla gamba destra e non è stato convocato contro il Sassuolo. Da valutare."
+    },
     "Molina N.": {
       "squadra": "Roma",
       "stato": "out",
@@ -332,17 +338,17 @@
       "rientro": "30/12",
       "descrizione": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dalla fine di dicembre."
     },
-    "Zanoli": {
-      "squadra": "Udinese",
-      "stato": "out",
-      "rientro": "30/12",
-      "descrizione": "Il cursore di fascia dei friulani vittima di una lesione all'adduttore sinistro, recuperabile dalla fine di dicembre."
-    },
     "Davis K.": {
       "squadra": "Udinese",
       "stato": "out",
       "rientro": "01/01",
       "descrizione": "l'attaccante sta curando una lesione al bicipite femorale destro, ipotizziamo un rientro tra i convocati da gennaio (si teme verso la fine del mese)."
+    },
+    "Zanoli": {
+      "squadra": "Udinese",
+      "stato": "out",
+      "rientro": "30/12",
+      "descrizione": "Il cursore di fascia dei friulani vittima di una lesione all'adduttore sinistro, recuperabile dalla fine di dicembre."
     },
     "Franjic": {
       "squadra": "Venezia",
