@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T17:30:02.434Z",
+  "aggiornato": "2026-12-19T21:54:44.679Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -29,39 +29,52 @@
       ]
     },
     "Milan": {
-      "punti": 34,
-      "g": 15,
-      "gf": 31,
-      "gs": 15,
+      "punti": 35,
+      "g": 16,
+      "gf": 32,
+      "gs": 16,
       "forma": [
         "W",
         "W",
         "W",
-        "W",
+        "D",
         "D"
       ]
     },
     "Roma": {
       "punti": 33,
-      "g": 15,
+      "g": 16,
       "gf": 41,
-      "gs": 14,
+      "gs": 17,
       "forma": [
         "W",
         "W",
-        "W",
+        "L",
         "L",
         "L"
       ]
     },
     "Como": {
-      "punti": 32,
-      "g": 15,
-      "gf": 25,
-      "gs": 13,
+      "punti": 33,
+      "g": 16,
+      "gf": 26,
+      "gs": 14,
       "forma": [
+        "W",
+        "W",
         "L",
         "W",
+        "D"
+      ]
+    },
+    "Juventus": {
+      "punti": 27,
+      "g": 16,
+      "gf": 27,
+      "gs": 17,
+      "forma": [
+        "W",
+        "L",
         "W",
         "L",
         "W"
@@ -76,19 +89,6 @@
         "L",
         "W",
         "D",
-        "W",
-        "L"
-      ]
-    },
-    "Juventus": {
-      "punti": 24,
-      "g": 15,
-      "gf": 24,
-      "gs": 17,
-      "forma": [
-        "D",
-        "W",
-        "L",
         "W",
         "L"
       ]

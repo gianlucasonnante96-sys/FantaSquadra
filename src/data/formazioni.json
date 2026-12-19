@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T17:29:28.563Z",
+  "aggiornato": "2026-12-19T21:54:08.794Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -30851,57 +30851,57 @@
         "giocatori": [
           {
             "nome": "Svilar",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Balerdi",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ndicka",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Hermoso",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Rensch",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Cristante",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "De Roon",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Lulli",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Soulè",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Dybala",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Malen",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -30952,57 +30952,57 @@
         "giocatori": [
           {
             "nome": "Vicario",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Kalulu",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Bremer",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Lucumì",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Celik",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "McKennie",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Koopmeiners",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Cambiaso",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Conceicao",
-            "perc": 55,
+            "nome": "Gonzalez N.",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Woltemade",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Kolo Muani",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
@@ -31041,13 +31041,13 @@
             "starter": false
           },
           {
-            "nome": "Gonzalez N.",
-            "perc": 60,
+            "nome": "Zhegrova",
+            "perc": 35,
             "starter": false
           },
           {
-            "nome": "Zhegrova",
-            "perc": 35,
+            "nome": "Conceicao",
+            "perc": 60,
             "starter": false
           },
           {
@@ -31783,11 +31783,6 @@
           {
             "nome": "Mout",
             "perc": 25,
-            "starter": false
-          },
-          {
-            "nome": "Folorunsho",
-            "perc": 40,
             "starter": false
           },
           {
