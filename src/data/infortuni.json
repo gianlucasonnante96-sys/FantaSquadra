@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T12:57:55.291Z",
+  "aggiornato": "2026-12-19T17:30:08.047Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -13,12 +13,6 @@
       "stato": "out",
       "rientro": "01/01",
       "descrizione": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
-    },
-    "Vitik": {
-      "squadra": "Bologna",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "Il difensore si è allenato a parte negli ultimi giorni per una tendinopatia achillea al piede sinistro; già non convocato per sabato scorso contro il Como, da valutare in vista di domenica a Firenze."
     },
     "Holm": {
       "squadra": "Bologna",
@@ -296,17 +290,17 @@
       "rientro": "15/01",
       "descrizione": "il cursore di fascia dei giallorossi frenato nel derby del 13 dicembre da una lesione di primo grado al bicipite femorale destro, recuperabile dalla prima metà di gennaio."
     },
-    "Mancini": {
-      "squadra": "Roma",
-      "stato": "dubbio",
-      "rientro": "15/01",
-      "descrizione": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla prima metà di gennaio)."
-    },
     "Wesley": {
       "squadra": "Roma",
       "stato": "out",
       "rientro": "15/01",
       "descrizione": "il brasiliano KO in campionato a Bologna il 5 dicembre vittima di una lesione di grado intermedio del muscolo adduttore lungo della gamba sinistra. Recuperabile dalla prima metà di gennaio."
+    },
+    "Mancini": {
+      "squadra": "Roma",
+      "stato": "dubbio",
+      "rientro": "15/01",
+      "descrizione": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla prima metà di gennaio)."
     },
     "Pellegrini Lo.": {
       "squadra": "Roma",
@@ -343,12 +337,6 @@
       "stato": "out-lungo",
       "rientro": "15/02",
       "descrizione": "il cursore di fascia destra dei granata frenato da una lussazione alla spalla destra da trauma contusivo nel match di Genova (6 dicembre). Operato, recuperabile dalla prima metà di febbraio."
-    },
-    "Rodriguez R.": {
-      "squadra": "Torino",
-      "stato": "out",
-      "rientro": "30/12",
-      "descrizione": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dalla fine di dicembre."
     },
     "Davis K.": {
       "squadra": "Udinese",
