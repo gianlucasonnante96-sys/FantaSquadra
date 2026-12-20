@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-20T13:03:02.620Z",
+  "aggiornato": "2026-12-20T19:03:26.721Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -31296,57 +31296,57 @@
         "giocatori": [
           {
             "nome": "Perri",
-            "perc": 75,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Patterson",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Coco",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ismajli",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Gineitis",
-            "perc": 65,
-            "starter": true
-          },
-          {
-            "nome": "Vlasic",
-            "perc": 60,
+            "nome": "Oristanio",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Casadei",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Mandragora",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Fortini",
-            "perc": 60,
+            "nome": "Braganca",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Gineitis",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Simeone",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Adams C.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -31370,13 +31370,18 @@
             "starter": false
           },
           {
-            "nome": "Braganca",
+            "nome": "Fortini",
             "perc": 60,
             "starter": false
           },
           {
             "nome": "Fitz-Jim",
             "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Vlasic",
+            "perc": 60,
             "starter": false
           },
           {
@@ -31392,11 +31397,6 @@
           {
             "nome": "Ilkhan",
             "perc": 30,
-            "starter": false
-          },
-          {
-            "nome": "Oristanio",
-            "perc": 60,
             "starter": false
           },
           {
@@ -31417,57 +31417,57 @@
         "giocatori": [
           {
             "nome": "Caprile",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Zè Pedro",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Deiola",
-            "perc": 90,
+            "nome": "Mina",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Rodriguez Ju.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Obert",
-            "perc": 90,
+            "nome": "Sugawara",
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Adopo",
-            "perc": 90,
+            "nome": "Deiola",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Winks",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Romano",
-            "perc": 90,
+            "nome": "Adopo",
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Fadera",
-            "perc": 55,
+            "nome": "Obert",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Maldini",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Nzola",
-            "perc": 60,
+            "perc": 100,
             "starter": true
           },
           {
@@ -31491,18 +31491,18 @@
             "starter": false
           },
           {
-            "nome": "Mina",
-            "perc": 55,
-            "starter": false
-          },
-          {
-            "nome": "Sugawara",
-            "perc": 40,
-            "starter": false
-          },
-          {
             "nome": "Grandu",
             "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Romano",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Fadera",
+            "perc": 55,
             "starter": false
           },
           {
@@ -31682,57 +31682,57 @@
         "giocatori": [
           {
             "nome": "Thiam",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Kouadio",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ziolkowski",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Carboni A.",
-            "perc": 60,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Tourè I.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Colombo L.",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Pessina",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Mangas",
-            "perc": 90,
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Akinsanmiro",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Robinson J.",
-            "perc": 90,
-            "starter": true
-          },
-          {
-            "nome": "Mota",
-            "perc": 60,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Varela G.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -31781,13 +31781,13 @@
             "starter": false
           },
           {
-            "nome": "Akinsanmiro",
-            "perc": 60,
+            "nome": "Colpani",
+            "perc": 25,
             "starter": false
           },
           {
-            "nome": "Colpani",
-            "perc": 25,
+            "nome": "Mota",
+            "perc": 60,
             "starter": false
           },
           {
@@ -31811,57 +31811,57 @@
         "giocatori": [
           {
             "nome": "Bijlow",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ehizibue",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Marcandalli",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Vasquez",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ellertsson",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Frendrup",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Sow",
-            "perc": 75,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Traorè Hj.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Mitaj",
-            "perc": 75,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Messias",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Osmajic",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -31947,57 +31947,57 @@
         "giocatori": [
           {
             "nome": "Okoye",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Abankwah",
-            "perc": 90,
+            "nome": "Palma",
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Alaba",
-            "perc": 90,
+            "nome": "Kabasele",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Solet",
-            "perc": 65,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Vojvoda",
-            "perc": 60,
+            "nome": "Abankwah",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Lovric",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Karlstrom",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Ekkelenkamp",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Kamara H.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Zaniolo",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Bayo V.",
-            "perc": 80,
+            "perc": 100,
             "starter": true
           },
           {
@@ -32011,18 +32011,18 @@
             "starter": false
           },
           {
-            "nome": "Arizala",
+            "nome": "Alaba",
             "perc": 60,
             "starter": false
           },
           {
-            "nome": "Kabasele",
+            "nome": "Arizala",
             "perc": 40,
             "starter": false
           },
           {
-            "nome": "Palma",
-            "perc": 50,
+            "nome": "Vojvoda",
+            "perc": 60,
             "starter": false
           },
           {
@@ -32042,7 +32042,7 @@
           },
           {
             "nome": "Chakvetadze",
-            "perc": 60,
+            "perc": 50,
             "starter": false
           },
           {
@@ -32086,57 +32086,57 @@
         "giocatori": [
           {
             "nome": "Sportiello",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Bellanova",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Scalvini",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Kristensen T.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Zappacosta",
-            "perc": 85,
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Pasalic",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Kessiè",
-            "perc": 55,
-            "starter": true
-          },
-          {
-            "nome": "Ederson D.S.",
-            "perc": 55,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Elmas",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "De Ketelaere",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Zalewski",
-            "perc": 60,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Krstovic",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -32165,8 +32165,8 @@
             "starter": false
           },
           {
-            "nome": "Pasalic",
-            "perc": 60,
+            "nome": "Ederson D.S.",
+            "perc": 55,
             "starter": false
           },
           {
@@ -32207,57 +32207,57 @@
         "giocatori": [
           {
             "nome": "Milinkovic-Savic V.",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Di Lorenzo",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Marin R.",
-            "perc": 85,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Badiashile",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
-            "nome": "Olivera",
-            "perc": 60,
-            "starter": true
-          },
-          {
-            "nome": "Zambo Anguissa",
-            "perc": 55,
-            "starter": true
-          },
-          {
-            "nome": "Gilmour",
-            "perc": 80,
+            "nome": "Favasuli",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "McTominay",
-            "perc": 90,
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Gilmour",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Olivera",
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Politano",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Hojlund",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
             "nome": "Lang",
-            "perc": 90,
+            "perc": 100,
             "starter": true
           },
           {
@@ -32271,13 +32271,13 @@
             "starter": false
           },
           {
-            "nome": "Favasuli",
-            "perc": 60,
+            "nome": "Marianucci",
+            "perc": 40,
             "starter": false
           },
           {
-            "nome": "Marianucci",
-            "perc": 40,
+            "nome": "Zambo Anguissa",
+            "perc": 55,
             "starter": false
           },
           {
