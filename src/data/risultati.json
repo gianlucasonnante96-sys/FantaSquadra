@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-19T21:56:56.371Z",
+  "aggiornato": "2026-12-20T13:05:33.894Z",
   "fonte": "fantacalcio.it",
   "giornate": {
     "1": [
@@ -966,8 +966,8 @@
       {
         "casa": "Fiorentina",
         "trasferta": "Bologna",
-        "golCasa": 0,
-        "golTrasferta": 0
+        "golCasa": 1,
+        "golTrasferta": 2
       },
       {
         "casa": "Torino",
