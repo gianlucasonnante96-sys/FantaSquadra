@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-21T00:13:34.769Z",
+  "aggiornato": "2026-12-21T16:39:39.525Z",
   "fonte": "fantacalcio.it",
   "giocatori": [
     {
@@ -7,7 +7,7 @@
       "squadra": "ROM",
       "ruolo": "A",
       "quotazioneIniziale": 34,
-      "quotazioneAttuale": 41,
+      "quotazioneAttuale": 40,
       "fvm": 515
     },
     {
@@ -15,7 +15,7 @@
       "squadra": "INT",
       "ruolo": "A",
       "quotazioneIniziale": 29,
-      "quotazioneAttuale": 38,
+      "quotazioneAttuale": 39,
       "fvm": 380
     },
     {
@@ -23,64 +23,80 @@
       "squadra": "INT",
       "ruolo": "A",
       "quotazioneIniziale": 35,
-      "quotazioneAttuale": 35,
+      "quotazioneAttuale": 36,
       "fvm": 390
-    },
-    {
-      "nome": "Rabiot",
-      "squadra": "MIL",
-      "ruolo": "C",
-      "quotazioneIniziale": 22,
-      "quotazioneAttuale": 31,
-      "fvm": 240
-    },
-    {
-      "nome": "Pulisic",
-      "squadra": "MIL",
-      "ruolo": "C",
-      "quotazioneIniziale": 25,
-      "quotazioneAttuale": 31,
-      "fvm": 215
     },
     {
       "nome": "Krstovic",
       "squadra": "ATA",
       "ruolo": "A",
       "quotazioneIniziale": 18,
-      "quotazioneAttuale": 30,
+      "quotazioneAttuale": 32,
       "fvm": 225
+    },
+    {
+      "nome": "Pulisic",
+      "squadra": "MIL",
+      "ruolo": "C",
+      "quotazioneIniziale": 25,
+      "quotazioneAttuale": 32,
+      "fvm": 215
     },
     {
       "nome": "Paz N.",
       "squadra": "COM",
       "ruolo": "C",
       "quotazioneIniziale": 30,
-      "quotazioneAttuale": 29,
+      "quotazioneAttuale": 30,
       "fvm": 225
-    },
-    {
-      "nome": "Douvikas",
-      "squadra": "COM",
-      "ruolo": "A",
-      "quotazioneIniziale": 20,
-      "quotazioneAttuale": 29,
-      "fvm": 170
     },
     {
       "nome": "Esposito F.P.",
       "squadra": "INT",
       "ruolo": "A",
       "quotazioneIniziale": 16,
-      "quotazioneAttuale": 28,
+      "quotazioneAttuale": 30,
       "fvm": 140
+    },
+    {
+      "nome": "Rabiot",
+      "squadra": "MIL",
+      "ruolo": "C",
+      "quotazioneIniziale": 22,
+      "quotazioneAttuale": 30,
+      "fvm": 240
+    },
+    {
+      "nome": "Douvikas",
+      "squadra": "COM",
+      "ruolo": "A",
+      "quotazioneIniziale": 20,
+      "quotazioneAttuale": 28,
+      "fvm": 170
     },
     {
       "nome": "Zaccagni",
       "squadra": "LAZ",
       "ruolo": "C",
       "quotazioneIniziale": 16,
-      "quotazioneAttuale": 26,
+      "quotazioneAttuale": 27,
       "fvm": 155
+    },
+    {
+      "nome": "Varela G.",
+      "squadra": "MON",
+      "ruolo": "A",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 27,
+      "fvm": 230
+    },
+    {
+      "nome": "Isaksen",
+      "squadra": "LAZ",
+      "ruolo": "C",
+      "quotazioneIniziale": 9,
+      "quotazioneAttuale": 26,
+      "fvm": 145
     },
     {
       "nome": "Soulè",
@@ -99,36 +115,28 @@
       "fvm": 110
     },
     {
-      "nome": "Varela G.",
-      "squadra": "MON",
-      "ruolo": "A",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 25,
-      "fvm": 230
-    },
-    {
-      "nome": "Calhanoglu",
-      "squadra": "INT",
-      "ruolo": "C",
-      "quotazioneIniziale": 27,
-      "quotazioneAttuale": 24,
-      "fvm": 140
-    },
-    {
-      "nome": "De Bruyne",
-      "squadra": "NAP",
-      "ruolo": "C",
-      "quotazioneIniziale": 15,
-      "quotazioneAttuale": 24,
-      "fvm": 85
-    },
-    {
       "nome": "Woltemade",
       "squadra": "JUV",
       "ruolo": "A",
       "quotazioneIniziale": 23,
-      "quotazioneAttuale": 24,
+      "quotazioneAttuale": 25,
       "fvm": 80
+    },
+    {
+      "nome": "Noslin",
+      "squadra": "LAZ",
+      "ruolo": "A",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 24,
+      "fvm": 165
+    },
+    {
+      "nome": "Ramon",
+      "squadra": "COM",
+      "ruolo": "D",
+      "quotazioneIniziale": 10,
+      "quotazioneAttuale": 23,
+      "fvm": 100
     },
     {
       "nome": "Calò",
@@ -139,20 +147,28 @@
       "fvm": 103
     },
     {
-      "nome": "Isaksen",
-      "squadra": "LAZ",
+      "nome": "Calhanoglu",
+      "squadra": "INT",
       "ruolo": "C",
-      "quotazioneIniziale": 9,
+      "quotazioneIniziale": 27,
       "quotazioneAttuale": 23,
-      "fvm": 145
+      "fvm": 140
     },
     {
-      "nome": "Noslin",
-      "squadra": "LAZ",
-      "ruolo": "A",
-      "quotazioneIniziale": 6,
+      "nome": "De Bruyne",
+      "squadra": "NAP",
+      "ruolo": "C",
+      "quotazioneIniziale": 15,
       "quotazioneAttuale": 23,
-      "fvm": 165
+      "fvm": 85
+    },
+    {
+      "nome": "Schmid",
+      "squadra": "FRO",
+      "ruolo": "C",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 23,
+      "fvm": 70
     },
     {
       "nome": "Moreira",
@@ -163,20 +179,36 @@
       "fvm": 110
     },
     {
-      "nome": "Ramon",
-      "squadra": "COM",
-      "ruolo": "D",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 22,
-      "fvm": 100
-    },
-    {
       "nome": "Ghedjemis",
       "squadra": "FRO",
       "ruolo": "A",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 22,
       "fvm": 85
+    },
+    {
+      "nome": "Barella",
+      "squadra": "INT",
+      "ruolo": "C",
+      "quotazioneIniziale": 17,
+      "quotazioneAttuale": 22,
+      "fvm": 68
+    },
+    {
+      "nome": "Frattesi",
+      "squadra": "LAZ",
+      "ruolo": "C",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 22,
+      "fvm": 153
+    },
+    {
+      "nome": "McTominay",
+      "squadra": "NAP",
+      "ruolo": "C",
+      "quotazioneIniziale": 28,
+      "quotazioneAttuale": 22,
+      "fvm": 170
     },
     {
       "nome": "Adams C.",
@@ -187,44 +219,60 @@
       "fvm": 77
     },
     {
-      "nome": "Schmid",
-      "squadra": "FRO",
-      "ruolo": "C",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 22,
-      "fvm": 70
-    },
-    {
-      "nome": "Frattesi",
-      "squadra": "LAZ",
-      "ruolo": "C",
-      "quotazioneIniziale": 7,
+      "nome": "Esposito Se.",
+      "squadra": "SAS",
+      "ruolo": "A",
+      "quotazioneIniziale": 13,
       "quotazioneAttuale": 21,
-      "fvm": 153
-    },
-    {
-      "nome": "Wesley",
-      "squadra": "ROM",
-      "ruolo": "D",
-      "quotazioneIniziale": 17,
-      "quotazioneAttuale": 21,
-      "fvm": 95
-    },
-    {
-      "nome": "McTominay",
-      "squadra": "NAP",
-      "ruolo": "C",
-      "quotazioneIniziale": 28,
-      "quotazioneAttuale": 20,
-      "fvm": 170
+      "fvm": 23
     },
     {
       "nome": "Osmajic",
       "squadra": "GEN",
       "ruolo": "A",
       "quotazioneIniziale": 8,
-      "quotazioneAttuale": 20,
+      "quotazioneAttuale": 21,
       "fvm": 96
+    },
+    {
+      "nome": "Raimondo",
+      "squadra": "FRO",
+      "ruolo": "A",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 20,
+      "fvm": 50
+    },
+    {
+      "nome": "Hojlund",
+      "squadra": "NAP",
+      "ruolo": "A",
+      "quotazioneIniziale": 28,
+      "quotazioneAttuale": 20,
+      "fvm": 120
+    },
+    {
+      "nome": "Pellegrino M.",
+      "squadra": "FIO",
+      "ruolo": "A",
+      "quotazioneIniziale": 15,
+      "quotazioneAttuale": 20,
+      "fvm": 70
+    },
+    {
+      "nome": "Wesley",
+      "squadra": "ROM",
+      "ruolo": "D",
+      "quotazioneIniziale": 17,
+      "quotazioneAttuale": 20,
+      "fvm": 95
+    },
+    {
+      "nome": "Zalewski",
+      "squadra": "ATA",
+      "ruolo": "C",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 19,
+      "fvm": 45
     },
     {
       "nome": "Maldini",
@@ -235,36 +283,12 @@
       "fvm": 45
     },
     {
-      "nome": "Pobega",
-      "squadra": "BOL",
+      "nome": "Messias",
+      "squadra": "GEN",
       "ruolo": "C",
-      "quotazioneIniziale": 6,
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 19,
-      "fvm": 23
-    },
-    {
-      "nome": "Orsolini",
-      "squadra": "BOL",
-      "ruolo": "C",
-      "quotazioneIniziale": 26,
-      "quotazioneAttuale": 19,
-      "fvm": 100
-    },
-    {
-      "nome": "Esposito Se.",
-      "squadra": "SAS",
-      "ruolo": "A",
-      "quotazioneIniziale": 13,
-      "quotazioneAttuale": 19,
-      "fvm": 23
-    },
-    {
-      "nome": "Baturina",
-      "squadra": "COM",
-      "ruolo": "C",
-      "quotazioneIniziale": 19,
-      "quotazioneAttuale": 19,
-      "fvm": 82
+      "fvm": 28
     },
     {
       "nome": "Dimarco",
@@ -273,14 +297,6 @@
       "quotazioneIniziale": 32,
       "quotazioneAttuale": 19,
       "fvm": 115
-    },
-    {
-      "nome": "Barella",
-      "squadra": "INT",
-      "ruolo": "C",
-      "quotazioneIniziale": 17,
-      "quotazioneAttuale": 19,
-      "fvm": 68
     },
     {
       "nome": "Bremer",
@@ -299,22 +315,6 @@
       "fvm": 70
     },
     {
-      "nome": "Taylor K.",
-      "squadra": "LAZ",
-      "ruolo": "C",
-      "quotazioneIniziale": 13,
-      "quotazioneAttuale": 19,
-      "fvm": 67
-    },
-    {
-      "nome": "Hojlund",
-      "squadra": "NAP",
-      "ruolo": "A",
-      "quotazioneIniziale": 28,
-      "quotazioneAttuale": 19,
-      "fvm": 120
-    },
-    {
       "nome": "Simeone",
       "squadra": "TOR",
       "ruolo": "A",
@@ -323,20 +323,12 @@
       "fvm": 61
     },
     {
-      "nome": "Zalewski",
-      "squadra": "ATA",
+      "nome": "Pobega",
+      "squadra": "BOL",
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 18,
-      "fvm": 45
-    },
-    {
-      "nome": "Miranda J.",
-      "squadra": "BOL",
-      "ruolo": "D",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 18,
-      "fvm": 45
+      "fvm": 23
     },
     {
       "nome": "Bernardeschi",
@@ -347,28 +339,36 @@
       "fvm": 38
     },
     {
-      "nome": "Raimondo",
+      "nome": "Orsolini",
+      "squadra": "BOL",
+      "ruolo": "C",
+      "quotazioneIniziale": 26,
+      "quotazioneAttuale": 18,
+      "fvm": 100
+    },
+    {
+      "nome": "Baturina",
+      "squadra": "COM",
+      "ruolo": "C",
+      "quotazioneIniziale": 19,
+      "quotazioneAttuale": 18,
+      "fvm": 82
+    },
+    {
+      "nome": "Kvernadze",
       "squadra": "FRO",
       "ruolo": "A",
-      "quotazioneIniziale": 7,
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 18,
-      "fvm": 50
+      "fvm": 42
     },
     {
-      "nome": "Messias",
-      "squadra": "GEN",
+      "nome": "Taylor K.",
+      "squadra": "LAZ",
       "ruolo": "C",
-      "quotazioneIniziale": 3,
+      "quotazioneIniziale": 13,
       "quotazioneAttuale": 18,
-      "fvm": 28
-    },
-    {
-      "nome": "Zielinski",
-      "squadra": "INT",
-      "ruolo": "C",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 18,
-      "fvm": 35
+      "fvm": 67
     },
     {
       "nome": "Leao",
@@ -379,12 +379,12 @@
       "fvm": 75
     },
     {
-      "nome": "Pellegrino M.",
-      "squadra": "FIO",
-      "ruolo": "A",
-      "quotazioneIniziale": 15,
+      "nome": "Politano",
+      "squadra": "NAP",
+      "ruolo": "C",
+      "quotazioneIniziale": 10,
       "quotazioneAttuale": 18,
-      "fvm": 70
+      "fvm": 37
     },
     {
       "nome": "Ekkelenkamp",
@@ -403,12 +403,12 @@
       "fvm": 43
     },
     {
-      "nome": "De Ketelaere",
-      "squadra": "ATA",
-      "ruolo": "A",
-      "quotazioneIniziale": 17,
+      "nome": "Miranda J.",
+      "squadra": "BOL",
+      "ruolo": "D",
+      "quotazioneIniziale": 8,
       "quotazioneAttuale": 17,
-      "fvm": 64
+      "fvm": 45
     },
     {
       "nome": "Da Cunha",
@@ -419,22 +419,6 @@
       "fvm": 63
     },
     {
-      "nome": "Kvernadze",
-      "squadra": "FRO",
-      "ruolo": "A",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 17,
-      "fvm": 42
-    },
-    {
-      "nome": "Carlos Augusto",
-      "squadra": "INT",
-      "ruolo": "D",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 17,
-      "fvm": 35
-    },
-    {
       "nome": "Diouf",
       "squadra": "INT",
       "ruolo": "C",
@@ -443,12 +427,28 @@
       "fvm": 53
     },
     {
-      "nome": "Politano",
-      "squadra": "NAP",
+      "nome": "Zielinski",
+      "squadra": "INT",
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 17,
-      "fvm": 37
+      "fvm": 35
+    },
+    {
+      "nome": "Koopmeiners",
+      "squadra": "JUV",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 17,
+      "fvm": 12
+    },
+    {
+      "nome": "Tavares N.",
+      "squadra": "LAZ",
+      "ruolo": "D",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 17,
+      "fvm": 75
     },
     {
       "nome": "Cristante",
@@ -459,28 +459,20 @@
       "fvm": 51
     },
     {
-      "nome": "Dybala",
-      "squadra": "ROM",
-      "ruolo": "A",
-      "quotazioneIniziale": 14,
-      "quotazioneAttuale": 17,
-      "fvm": 40
-    },
-    {
-      "nome": "Hainaut",
-      "squadra": "VEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 17,
-      "fvm": 41
-    },
-    {
-      "nome": "Mastantuono",
-      "squadra": "FIO",
+      "nome": "Zaniolo",
+      "squadra": "UDI",
       "ruolo": "C",
-      "quotazioneIniziale": 12,
+      "quotazioneIniziale": 18,
       "quotazioneAttuale": 17,
-      "fvm": 60
+      "fvm": 75
+    },
+    {
+      "nome": "De Ketelaere",
+      "squadra": "ATA",
+      "ruolo": "A",
+      "quotazioneIniziale": 17,
+      "quotazioneAttuale": 16,
+      "fvm": 64
     },
     {
       "nome": "Skorupski",
@@ -491,12 +483,20 @@
       "fvm": 29
     },
     {
-      "nome": "Kaiki",
-      "squadra": "COM",
+      "nome": "Mandragora",
+      "squadra": "TOR",
+      "ruolo": "C",
+      "quotazioneIniziale": 9,
+      "quotazioneAttuale": 16,
+      "fvm": 32
+    },
+    {
+      "nome": "Carlos Augusto",
+      "squadra": "INT",
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 16,
-      "fvm": 18
+      "fvm": 35
     },
     {
       "nome": "Sucic P.",
@@ -507,20 +507,12 @@
       "fvm": 32
     },
     {
-      "nome": "Koopmeiners",
-      "squadra": "JUV",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
+      "nome": "Bonny",
+      "squadra": "INT",
+      "ruolo": "A",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 16,
       "fvm": 12
-    },
-    {
-      "nome": "Tavares N.",
-      "squadra": "LAZ",
-      "ruolo": "D",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 16,
-      "fvm": 75
     },
     {
       "nome": "Coulibaly L.",
@@ -539,28 +531,12 @@
       "fvm": 42
     },
     {
-      "nome": "Ramos G.",
-      "squadra": "MIL",
-      "ruolo": "A",
-      "quotazioneIniziale": 27,
-      "quotazioneAttuale": 16,
-      "fvm": 120
-    },
-    {
       "nome": "Mangas",
       "squadra": "MON",
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 16,
       "fvm": 26
-    },
-    {
-      "nome": "Hermoso",
-      "squadra": "ROM",
-      "ruolo": "D",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 16,
-      "fvm": 45
     },
     {
       "nome": "Konè M.",
@@ -571,12 +547,36 @@
       "fvm": 45
     },
     {
-      "nome": "Zaniolo",
-      "squadra": "UDI",
-      "ruolo": "C",
-      "quotazioneIniziale": 18,
+      "nome": "Dybala",
+      "squadra": "ROM",
+      "ruolo": "A",
+      "quotazioneIniziale": 14,
       "quotazioneAttuale": 16,
-      "fvm": 75
+      "fvm": 40
+    },
+    {
+      "nome": "Hainaut",
+      "squadra": "VEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 16,
+      "fvm": 41
+    },
+    {
+      "nome": "Mastantuono",
+      "squadra": "FIO",
+      "ruolo": "C",
+      "quotazioneIniziale": 12,
+      "quotazioneAttuale": 16,
+      "fvm": 60
+    },
+    {
+      "nome": "Cissè A.",
+      "squadra": "MIL",
+      "ruolo": "C",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 16,
+      "fvm": 90
     },
     {
       "nome": "Balerdi",
@@ -595,20 +595,52 @@
       "fvm": 60
     },
     {
-      "nome": "Lang",
-      "squadra": "NAP",
-      "ruolo": "A",
-      "quotazioneIniziale": 3,
+      "nome": "Kaiki",
+      "squadra": "COM",
+      "ruolo": "D",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 15,
-      "fvm": 27
+      "fvm": 18
     },
     {
-      "nome": "Svilar",
-      "squadra": "ROM",
-      "ruolo": "P",
-      "quotazioneIniziale": 18,
+      "nome": "Jimenez A.",
+      "squadra": "FIO",
+      "ruolo": "D",
+      "quotazioneIniziale": 8,
       "quotazioneAttuale": 15,
-      "fvm": 65
+      "fvm": 31
+    },
+    {
+      "nome": "Conceicao",
+      "squadra": "JUV",
+      "ruolo": "C",
+      "quotazioneIniziale": 12,
+      "quotazioneAttuale": 15,
+      "fvm": 35
+    },
+    {
+      "nome": "Kolo Muani",
+      "squadra": "JUV",
+      "ruolo": "A",
+      "quotazioneIniziale": 26,
+      "quotazioneAttuale": 15,
+      "fvm": 60
+    },
+    {
+      "nome": "Ramos G.",
+      "squadra": "MIL",
+      "ruolo": "A",
+      "quotazioneIniziale": 27,
+      "quotazioneAttuale": 15,
+      "fvm": 120
+    },
+    {
+      "nome": "Hermoso",
+      "squadra": "ROM",
+      "ruolo": "D",
+      "quotazioneIniziale": 10,
+      "quotazioneAttuale": 15,
+      "fvm": 45
     },
     {
       "nome": "Castro S.",
@@ -635,12 +667,12 @@
       "fvm": 55
     },
     {
-      "nome": "Cissè A.",
-      "squadra": "MIL",
+      "nome": "Elmas",
+      "squadra": "ATA",
       "ruolo": "C",
-      "quotazioneIniziale": 3,
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 15,
-      "fvm": 90
+      "fvm": 60
     },
     {
       "nome": "Cambiaghi",
@@ -651,62 +683,6 @@
       "fvm": 35
     },
     {
-      "nome": "Adopo",
-      "squadra": "CAG",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 14,
-      "fvm": 18
-    },
-    {
-      "nome": "Jimenez A.",
-      "squadra": "FIO",
-      "ruolo": "D",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 14,
-      "fvm": 31
-    },
-    {
-      "nome": "Mandragora",
-      "squadra": "TOR",
-      "ruolo": "C",
-      "quotazioneIniziale": 9,
-      "quotazioneAttuale": 14,
-      "fvm": 32
-    },
-    {
-      "nome": "Oyono A.",
-      "squadra": "FRO",
-      "ruolo": "D",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 14,
-      "fvm": 15
-    },
-    {
-      "nome": "Masini",
-      "squadra": "FRO",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 14,
-      "fvm": 23
-    },
-    {
-      "nome": "Bonny",
-      "squadra": "INT",
-      "ruolo": "A",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 14,
-      "fvm": 12
-    },
-    {
-      "nome": "Zhegrova",
-      "squadra": "JUV",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 14,
-      "fvm": 18
-    },
-    {
       "nome": "Alajbegovic",
       "squadra": "JUV",
       "ruolo": "C",
@@ -715,12 +691,12 @@
       "fvm": 25
     },
     {
-      "nome": "Kolo Muani",
-      "squadra": "JUV",
-      "ruolo": "A",
-      "quotazioneIniziale": 26,
+      "nome": "Dele-Bashiru",
+      "squadra": "LAZ",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
       "quotazioneAttuale": 14,
-      "fvm": 60
+      "fvm": 10
     },
     {
       "nome": "Maignan",
@@ -739,6 +715,14 @@
       "fvm": 16
     },
     {
+      "nome": "Lang",
+      "squadra": "NAP",
+      "ruolo": "A",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 14,
+      "fvm": 27
+    },
+    {
       "nome": "Laurientè",
       "squadra": "SAS",
       "ruolo": "A",
@@ -753,14 +737,6 @@
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 14,
       "fvm": 13
-    },
-    {
-      "nome": "Molina N.",
-      "squadra": "ROM",
-      "ruolo": "D",
-      "quotazioneIniziale": 18,
-      "quotazioneAttuale": 14,
-      "fvm": 35
     },
     {
       "nome": "Romero D.",
@@ -779,12 +755,12 @@
       "fvm": 18
     },
     {
-      "nome": "Elmas",
+      "nome": "Kessiè",
       "squadra": "ATA",
       "ruolo": "C",
-      "quotazioneIniziale": 7,
+      "quotazioneIniziale": 12,
       "quotazioneAttuale": 14,
-      "fvm": 60
+      "fvm": 22
     },
     {
       "nome": "Scamacca",
@@ -793,6 +769,22 @@
       "quotazioneIniziale": 19,
       "quotazioneAttuale": 13,
       "fvm": 25
+    },
+    {
+      "nome": "Caprile",
+      "squadra": "CAG",
+      "ruolo": "P",
+      "quotazioneIniziale": 9,
+      "quotazioneAttuale": 13,
+      "fvm": 26
+    },
+    {
+      "nome": "Adopo",
+      "squadra": "CAG",
+      "ruolo": "C",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 13,
+      "fvm": 18
     },
     {
       "nome": "Mendy P.",
@@ -811,6 +803,22 @@
       "fvm": 28
     },
     {
+      "nome": "Oyono A.",
+      "squadra": "FRO",
+      "ruolo": "D",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 13,
+      "fvm": 15
+    },
+    {
+      "nome": "Masini",
+      "squadra": "FRO",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 13,
+      "fvm": 23
+    },
+    {
       "nome": "McKennie",
       "squadra": "JUV",
       "ruolo": "C",
@@ -819,12 +827,12 @@
       "fvm": 52
     },
     {
-      "nome": "Conceicao",
+      "nome": "Zhegrova",
       "squadra": "JUV",
       "ruolo": "C",
-      "quotazioneIniziale": 12,
+      "quotazioneIniziale": 6,
       "quotazioneAttuale": 13,
-      "fvm": 35
+      "fvm": 18
     },
     {
       "nome": "Provstgaard",
@@ -841,6 +849,14 @@
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 13,
       "fvm": 29
+    },
+    {
+      "nome": "Belahyane",
+      "squadra": "LAZ",
+      "ruolo": "C",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 13,
+      "fvm": 18
     },
     {
       "nome": "Modric",
@@ -867,6 +883,22 @@
       "fvm": 23
     },
     {
+      "nome": "Gilmour",
+      "squadra": "NAP",
+      "ruolo": "C",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 13,
+      "fvm": 11
+    },
+    {
+      "nome": "Svilar",
+      "squadra": "ROM",
+      "ruolo": "P",
+      "quotazioneIniziale": 18,
+      "quotazioneAttuale": 13,
+      "fvm": 65
+    },
+    {
       "nome": "Pisilli",
       "squadra": "ROM",
       "ruolo": "C",
@@ -883,12 +915,20 @@
       "fvm": 16
     },
     {
-      "nome": "Berardi",
-      "squadra": "SAS",
-      "ruolo": "A",
+      "nome": "Molina N.",
+      "squadra": "ROM",
+      "ruolo": "D",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 13,
-      "fvm": 58
+      "fvm": 35
+    },
+    {
+      "nome": "Vicario",
+      "squadra": "JUV",
+      "ruolo": "P",
+      "quotazioneIniziale": 16,
+      "quotazioneAttuale": 13,
+      "fvm": 45
     },
     {
       "nome": "Lulli",
@@ -899,20 +939,20 @@
       "fvm": 26
     },
     {
-      "nome": "Kessiè",
-      "squadra": "ATA",
-      "ruolo": "C",
-      "quotazioneIniziale": 12,
-      "quotazioneAttuale": 13,
-      "fvm": 22
-    },
-    {
       "nome": "Belghali",
       "squadra": "TOR",
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 13,
       "fvm": 20
+    },
+    {
+      "nome": "Mbangula",
+      "squadra": "BOL",
+      "ruolo": "C",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 13,
+      "fvm": 11
     },
     {
       "nome": "Casale",
@@ -931,14 +971,6 @@
       "fvm": 25
     },
     {
-      "nome": "Caprile",
-      "squadra": "CAG",
-      "ruolo": "P",
-      "quotazioneIniziale": 9,
-      "quotazioneAttuale": 12,
-      "fvm": 26
-    },
-    {
       "nome": "Romano",
       "squadra": "CAG",
       "ruolo": "C",
@@ -955,12 +987,12 @@
       "fvm": 15
     },
     {
-      "nome": "Baldanzi",
-      "squadra": "GEN",
+      "nome": "Zerbin",
+      "squadra": "FRO",
       "ruolo": "C",
-      "quotazioneIniziale": 11,
+      "quotazioneIniziale": 5,
       "quotazioneAttuale": 12,
-      "fvm": 16
+      "fvm": 20
     },
     {
       "nome": "Bisseck",
@@ -971,20 +1003,20 @@
       "fvm": 20
     },
     {
-      "nome": "Belahyane",
-      "squadra": "LAZ",
-      "ruolo": "C",
-      "quotazioneIniziale": 1,
+      "nome": "Tomori",
+      "squadra": "MIL",
+      "ruolo": "D",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 12,
-      "fvm": 18
+      "fvm": 12
     },
     {
-      "nome": "Gilmour",
-      "squadra": "NAP",
+      "nome": "Jashari",
+      "squadra": "MIL",
       "ruolo": "C",
-      "quotazioneIniziale": 3,
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 12,
-      "fvm": 11
+      "fvm": 25
     },
     {
       "nome": "Lobotka",
@@ -995,20 +1027,28 @@
       "fvm": 12
     },
     {
-      "nome": "Ndicka",
-      "squadra": "ROM",
-      "ruolo": "D",
-      "quotazioneIniziale": 13,
+      "nome": "Berardi",
+      "squadra": "SAS",
+      "ruolo": "A",
+      "quotazioneIniziale": 18,
       "quotazioneAttuale": 12,
-      "fvm": 30
+      "fvm": 58
     },
     {
-      "nome": "Stankovic F.",
-      "squadra": "VEN",
-      "ruolo": "P",
-      "quotazioneIniziale": 6,
+      "nome": "Abankwah",
+      "squadra": "UDI",
+      "ruolo": "D",
+      "quotazioneIniziale": 1,
       "quotazioneAttuale": 12,
-      "fvm": 14
+      "fvm": 15
+    },
+    {
+      "nome": "Adams A.",
+      "squadra": "VEN",
+      "ruolo": "A",
+      "quotazioneIniziale": 12,
+      "quotazioneAttuale": 12,
+      "fvm": 21
     },
     {
       "nome": "Couto",
@@ -1019,14 +1059,6 @@
       "fvm": 31
     },
     {
-      "nome": "Vicario",
-      "squadra": "JUV",
-      "ruolo": "P",
-      "quotazioneIniziale": 16,
-      "quotazioneAttuale": 12,
-      "fvm": 45
-    },
-    {
       "nome": "Bobcek",
       "squadra": "FRO",
       "ruolo": "A",
@@ -1035,44 +1067,12 @@
       "fvm": 52
     },
     {
-      "nome": "Hutchinson",
-      "squadra": "MIL",
-      "ruolo": "C",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 12,
-      "fvm": 14
-    },
-    {
-      "nome": "Mbangula",
+      "nome": "Piccoli",
       "squadra": "BOL",
-      "ruolo": "C",
+      "ruolo": "A",
       "quotazioneIniziale": 8,
-      "quotazioneAttuale": 12,
+      "quotazioneAttuale": 11,
       "fvm": 11
-    },
-    {
-      "nome": "Carnesecchi",
-      "squadra": "ATA",
-      "ruolo": "P",
-      "quotazioneIniziale": 16,
-      "quotazioneAttuale": 11,
-      "fvm": 20
-    },
-    {
-      "nome": "Caqueret",
-      "squadra": "COM",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 11,
-      "fvm": 12
-    },
-    {
-      "nome": "Liberali",
-      "squadra": "COM",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 11,
-      "fvm": 13
     },
     {
       "nome": "Bracaglia",
@@ -1091,20 +1091,20 @@
       "fvm": 23
     },
     {
+      "nome": "Baldanzi",
+      "squadra": "GEN",
+      "ruolo": "C",
+      "quotazioneIniziale": 11,
+      "quotazioneAttuale": 11,
+      "fvm": 16
+    },
+    {
       "nome": "Boga",
       "squadra": "JUV",
       "ruolo": "A",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 11,
       "fvm": 14
-    },
-    {
-      "nome": "Dele-Bashiru",
-      "squadra": "LAZ",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 11,
-      "fvm": 10
     },
     {
       "nome": "Cancellieri",
@@ -1123,18 +1123,26 @@
       "fvm": 17
     },
     {
-      "nome": "Tomori",
-      "squadra": "MIL",
-      "ruolo": "D",
-      "quotazioneIniziale": 7,
+      "nome": "N'Dri",
+      "squadra": "LEC",
+      "ruolo": "A",
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 11,
-      "fvm": 12
+      "fvm": 11
     },
     {
-      "nome": "Jashari",
+      "nome": "Pavlovic",
       "squadra": "MIL",
+      "ruolo": "D",
+      "quotazioneIniziale": 14,
+      "quotazioneAttuale": 11,
+      "fvm": 40
+    },
+    {
+      "nome": "Pessina",
+      "squadra": "MON",
       "ruolo": "C",
-      "quotazioneIniziale": 4,
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 11,
       "fvm": 25
     },
@@ -1163,6 +1171,14 @@
       "fvm": 12
     },
     {
+      "nome": "Ndicka",
+      "squadra": "ROM",
+      "ruolo": "D",
+      "quotazioneIniziale": 13,
+      "quotazioneAttuale": 11,
+      "fvm": 30
+    },
+    {
       "nome": "Adzic",
       "squadra": "SAS",
       "ruolo": "C",
@@ -1171,28 +1187,28 @@
       "fvm": 20
     },
     {
-      "nome": "Bakola",
-      "squadra": "SAS",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 11,
-      "fvm": 10
-    },
-    {
-      "nome": "Abankwah",
-      "squadra": "UDI",
-      "ruolo": "D",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 11,
-      "fvm": 15
-    },
-    {
-      "nome": "Adams A.",
+      "nome": "Stankovic F.",
       "squadra": "VEN",
-      "ruolo": "A",
-      "quotazioneIniziale": 12,
+      "ruolo": "P",
+      "quotazioneIniziale": 6,
       "quotazioneAttuale": 11,
-      "fvm": 21
+      "fvm": 14
+    },
+    {
+      "nome": "Theate",
+      "squadra": "BOL",
+      "ruolo": "D",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 11,
+      "fvm": 11
+    },
+    {
+      "nome": "Hutchinson",
+      "squadra": "MIL",
+      "ruolo": "C",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 11,
+      "fvm": 14
     },
     {
       "nome": "Nzola",
@@ -1201,6 +1217,14 @@
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 11,
       "fvm": 15
+    },
+    {
+      "nome": "Carnesecchi",
+      "squadra": "ATA",
+      "ruolo": "P",
+      "quotazioneIniziale": 16,
+      "quotazioneAttuale": 10,
+      "fvm": 20
     },
     {
       "nome": "Samardzic",
@@ -1219,36 +1243,28 @@
       "fvm": 7
     },
     {
+      "nome": "Caqueret",
+      "squadra": "COM",
+      "ruolo": "C",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 10,
+      "fvm": 12
+    },
+    {
+      "nome": "Liberali",
+      "squadra": "COM",
+      "ruolo": "C",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 10,
+      "fvm": 13
+    },
+    {
       "nome": "Fabbian",
       "squadra": "PAR",
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 10,
       "fvm": 13
-    },
-    {
-      "nome": "Palmisani",
-      "squadra": "FRO",
-      "ruolo": "P",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 10,
-      "fvm": 24
-    },
-    {
-      "nome": "Monterisi",
-      "squadra": "FRO",
-      "ruolo": "D",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 10,
-      "fvm": 9
-    },
-    {
-      "nome": "Zerbin",
-      "squadra": "FRO",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 10,
-      "fvm": 20
     },
     {
       "nome": "Bastoni",
@@ -1259,14 +1275,6 @@
       "fvm": 28
     },
     {
-      "nome": "Yildiz",
-      "squadra": "JUV",
-      "ruolo": "A",
-      "quotazioneIniziale": 23,
-      "quotazioneAttuale": 10,
-      "fvm": 55
-    },
-    {
       "nome": "Dia",
       "squadra": "LAZ",
       "ruolo": "A",
@@ -1275,28 +1283,12 @@
       "fvm": 20
     },
     {
-      "nome": "N'Dri",
-      "squadra": "LEC",
-      "ruolo": "A",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 10,
-      "fvm": 11
-    },
-    {
-      "nome": "Pavlovic",
-      "squadra": "MIL",
-      "ruolo": "D",
-      "quotazioneIniziale": 14,
-      "quotazioneAttuale": 10,
-      "fvm": 40
-    },
-    {
-      "nome": "Vergara",
+      "nome": "Di Lorenzo",
       "squadra": "NAP",
-      "ruolo": "C",
-      "quotazioneIniziale": 8,
+      "ruolo": "D",
+      "quotazioneIniziale": 12,
       "quotazioneAttuale": 10,
-      "fvm": 10
+      "fvm": 14
     },
     {
       "nome": "Lukaku",
@@ -1315,6 +1307,22 @@
       "fvm": 12
     },
     {
+      "nome": "Bakola",
+      "squadra": "SAS",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 10,
+      "fvm": 10
+    },
+    {
+      "nome": "Thorstvedt",
+      "squadra": "SAS",
+      "ruolo": "C",
+      "quotazioneIniziale": 10,
+      "quotazioneAttuale": 10,
+      "fvm": 20
+    },
+    {
       "nome": "Bowie",
       "squadra": "SAS",
       "ruolo": "A",
@@ -1331,14 +1339,6 @@
       "fvm": 8
     },
     {
-      "nome": "Davis K.",
-      "squadra": "UDI",
-      "ruolo": "A",
-      "quotazioneIniziale": 19,
-      "quotazioneAttuale": 10,
-      "fvm": 25
-    },
-    {
       "nome": "Goglichidze",
       "squadra": "MON",
       "ruolo": "D",
@@ -1353,14 +1353,6 @@
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 10,
       "fvm": 15
-    },
-    {
-      "nome": "Theate",
-      "squadra": "BOL",
-      "ruolo": "D",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 10,
-      "fvm": 11
     },
     {
       "nome": "Goncalves P.",
@@ -1403,20 +1395,20 @@
       "fvm": 14
     },
     {
-      "nome": "Perrone",
-      "squadra": "COM",
-      "ruolo": "C",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 9,
-      "fvm": 20
-    },
-    {
       "nome": "Gudmundsson A.",
       "squadra": "LAZ",
       "ruolo": "C",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 9,
       "fvm": 10
+    },
+    {
+      "nome": "Monterisi",
+      "squadra": "FRO",
+      "ruolo": "D",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 9,
+      "fvm": 9
     },
     {
       "nome": "Traorè Hj.",
@@ -1459,12 +1451,28 @@
       "fvm": 20
     },
     {
+      "nome": "Yildiz",
+      "squadra": "JUV",
+      "ruolo": "A",
+      "quotazioneIniziale": 23,
+      "quotazioneAttuale": 9,
+      "fvm": 55
+    },
+    {
       "nome": "Ratkov",
       "squadra": "LAZ",
       "ruolo": "A",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 9,
       "fvm": 22
+    },
+    {
+      "nome": "Musah",
+      "squadra": "MIL",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 9,
+      "fvm": 18
     },
     {
       "nome": "Chukwueze",
@@ -1475,28 +1483,20 @@
       "fvm": 15
     },
     {
-      "nome": "Kouadio",
-      "squadra": "MON",
-      "ruolo": "D",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 9,
-      "fvm": 14
-    },
-    {
-      "nome": "Pessina",
+      "nome": "Akinsanmiro",
       "squadra": "MON",
       "ruolo": "C",
-      "quotazioneIniziale": 7,
+      "quotazioneIniziale": 6,
       "quotazioneAttuale": 9,
-      "fvm": 25
+      "fvm": 10
     },
     {
-      "nome": "Di Lorenzo",
+      "nome": "Vergara",
       "squadra": "NAP",
-      "ruolo": "D",
-      "quotazioneIniziale": 12,
+      "ruolo": "C",
+      "quotazioneIniziale": 8,
       "quotazioneAttuale": 9,
-      "fvm": 14
+      "fvm": 10
     },
     {
       "nome": "Elphege",
@@ -1513,6 +1513,14 @@
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 9,
       "fvm": 30
+    },
+    {
+      "nome": "Volpato",
+      "squadra": "SAS",
+      "ruolo": "C",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 9,
+      "fvm": 5
     },
     {
       "nome": "Comuzzo",
@@ -1539,12 +1547,28 @@
       "fvm": 10
     },
     {
+      "nome": "Gineitis",
+      "squadra": "TOR",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 9,
+      "fvm": 8
+    },
+    {
       "nome": "Vlasic",
       "squadra": "TOR",
       "ruolo": "C",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 9,
       "fvm": 32
+    },
+    {
+      "nome": "Davis K.",
+      "squadra": "UDI",
+      "ruolo": "A",
+      "quotazioneIniziale": 19,
+      "quotazioneAttuale": 9,
+      "fvm": 25
     },
     {
       "nome": "Basic",
@@ -1555,12 +1579,12 @@
       "fvm": 13
     },
     {
-      "nome": "Birligea",
-      "squadra": "FRO",
-      "ruolo": "A",
-      "quotazioneIniziale": 5,
+      "nome": "Perri",
+      "squadra": "TOR",
+      "ruolo": "P",
+      "quotazioneIniziale": 9,
       "quotazioneAttuale": 9,
-      "fvm": 10
+      "fvm": 7
     },
     {
       "nome": "Zeballos",
@@ -1579,12 +1603,44 @@
       "fvm": 12
     },
     {
+      "nome": "Lovric",
+      "squadra": "UDI",
+      "ruolo": "C",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 9,
+      "fvm": 12
+    },
+    {
+      "nome": "Darmian",
+      "squadra": "BOL",
+      "ruolo": "D",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 9,
+      "fvm": 11
+    },
+    {
+      "nome": "Odgaard",
+      "squadra": "BOL",
+      "ruolo": "C",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 8,
+      "fvm": 20
+    },
+    {
       "nome": "Dallinga",
       "squadra": "BOL",
       "ruolo": "A",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 8,
       "fvm": 10
+    },
+    {
+      "nome": "Kempf",
+      "squadra": "COM",
+      "ruolo": "D",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 8,
+      "fvm": 11
     },
     {
       "nome": "Valle",
@@ -1603,6 +1659,14 @@
       "fvm": 14
     },
     {
+      "nome": "Perrone",
+      "squadra": "COM",
+      "ruolo": "C",
+      "quotazioneIniziale": 10,
+      "quotazioneAttuale": 8,
+      "fvm": 20
+    },
+    {
       "nome": "Atta",
       "squadra": "FIO",
       "ruolo": "C",
@@ -1611,12 +1675,12 @@
       "fvm": 23
     },
     {
-      "nome": "Piccoli",
-      "squadra": "BOL",
-      "ruolo": "A",
-      "quotazioneIniziale": 8,
+      "nome": "Palmisani",
+      "squadra": "FRO",
+      "ruolo": "P",
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 8,
-      "fvm": 11
+      "fvm": 24
     },
     {
       "nome": "Cichella",
@@ -1643,28 +1707,12 @@
       "fvm": 15
     },
     {
-      "nome": "Frendrup",
-      "squadra": "GEN",
-      "ruolo": "C",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 8,
-      "fvm": 15
-    },
-    {
       "nome": "Martinez Jo.",
       "squadra": "INT",
       "ruolo": "P",
       "quotazioneIniziale": 17,
       "quotazioneAttuale": 8,
       "fvm": 30
-    },
-    {
-      "nome": "Douglas Luiz",
-      "squadra": "JUV",
-      "ruolo": "C",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 8,
-      "fvm": 17
     },
     {
       "nome": "David",
@@ -1683,28 +1731,20 @@
       "fvm": 11
     },
     {
-      "nome": "Falcone",
-      "squadra": "LEC",
-      "ruolo": "P",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 8,
-      "fvm": 12
-    },
-    {
-      "nome": "Gallo",
-      "squadra": "LEC",
-      "ruolo": "D",
+      "nome": "Rovella",
+      "squadra": "LAZ",
+      "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 8,
-      "fvm": 11
+      "fvm": 13
     },
     {
-      "nome": "Maleh",
+      "nome": "Geubbels",
       "squadra": "LEC",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
+      "ruolo": "A",
+      "quotazioneIniziale": 9,
       "quotazioneAttuale": 8,
-      "fvm": 7
+      "fvm": 12
     },
     {
       "nome": "De Winter",
@@ -1723,12 +1763,12 @@
       "fvm": 20
     },
     {
-      "nome": "Musah",
-      "squadra": "MIL",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
+      "nome": "Kouadio",
+      "squadra": "MON",
+      "ruolo": "D",
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 8,
-      "fvm": 18
+      "fvm": 14
     },
     {
       "nome": "Birindelli",
@@ -1747,6 +1787,14 @@
       "fvm": 26
     },
     {
+      "nome": "Mazzocchi",
+      "squadra": "VEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 8,
+      "fvm": 9
+    },
+    {
       "nome": "Zambo Anguissa",
       "squadra": "NAP",
       "ruolo": "C",
@@ -1763,28 +1811,12 @@
       "fvm": 18
     },
     {
-      "nome": "Thorstvedt",
-      "squadra": "SAS",
-      "ruolo": "C",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 8,
-      "fvm": 20
-    },
-    {
       "nome": "Coco",
       "squadra": "TOR",
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 8,
       "fvm": 13
-    },
-    {
-      "nome": "Gineitis",
-      "squadra": "TOR",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 8,
-      "fvm": 8
     },
     {
       "nome": "Karlstrom",
@@ -1795,12 +1827,20 @@
       "fvm": 15
     },
     {
-      "nome": "Perez K.",
+      "nome": "Gueye",
+      "squadra": "UDI",
+      "ruolo": "A",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 8,
+      "fvm": 1
+    },
+    {
+      "nome": "Adorante",
       "squadra": "VEN",
-      "ruolo": "C",
+      "ruolo": "A",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 8,
-      "fvm": 17
+      "fvm": 19
     },
     {
       "nome": "Fatah",
@@ -1811,12 +1851,12 @@
       "fvm": 6
     },
     {
-      "nome": "Perri",
-      "squadra": "TOR",
-      "ruolo": "P",
-      "quotazioneIniziale": 9,
+      "nome": "Birligea",
+      "squadra": "FRO",
+      "ruolo": "A",
+      "quotazioneIniziale": 5,
       "quotazioneAttuale": 8,
-      "fvm": 7
+      "fvm": 10
     },
     {
       "nome": "Beto",
@@ -1825,30 +1865,6 @@
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 8,
       "fvm": 12
-    },
-    {
-      "nome": "Sierro",
-      "squadra": "PAR",
-      "ruolo": "C",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 8,
-      "fvm": 8
-    },
-    {
-      "nome": "Lovric",
-      "squadra": "UDI",
-      "ruolo": "C",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 8,
-      "fvm": 12
-    },
-    {
-      "nome": "Alaba",
-      "squadra": "UDI",
-      "ruolo": "D",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 8,
-      "fvm": 10
     },
     {
       "nome": "Djimsiti",
@@ -1891,14 +1907,6 @@
       "fvm": 12
     },
     {
-      "nome": "Kempf",
-      "squadra": "COM",
-      "ruolo": "D",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 7,
-      "fvm": 11
-    },
-    {
       "nome": "Fagioli",
       "squadra": "FIO",
       "ruolo": "C",
@@ -1907,12 +1915,28 @@
       "fvm": 15
     },
     {
-      "nome": "Ostigard",
+      "nome": "Frendrup",
       "squadra": "GEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 11,
+      "ruolo": "C",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 7,
-      "fvm": 22
+      "fvm": 15
+    },
+    {
+      "nome": "Provedel",
+      "squadra": "INT",
+      "ruolo": "P",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 7,
+      "fvm": 8
+    },
+    {
+      "nome": "Douglas Luiz",
+      "squadra": "JUV",
+      "ruolo": "C",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 7,
+      "fvm": 17
     },
     {
       "nome": "Pedraza",
@@ -1923,12 +1947,28 @@
       "fvm": 7
     },
     {
-      "nome": "Akinsanmiro",
-      "squadra": "MON",
-      "ruolo": "C",
+      "nome": "Falcone",
+      "squadra": "LEC",
+      "ruolo": "P",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 7,
+      "fvm": 12
+    },
+    {
+      "nome": "Gallo",
+      "squadra": "LEC",
+      "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 7,
-      "fvm": 10
+      "fvm": 11
+    },
+    {
+      "nome": "Maleh",
+      "squadra": "LEC",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 7,
+      "fvm": 7
     },
     {
       "nome": "Colpani",
@@ -1937,14 +1977,6 @@
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 7,
       "fvm": 4
-    },
-    {
-      "nome": "Meret",
-      "squadra": "NAP",
-      "ruolo": "P",
-      "quotazioneIniziale": 11,
-      "quotazioneAttuale": 7,
-      "fvm": 23
     },
     {
       "nome": "Suzuki",
@@ -1971,20 +2003,12 @@
       "fvm": 5
     },
     {
-      "nome": "Gollini",
-      "squadra": "ROM",
-      "ruolo": "P",
+      "nome": "Ziolkowski",
+      "squadra": "MON",
+      "ruolo": "D",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 7,
-      "fvm": 3
-    },
-    {
-      "nome": "Volpato",
-      "squadra": "SAS",
-      "ruolo": "C",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 7,
-      "fvm": 5
+      "fvm": 10
     },
     {
       "nome": "Ismajli",
@@ -2011,20 +2035,28 @@
       "fvm": 9
     },
     {
+      "nome": "Busio",
+      "squadra": "VEN",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 7,
+      "fvm": 12
+    },
+    {
+      "nome": "Perez K.",
+      "squadra": "VEN",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 7,
+      "fvm": 17
+    },
+    {
       "nome": "Yeboah J.",
       "squadra": "VEN",
       "ruolo": "A",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 7,
       "fvm": 12
-    },
-    {
-      "nome": "Adorante",
-      "squadra": "VEN",
-      "ruolo": "A",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 7,
-      "fvm": 19
     },
     {
       "nome": "Chalobah T.",
@@ -2051,6 +2083,14 @@
       "fvm": 8
     },
     {
+      "nome": "Tourè I.",
+      "squadra": "MON",
+      "ruolo": "C",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 7,
+      "fvm": 10
+    },
+    {
       "nome": "Jones C.",
       "squadra": "INT",
       "ruolo": "C",
@@ -2059,20 +2099,20 @@
       "fvm": 14
     },
     {
-      "nome": "Ehizibue",
-      "squadra": "GEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
+      "nome": "Sierro",
+      "squadra": "PAR",
+      "ruolo": "C",
+      "quotazioneIniziale": 1,
       "quotazioneAttuale": 7,
-      "fvm": 9
+      "fvm": 8
     },
     {
-      "nome": "Scalvini",
-      "squadra": "ATA",
+      "nome": "Alaba",
+      "squadra": "UDI",
       "ruolo": "D",
       "quotazioneIniziale": 10,
-      "quotazioneAttuale": 6,
-      "fvm": 18
+      "quotazioneAttuale": 7,
+      "fvm": 10
     },
     {
       "nome": "Ahanor",
@@ -2099,20 +2139,12 @@
       "fvm": 12
     },
     {
-      "nome": "Odgaard",
-      "squadra": "BOL",
+      "nome": "Dominguez B.",
+      "squadra": "SAS",
       "ruolo": "C",
-      "quotazioneIniziale": 8,
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 6,
-      "fvm": 20
-    },
-    {
-      "nome": "Zè Pedro",
-      "squadra": "CAG",
-      "ruolo": "D",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 6,
-      "fvm": 12
+      "fvm": 9
     },
     {
       "nome": "Mutandwa",
@@ -2123,6 +2155,14 @@
       "fvm": 7
     },
     {
+      "nome": "Fadera",
+      "squadra": "CAG",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 6,
+      "fvm": 8
+    },
+    {
       "nome": "Joao Mario",
       "squadra": "FIO",
       "ruolo": "D",
@@ -2131,28 +2171,12 @@
       "fvm": 10
     },
     {
-      "nome": "Oulai",
-      "squadra": "FIO",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 6,
-      "fvm": 7
-    },
-    {
-      "nome": "Calvani",
-      "squadra": "FRO",
+      "nome": "Ostigard",
+      "squadra": "GEN",
       "ruolo": "D",
-      "quotazioneIniziale": 4,
+      "quotazioneIniziale": 11,
       "quotazioneAttuale": 6,
-      "fvm": 12
-    },
-    {
-      "nome": "Provedel",
-      "squadra": "INT",
-      "ruolo": "P",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 6,
-      "fvm": 8
+      "fvm": 22
     },
     {
       "nome": "Stones",
@@ -2219,14 +2243,6 @@
       "fvm": 20
     },
     {
-      "nome": "Siebert",
-      "squadra": "LEC",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 6,
-      "fvm": 11
-    },
-    {
       "nome": "Gimenez",
       "squadra": "MIL",
       "ruolo": "A",
@@ -2243,20 +2259,20 @@
       "fvm": 12
     },
     {
+      "nome": "Meret",
+      "squadra": "NAP",
+      "ruolo": "P",
+      "quotazioneIniziale": 11,
+      "quotazioneAttuale": 6,
+      "fvm": 23
+    },
+    {
       "nome": "Spinazzola",
       "squadra": "NAP",
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 6,
       "fvm": 11
-    },
-    {
-      "nome": "Mazzocchi",
-      "squadra": "VEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 6,
-      "fvm": 9
     },
     {
       "nome": "Santos A.",
@@ -2283,12 +2299,44 @@
       "fvm": 18
     },
     {
-      "nome": "Ziolkowski",
-      "squadra": "MON",
-      "ruolo": "D",
+      "nome": "Gollini",
+      "squadra": "ROM",
+      "ruolo": "P",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 6,
-      "fvm": 10
+      "fvm": 3
+    },
+    {
+      "nome": "Muric",
+      "squadra": "SAS",
+      "ruolo": "P",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 6,
+      "fvm": 7
+    },
+    {
+      "nome": "Idzes",
+      "squadra": "SAS",
+      "ruolo": "D",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 6,
+      "fvm": 13
+    },
+    {
+      "nome": "Okoye",
+      "squadra": "UDI",
+      "ruolo": "P",
+      "quotazioneIniziale": 9,
+      "quotazioneAttuale": 6,
+      "fvm": 5
+    },
+    {
+      "nome": "Palma",
+      "squadra": "UDI",
+      "ruolo": "D",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 6,
+      "fvm": 6
     },
     {
       "nome": "Solet",
@@ -2297,14 +2345,6 @@
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 6,
       "fvm": 11
-    },
-    {
-      "nome": "Busio",
-      "squadra": "VEN",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 6,
-      "fvm": 12
     },
     {
       "nome": "Tourè E.",
@@ -2323,14 +2363,6 @@
       "fvm": 13
     },
     {
-      "nome": "Tourè I.",
-      "squadra": "MON",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 6,
-      "fvm": 10
-    },
-    {
       "nome": "Leysen F.",
       "squadra": "SAS",
       "ruolo": "D",
@@ -2347,6 +2379,14 @@
       "fvm": 9
     },
     {
+      "nome": "Ehizibue",
+      "squadra": "GEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 6,
+      "fvm": 9
+    },
+    {
       "nome": "Leite",
       "squadra": "LAZ",
       "ruolo": "D",
@@ -2355,12 +2395,12 @@
       "fvm": 8
     },
     {
-      "nome": "Darmian",
-      "squadra": "BOL",
+      "nome": "Scalvini",
+      "squadra": "ATA",
       "ruolo": "D",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 6,
-      "fvm": 11
+      "quotazioneIniziale": 10,
+      "quotazioneAttuale": 5,
+      "fvm": 18
     },
     {
       "nome": "Kolasinac",
@@ -2371,12 +2411,12 @@
       "fvm": 10
     },
     {
-      "nome": "Zappacosta",
-      "squadra": "ATA",
-      "ruolo": "D",
-      "quotazioneIniziale": 8,
+      "nome": "Sulemana I.",
+      "squadra": "SAS",
+      "ruolo": "C",
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 5,
-      "fvm": 12
+      "fvm": 5
     },
     {
       "nome": "Lucumì",
@@ -2387,12 +2427,12 @@
       "fvm": 9
     },
     {
-      "nome": "Dominguez B.",
-      "squadra": "SAS",
-      "ruolo": "C",
-      "quotazioneIniziale": 3,
+      "nome": "Zè Pedro",
+      "squadra": "CAG",
+      "ruolo": "D",
+      "quotazioneIniziale": 5,
       "quotazioneAttuale": 5,
-      "fvm": 9
+      "fvm": 12
     },
     {
       "nome": "Rodriguez Ju.",
@@ -2403,12 +2443,12 @@
       "fvm": 13
     },
     {
-      "nome": "Obert",
+      "nome": "Deiola",
       "squadra": "CAG",
-      "ruolo": "D",
-      "quotazioneIniziale": 7,
+      "ruolo": "C",
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 5,
-      "fvm": 13
+      "fvm": 7
     },
     {
       "nome": "Fazzini",
@@ -2417,30 +2457,6 @@
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 5,
       "fvm": 12
-    },
-    {
-      "nome": "Tornqvist",
-      "squadra": "MON",
-      "ruolo": "P",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 5,
-      "fvm": 1
-    },
-    {
-      "nome": "Fadera",
-      "squadra": "CAG",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 5,
-      "fvm": 8
-    },
-    {
-      "nome": "De Gea",
-      "squadra": "FIO",
-      "ruolo": "P",
-      "quotazioneIniziale": 13,
-      "quotazioneAttuale": 5,
-      "fvm": 8
     },
     {
       "nome": "Pongracic",
@@ -2459,6 +2475,14 @@
       "fvm": 10
     },
     {
+      "nome": "Oulai",
+      "squadra": "FIO",
+      "ruolo": "C",
+      "quotazioneIniziale": 6,
+      "quotazioneAttuale": 5,
+      "fvm": 7
+    },
+    {
       "nome": "Ndour",
       "squadra": "FIO",
       "ruolo": "C",
@@ -2475,20 +2499,20 @@
       "fvm": 7
     },
     {
+      "nome": "Calvani",
+      "squadra": "FRO",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 5,
+      "fvm": 12
+    },
+    {
       "nome": "Fini",
       "squadra": "FRO",
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 5,
       "fvm": 6
-    },
-    {
-      "nome": "Marcandalli",
-      "squadra": "GEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 6,
-      "quotazioneAttuale": 5,
-      "fvm": 11
     },
     {
       "nome": "Vasquez",
@@ -2499,14 +2523,6 @@
       "fvm": 18
     },
     {
-      "nome": "Vitinha O.",
-      "squadra": "GEN",
-      "ruolo": "A",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 5,
-      "fvm": 9
-    },
-    {
       "nome": "Locatelli",
       "squadra": "JUV",
       "ruolo": "C",
@@ -2515,12 +2531,12 @@
       "fvm": 15
     },
     {
-      "nome": "Rovella",
-      "squadra": "LAZ",
-      "ruolo": "C",
-      "quotazioneIniziale": 6,
+      "nome": "Siebert",
+      "squadra": "LEC",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 5,
-      "fvm": 13
+      "fvm": 11
     },
     {
       "nome": "Veiga D.",
@@ -2531,20 +2547,20 @@
       "fvm": 10
     },
     {
+      "nome": "Gorter",
+      "squadra": "LEC",
+      "ruolo": "C",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 5,
+      "fvm": 9
+    },
+    {
       "nome": "Berisha M.",
       "squadra": "LEC",
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 5,
       "fvm": 5
-    },
-    {
-      "nome": "Geubbels",
-      "squadra": "LEC",
-      "ruolo": "A",
-      "quotazioneIniziale": 9,
-      "quotazioneAttuale": 5,
-      "fvm": 12
     },
     {
       "nome": "Beukema",
@@ -2595,20 +2611,12 @@
       "fvm": 18
     },
     {
-      "nome": "Muric",
-      "squadra": "SAS",
-      "ruolo": "P",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 5,
-      "fvm": 7
-    },
-    {
-      "nome": "Idzes",
-      "squadra": "SAS",
+      "nome": "Comert",
+      "squadra": "TOR",
       "ruolo": "D",
-      "quotazioneIniziale": 7,
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 5,
-      "fvm": 13
+      "fvm": 4
     },
     {
       "nome": "Pedersen",
@@ -2619,22 +2627,6 @@
       "fvm": 12
     },
     {
-      "nome": "Okoye",
-      "squadra": "UDI",
-      "ruolo": "P",
-      "quotazioneIniziale": 9,
-      "quotazioneAttuale": 5,
-      "fvm": 5
-    },
-    {
-      "nome": "Palma",
-      "squadra": "UDI",
-      "ruolo": "D",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 5,
-      "fvm": 6
-    },
-    {
       "nome": "Vojvoda",
       "squadra": "UDI",
       "ruolo": "D",
@@ -2643,18 +2635,34 @@
       "fvm": 11
     },
     {
-      "nome": "Gueye",
+      "nome": "Zarraga",
       "squadra": "UDI",
-      "ruolo": "A",
-      "quotazioneIniziale": 4,
+      "ruolo": "C",
+      "quotazioneIniziale": 1,
       "quotazioneAttuale": 5,
-      "fvm": 1
+      "fvm": 5
+    },
+    {
+      "nome": "Haps",
+      "squadra": "VEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 5,
+      "fvm": 8
     },
     {
       "nome": "Sohm",
       "squadra": "VEN",
       "ruolo": "C",
       "quotazioneIniziale": 5,
+      "quotazioneAttuale": 5,
+      "fvm": 10
+    },
+    {
+      "nome": "Sow",
+      "squadra": "GEN",
+      "ruolo": "C",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 5,
       "fvm": 10
     },
@@ -2683,28 +2691,20 @@
       "fvm": 8
     },
     {
-      "nome": "Sutalo J.",
-      "squadra": "LAZ",
-      "ruolo": "D",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 5,
-      "fvm": 7
-    },
-    {
-      "nome": "Juan Jesus",
-      "squadra": "VEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 5,
-      "fvm": 11
-    },
-    {
       "nome": "Sanchez Ro.",
       "squadra": "COM",
       "ruolo": "P",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 5,
       "fvm": 1
+    },
+    {
+      "nome": "Zappacosta",
+      "squadra": "ATA",
+      "ruolo": "D",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 4,
+      "fvm": 12
     },
     {
       "nome": "Bernasconi",
@@ -2715,36 +2715,12 @@
       "fvm": 5
     },
     {
-      "nome": "Sulemana I.",
-      "squadra": "SAS",
-      "ruolo": "C",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 4,
-      "fvm": 5
-    },
-    {
-      "nome": "Helland",
-      "squadra": "BOL",
-      "ruolo": "D",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 4,
-      "fvm": 7
-    },
-    {
       "nome": "Heggem",
       "squadra": "BOL",
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 4,
       "fvm": 5
-    },
-    {
-      "nome": "Mina",
-      "squadra": "CAG",
-      "ruolo": "D",
-      "quotazioneIniziale": 8,
-      "quotazioneAttuale": 4,
-      "fvm": 11
     },
     {
       "nome": "Zappa",
@@ -2755,12 +2731,12 @@
       "fvm": 7
     },
     {
-      "nome": "Deiola",
+      "nome": "Obert",
       "squadra": "CAG",
-      "ruolo": "C",
-      "quotazioneIniziale": 3,
+      "ruolo": "D",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 4,
-      "fvm": 7
+      "fvm": 13
     },
     {
       "nome": "Prati",
@@ -2779,20 +2755,12 @@
       "fvm": 9
     },
     {
-      "nome": "Smolcic I.",
-      "squadra": "COM",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
+      "nome": "Tornqvist",
+      "squadra": "MON",
+      "ruolo": "P",
+      "quotazioneIniziale": 1,
       "quotazioneAttuale": 4,
-      "fvm": 6
-    },
-    {
-      "nome": "Addai",
-      "squadra": "COM",
-      "ruolo": "C",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 4,
-      "fvm": 8
+      "fvm": 1
     },
     {
       "nome": "Rodriguez Je.",
@@ -2811,12 +2779,12 @@
       "fvm": 7
     },
     {
-      "nome": "Dragusin",
+      "nome": "De Gea",
       "squadra": "FIO",
-      "ruolo": "D",
-      "quotazioneIniziale": 8,
+      "ruolo": "P",
+      "quotazioneIniziale": 13,
       "quotazioneAttuale": 4,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Viery",
@@ -2827,22 +2795,6 @@
       "fvm": 6
     },
     {
-      "nome": "Dodò",
-      "squadra": "FIO",
-      "ruolo": "D",
-      "quotazioneIniziale": 10,
-      "quotazioneAttuale": 4,
-      "fvm": 5
-    },
-    {
-      "nome": "Cittadini",
-      "squadra": "FRO",
-      "ruolo": "D",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 4,
-      "fvm": 10
-    },
-    {
       "nome": "Koutsoupias",
       "squadra": "FRO",
       "ruolo": "C",
@@ -2851,12 +2803,12 @@
       "fvm": 11
     },
     {
-      "nome": "Hasa",
-      "squadra": "FRO",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
+      "nome": "Marcandalli",
+      "squadra": "GEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 6,
       "quotazioneAttuale": 4,
-      "fvm": 1
+      "fvm": 11
     },
     {
       "nome": "Martin",
@@ -2875,6 +2827,14 @@
       "fvm": 3
     },
     {
+      "nome": "Vitinha O.",
+      "squadra": "GEN",
+      "ruolo": "A",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 4,
+      "fvm": 9
+    },
+    {
       "nome": "Colombo",
       "squadra": "GEN",
       "ruolo": "A",
@@ -2889,14 +2849,6 @@
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 4,
       "fvm": 8
-    },
-    {
-      "nome": "Gorter",
-      "squadra": "LEC",
-      "ruolo": "C",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 4,
-      "fvm": 9
     },
     {
       "nome": "Ngom",
@@ -2939,12 +2891,12 @@
       "fvm": 10
     },
     {
-      "nome": "Ricci S.",
-      "squadra": "COM",
-      "ruolo": "C",
-      "quotazioneIniziale": 4,
+      "nome": "Thiam",
+      "squadra": "MON",
+      "ruolo": "P",
+      "quotazioneIniziale": 5,
       "quotazioneAttuale": 4,
-      "fvm": 10
+      "fvm": 7
     },
     {
       "nome": "Delli Carri",
@@ -2979,20 +2931,20 @@
       "fvm": 1
     },
     {
-      "nome": "Ordonez C.",
+      "nome": "Ndiaye",
       "squadra": "PAR",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
+      "ruolo": "D",
+      "quotazioneIniziale": 1,
       "quotazioneAttuale": 4,
-      "fvm": 6
+      "fvm": 5
     },
     {
-      "nome": "Frigan",
+      "nome": "Bernabè",
       "squadra": "PAR",
-      "ruolo": "A",
-      "quotazioneIniziale": 5,
+      "ruolo": "C",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 4,
-      "fvm": 3
+      "fvm": 14
     },
     {
       "nome": "Koulierakis",
@@ -3011,18 +2963,18 @@
       "fvm": 13
     },
     {
-      "nome": "Comert",
+      "nome": "Oristanio",
       "squadra": "TOR",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
+      "ruolo": "C",
+      "quotazioneIniziale": 7,
       "quotazioneAttuale": 4,
-      "fvm": 4
+      "fvm": 6
     },
     {
-      "nome": "Zapata D.",
-      "squadra": "TOR",
-      "ruolo": "A",
-      "quotazioneIniziale": 7,
+      "nome": "Kabasele",
+      "squadra": "UDI",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 4,
       "fvm": 7
     },
@@ -3051,6 +3003,14 @@
       "fvm": 7
     },
     {
+      "nome": "Moreno M.",
+      "squadra": "VEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 4,
+      "fvm": 6
+    },
+    {
       "nome": "Sagrado",
       "squadra": "VEN",
       "ruolo": "D",
@@ -3059,28 +3019,12 @@
       "fvm": 2
     },
     {
-      "nome": "Haps",
-      "squadra": "VEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 4,
-      "fvm": 8
-    },
-    {
       "nome": "Helgason",
       "squadra": "VEN",
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 4,
       "fvm": 6
-    },
-    {
-      "nome": "Sow",
-      "squadra": "GEN",
-      "ruolo": "C",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 4,
-      "fvm": 10
     },
     {
       "nome": "Kevin Carlos",
@@ -3105,6 +3049,30 @@
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 4,
       "fvm": 5
+    },
+    {
+      "nome": "Badiashile",
+      "squadra": "NAP",
+      "ruolo": "D",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 4,
+      "fvm": 5
+    },
+    {
+      "nome": "Sutalo J.",
+      "squadra": "LAZ",
+      "ruolo": "D",
+      "quotazioneIniziale": 7,
+      "quotazioneAttuale": 4,
+      "fvm": 7
+    },
+    {
+      "nome": "Juan Jesus",
+      "squadra": "VEN",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 4,
+      "fvm": 11
     },
     {
       "nome": "Caleta-Car",
@@ -3171,6 +3139,14 @@
       "fvm": 14
     },
     {
+      "nome": "Helland",
+      "squadra": "BOL",
+      "ruolo": "D",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 3,
+      "fvm": 7
+    },
+    {
       "nome": "Holm",
       "squadra": "BOL",
       "ruolo": "D",
@@ -3203,6 +3179,30 @@
       "fvm": 3
     },
     {
+      "nome": "Mina",
+      "squadra": "CAG",
+      "ruolo": "D",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 3,
+      "fvm": 11
+    },
+    {
+      "nome": "Smolcic I.",
+      "squadra": "COM",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 3,
+      "fvm": 6
+    },
+    {
+      "nome": "Addai",
+      "squadra": "COM",
+      "ruolo": "C",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 3,
+      "fvm": 8
+    },
+    {
       "nome": "Kuhn",
       "squadra": "COM",
       "ruolo": "A",
@@ -3211,12 +3211,52 @@
       "fvm": 5
     },
     {
+      "nome": "Dragusin",
+      "squadra": "FIO",
+      "ruolo": "D",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 3,
+      "fvm": 10
+    },
+    {
+      "nome": "Dodò",
+      "squadra": "FIO",
+      "ruolo": "D",
+      "quotazioneIniziale": 10,
+      "quotazioneAttuale": 3,
+      "fvm": 5
+    },
+    {
+      "nome": "Cittadini",
+      "squadra": "FRO",
+      "ruolo": "D",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 3,
+      "fvm": 10
+    },
+    {
+      "nome": "Hasa",
+      "squadra": "FRO",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 3,
+      "fvm": 1
+    },
+    {
       "nome": "Mitaj",
       "squadra": "GEN",
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
       "fvm": 5
+    },
+    {
+      "nome": "Venturino",
+      "squadra": "GEN",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 3,
+      "fvm": 1
     },
     {
       "nome": "Meichtry",
@@ -3235,12 +3275,12 @@
       "fvm": 10
     },
     {
-      "nome": "Thuram K.",
-      "squadra": "JUV",
+      "nome": "Stankovic A.",
+      "squadra": "INT",
       "ruolo": "C",
-      "quotazioneIniziale": 10,
+      "quotazioneIniziale": 3,
       "quotazioneAttuale": 3,
-      "fvm": 10
+      "fvm": 6
     },
     {
       "nome": "Miretti",
@@ -3283,20 +3323,20 @@
       "fvm": 7
     },
     {
+      "nome": "Ricci S.",
+      "squadra": "COM",
+      "ruolo": "C",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 3,
+      "fvm": 10
+    },
+    {
       "nome": "Loftus-Cheek",
       "squadra": "MIL",
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
       "fvm": 6
-    },
-    {
-      "nome": "Thiam",
-      "squadra": "MON",
-      "ruolo": "P",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 3,
-      "fvm": 7
     },
     {
       "nome": "Bakoune",
@@ -3331,14 +3371,6 @@
       "fvm": 8
     },
     {
-      "nome": "Ndiaye",
-      "squadra": "PAR",
-      "ruolo": "D",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 3,
-      "fvm": 5
-    },
-    {
       "nome": "Britschgi",
       "squadra": "PAR",
       "ruolo": "D",
@@ -3363,12 +3395,12 @@
       "fvm": 8
     },
     {
-      "nome": "Bernabè",
+      "nome": "Ordonez C.",
       "squadra": "PAR",
       "ruolo": "C",
-      "quotazioneIniziale": 7,
+      "quotazioneIniziale": 2,
       "quotazioneAttuale": 3,
-      "fvm": 14
+      "fvm": 6
     },
     {
       "nome": "Sorensen O.",
@@ -3377,6 +3409,14 @@
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 3,
       "fvm": 12
+    },
+    {
+      "nome": "Frigan",
+      "squadra": "PAR",
+      "ruolo": "A",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 3,
+      "fvm": 3
     },
     {
       "nome": "Rensch",
@@ -3403,18 +3443,10 @@
       "fvm": 6
     },
     {
-      "nome": "Oristanio",
+      "nome": "Zapata D.",
       "squadra": "TOR",
-      "ruolo": "C",
+      "ruolo": "A",
       "quotazioneIniziale": 7,
-      "quotazioneAttuale": 3,
-      "fvm": 6
-    },
-    {
-      "nome": "Kabasele",
-      "squadra": "UDI",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
       "fvm": 7
     },
@@ -3427,28 +3459,12 @@
       "fvm": 12
     },
     {
-      "nome": "Ebosse",
-      "squadra": "UDI",
-      "ruolo": "D",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 3,
-      "fvm": 5
-    },
-    {
       "nome": "Bayo V.",
       "squadra": "UDI",
       "ruolo": "A",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 3,
       "fvm": 3
-    },
-    {
-      "nome": "Moreno M.",
-      "squadra": "VEN",
-      "ruolo": "D",
-      "quotazioneIniziale": 5,
-      "quotazioneAttuale": 3,
-      "fvm": 6
     },
     {
       "nome": "Correia T.",
@@ -3467,28 +3483,12 @@
       "fvm": 1
     },
     {
-      "nome": "Lauberbach",
-      "squadra": "VEN",
-      "ruolo": "A",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 3,
-      "fvm": 1
-    },
-    {
       "nome": "Pellegrini Lo.",
       "squadra": "ROM",
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 3,
       "fvm": 10
-    },
-    {
-      "nome": "Badiashile",
-      "squadra": "NAP",
-      "ruolo": "D",
-      "quotazioneIniziale": 7,
-      "quotazioneAttuale": 3,
-      "fvm": 5
     },
     {
       "nome": "Dembelè A.",
@@ -3499,10 +3499,10 @@
       "fvm": 1
     },
     {
-      "nome": "Rodriguez R.",
-      "squadra": "TOR",
-      "ruolo": "D",
-      "quotazioneIniziale": 5,
+      "nome": "Massolin",
+      "squadra": "CAG",
+      "ruolo": "C",
+      "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
       "fvm": 6
     },
@@ -3603,6 +3603,14 @@
       "fvm": 1
     },
     {
+      "nome": "El Azzouzi A.",
+      "squadra": "FRO",
+      "ruolo": "C",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 2,
+      "fvm": 1
+    },
+    {
       "nome": "Sabelli",
       "squadra": "GEN",
       "ruolo": "D",
@@ -3611,28 +3619,12 @@
       "fvm": 5
     },
     {
-      "nome": "Venturino",
-      "squadra": "GEN",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
-      "quotazioneAttuale": 2,
-      "fvm": 1
-    },
-    {
-      "nome": "Stankovic A.",
-      "squadra": "INT",
-      "ruolo": "C",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 2,
-      "fvm": 6
-    },
-    {
-      "nome": "Ekhator",
+      "nome": "Thuram K.",
       "squadra": "JUV",
-      "ruolo": "A",
-      "quotazioneIniziale": 3,
+      "ruolo": "C",
+      "quotazioneIniziale": 10,
       "quotazioneAttuale": 2,
-      "fvm": 5
+      "fvm": 10
     },
     {
       "nome": "Lazzari",
@@ -3731,14 +3723,6 @@
       "fvm": 2
     },
     {
-      "nome": "Konè I.",
-      "squadra": "SAS",
-      "ruolo": "C",
-      "quotazioneIniziale": 9,
-      "quotazioneAttuale": 2,
-      "fvm": 15
-    },
-    {
       "nome": "Ilkhan",
       "squadra": "TOR",
       "ruolo": "C",
@@ -3755,6 +3739,14 @@
       "fvm": 1
     },
     {
+      "nome": "Ebosse",
+      "squadra": "UDI",
+      "ruolo": "D",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 2,
+      "fvm": 5
+    },
+    {
       "nome": "Bertola",
       "squadra": "UDI",
       "ruolo": "D",
@@ -3763,34 +3755,10 @@
       "fvm": 2
     },
     {
-      "nome": "Arizala",
-      "squadra": "UDI",
-      "ruolo": "D",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 2,
-      "fvm": 4
-    },
-    {
       "nome": "Miller L.",
       "squadra": "UDI",
       "ruolo": "C",
       "quotazioneIniziale": 3,
-      "quotazioneAttuale": 2,
-      "fvm": 7
-    },
-    {
-      "nome": "Zarraga",
-      "squadra": "UDI",
-      "ruolo": "C",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 2,
-      "fvm": 5
-    },
-    {
-      "nome": "Chakvetadze",
-      "squadra": "UDI",
-      "ruolo": "C",
-      "quotazioneIniziale": 2,
       "quotazioneAttuale": 2,
       "fvm": 7
     },
@@ -3811,6 +3779,14 @@
       "fvm": 8
     },
     {
+      "nome": "Lauberbach",
+      "squadra": "VEN",
+      "ruolo": "A",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 2,
+      "fvm": 1
+    },
+    {
       "nome": "Rrahmani Al.",
       "squadra": "VEN",
       "ruolo": "A",
@@ -3827,6 +3803,14 @@
       "fvm": 1
     },
     {
+      "nome": "Tchato",
+      "squadra": "FRO",
+      "ruolo": "D",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 2,
+      "fvm": 6
+    },
+    {
       "nome": "Ngonge",
       "squadra": "MON",
       "ruolo": "A",
@@ -3841,14 +3825,6 @@
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 2,
       "fvm": 1
-    },
-    {
-      "nome": "Massolin",
-      "squadra": "CAG",
-      "ruolo": "C",
-      "quotazioneIniziale": 4,
-      "quotazioneAttuale": 2,
-      "fvm": 6
     },
     {
       "nome": "Jovanovic",
@@ -3875,12 +3851,12 @@
       "fvm": 4
     },
     {
-      "nome": "Esteban",
-      "squadra": "LEC",
-      "ruolo": "A",
-      "quotazioneIniziale": 1,
+      "nome": "Rodriguez R.",
+      "squadra": "TOR",
+      "ruolo": "D",
+      "quotazioneIniziale": 5,
       "quotazioneAttuale": 2,
-      "fvm": 3
+      "fvm": 6
     },
     {
       "nome": "Grandu",
@@ -4083,14 +4059,6 @@
       "fvm": 1
     },
     {
-      "nome": "El Azzouzi A.",
-      "squadra": "FRO",
-      "ruolo": "C",
-      "quotazioneIniziale": 1,
-      "quotazioneAttuale": 1,
-      "fvm": 1
-    },
-    {
       "nome": "Kone B.",
       "squadra": "FRO",
       "ruolo": "C",
@@ -4185,6 +4153,14 @@
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 1,
       "fvm": 1
+    },
+    {
+      "nome": "Ekhator",
+      "squadra": "JUV",
+      "ruolo": "A",
+      "quotazioneIniziale": 3,
+      "quotazioneAttuale": 1,
+      "fvm": 5
     },
     {
       "nome": "Motta",
@@ -4435,6 +4411,14 @@
       "fvm": 1
     },
     {
+      "nome": "Konè I.",
+      "squadra": "SAS",
+      "ruolo": "C",
+      "quotazioneIniziale": 9,
+      "quotazioneAttuale": 1,
+      "fvm": 15
+    },
+    {
       "nome": "Moro L.",
       "squadra": "SAS",
       "ruolo": "A",
@@ -4507,12 +4491,28 @@
       "fvm": 3
     },
     {
+      "nome": "Arizala",
+      "squadra": "UDI",
+      "ruolo": "D",
+      "quotazioneIniziale": 4,
+      "quotazioneAttuale": 1,
+      "fvm": 4
+    },
+    {
       "nome": "Camara A.",
       "squadra": "UDI",
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 1,
       "fvm": 3
+    },
+    {
+      "nome": "Chakvetadze",
+      "squadra": "UDI",
+      "ruolo": "C",
+      "quotazioneIniziale": 2,
+      "quotazioneAttuale": 1,
+      "fvm": 7
     },
     {
       "nome": "Grandi",
@@ -4747,14 +4747,6 @@
       "fvm": 1
     },
     {
-      "nome": "Tchato",
-      "squadra": "FRO",
-      "ruolo": "D",
-      "quotazioneIniziale": 3,
-      "quotazioneAttuale": 1,
-      "fvm": 6
-    },
-    {
       "nome": "Kambwala",
       "squadra": "COM",
       "ruolo": "D",
@@ -4833,6 +4825,14 @@
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 1,
       "fvm": 1
+    },
+    {
+      "nome": "Esteban",
+      "squadra": "LEC",
+      "ruolo": "A",
+      "quotazioneIniziale": 1,
+      "quotazioneAttuale": 1,
+      "fvm": 3
     },
     {
       "nome": "Neto",

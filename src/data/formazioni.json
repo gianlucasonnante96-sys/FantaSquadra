@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-21T00:13:21.414Z",
+  "aggiornato": "2026-12-21T16:39:25.521Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32298,6 +32298,2516 @@
           {
             "nome": "Neres",
             "perc": 50,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "CAG-GEN": {
+      "matchId": "18116",
+      "casa": {
+        "sigla": "CAG",
+        "nome": "Cagliari",
+        "giocatori": [
+          {
+            "nome": "Caprile",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Zè Pedro",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Deiola",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Rodriguez Ju.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Obert",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Adopo",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Winks",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Romano",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Fadera",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Maldini",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Mendy P.",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Radunovic",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Sherri",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Idrissi R.",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Aurelio",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Grandu",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Sugawara",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Gagliardini",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Fazzini",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Massolin",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Ciervo",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Sulev",
+            "perc": 10,
+            "starter": false
+          },
+          {
+            "nome": "Sugamele",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Trepy",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Nzola",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "GEN",
+        "nome": "Genoa",
+        "giocatori": [
+          {
+            "nome": "Bijlow",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Marcandalli",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ostigard",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Vasquez",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ehizibue",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Frendrup",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Sow",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Traorè Hj.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ellertsson",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Messias",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Osmajic",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Stolz",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Sommariva",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Otoa",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Sabelli",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Drameh",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Mitaj",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Puczka",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Wiafe",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "El Shaarawy",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Venturino",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Amorim",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Baldanzi",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Meichtry",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Havel",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Vitinha O.",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "FIO-LAZ": {
+      "matchId": "18118",
+      "casa": {
+        "sigla": "FIO",
+        "nome": "Fiorentina",
+        "giocatori": [
+          {
+            "nome": "De Gea",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Dodò",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Dragusin",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Viery",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Jimenez A.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ndour",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Fagioli",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Brescianini",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Mastantuono",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Atta",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Pellegrino M.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Christensen O.",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Lezzerini",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Joao Mario",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Ranieri L.",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Njie",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Gnonto",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Beto",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "LAZ",
+        "nome": "Lazio",
+        "giocatori": [
+          {
+            "nome": "Mandas",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Floriani Mussolini",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Leite",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Provstgaard",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Tavares N.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Frattesi",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Belahyane",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Taylor K.",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Isaksen",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Noslin",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Zaccagni",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Motta",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Renzetti",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Doekhi",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Lazzari",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Marusic",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Pedraza",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Pellegrini Lu.",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Dele-Bashiru",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Cataldi",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Rovella",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Cancellieri",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Gudmundsson A.",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Pinamonti",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "TOR-VEN": {
+      "matchId": "18123",
+      "casa": {
+        "sigla": "TOR",
+        "nome": "Torino",
+        "giocatori": [
+          {
+            "nome": "Perri",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Comuzzo",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Coco",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Gineitis",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Patterson",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Vlasic",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Casadei",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Braganca",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Cacciamani",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Simeone",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Adams C.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Mascardi",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Siviero",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Comert",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Biraghi",
+            "perc": 10,
+            "starter": false
+          },
+          {
+            "nome": "Fortini",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Fitz-Jim",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Aboukhlal",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Oristanio",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Ilkhan",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Pellegri",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Kulenovic",
+            "perc": 40,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "VEN",
+        "nome": "Venezia",
+        "giocatori": [
+          {
+            "nome": "Stankovic F.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Moreno M.",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Bella-Kotchap",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Halhal",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Hainaut",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Sohm",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Busio",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Basic",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Haps",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Yeboah J.",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Adams A.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Montipò",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Schingtienne",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Gomes",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Mazzocchi",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Sagrado",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Correia T.",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Perez K.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Helgason",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Dagasso",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Fanne",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Fernandez T.",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Lauberbach",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Adorante",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Lisman",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Rrahmani Al.",
+            "perc": 40,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "ROM-FRO": {
+      "matchId": "18122",
+      "casa": {
+        "sigla": "ROM",
+        "nome": "Roma",
+        "giocatori": [
+          {
+            "nome": "Svilar",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Balerdi",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Ndicka",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Hermoso",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Wesley",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Cristante",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Konè M.",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Lulli",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Soulè",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Dybala",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Malen",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Gollini",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "De Marzi",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Koulierakis",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Ghilardi",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Rensch",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Mancini",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "De Roon",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Pisilli",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Mora",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Pellegrini Lo.",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Castro S.",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "FRO",
+        "nome": "Frosinone",
+        "giocatori": [
+          {
+            "nome": "Palmisani",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Oyono A.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Monterisi",
+            "perc": 75,
+            "starter": true
+          },
+          {
+            "nome": "Calvani",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Bracaglia",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Masini",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Calò",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ghedjemis",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Schmid",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Kvernadze",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Raimondo",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Desplanches",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Terzic",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Omar Fayed",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Cittadini",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Akpoguma",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Amey",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Tchato",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Cichella",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Fini",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Zerbin",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Grillitsch",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "El Azzouzi A.",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Hasa",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Birligea",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Bobcek",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "MON-MIL": {
+      "matchId": "18120",
+      "casa": {
+        "sigla": "MON",
+        "nome": "Monza",
+        "giocatori": [
+          {
+            "nome": "Thiam",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Kouadio",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ziolkowski",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Carboni A.",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Tourè I.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Colombo L.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Pessina",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Mangas",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Akinsanmiro",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Robinson J.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Varela G.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Tornqvist",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Strajnar",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Goglichidze",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Lucchesi",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Bakoune",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Antov",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Maye",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Foe Ondoa",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Mout",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Folorunsho",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Colpani",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Mota",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Zeballos",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Cutrone",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "MIL",
+        "nome": "Milan",
+        "giocatori": [
+          {
+            "nome": "Maignan",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Tomori",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "De Winter",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Pavlovic",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Moreira",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Musah",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Modric",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Bartesaghi",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Pulisic",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Cissè A.",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Ramos G.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Torriani",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Diawara S.",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Terracciano F.",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Jashari",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Comotto",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Hutchinson",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Loftus-Cheek",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Camarda",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "INT-SAS": {
+      "matchId": "18119",
+      "casa": {
+        "sigla": "INT",
+        "nome": "Inter",
+        "giocatori": [
+          {
+            "nome": "Martinez Jo.",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Bisseck",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Akanji",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Bastoni",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Spence",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Barella",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Calhanoglu",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Zielinski",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Dimarco",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Thuram",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Martinez L.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Provedel",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Di Gennaro",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Pavard",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Stones",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Bovio",
+            "perc": 10,
+            "starter": false
+          },
+          {
+            "nome": "Jones C.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Sucic P.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Diouf",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Stankovic A.",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Mkhitaryan",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Luis Henrique",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Lavelli",
+            "perc": 10,
+            "starter": false
+          },
+          {
+            "nome": "Esposito F.P.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Bonny",
+            "perc": 50,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "SAS",
+        "nome": "Sassuolo",
+        "giocatori": [
+          {
+            "nome": "Muric",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Van Der Brempt",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Idzes",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Caleta-Car",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Obrador",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Thorstvedt",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Matic",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Sulemana I.",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Volpato",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Esposito Se.",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Laurientè",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Turati",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Satalino",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Walukiewicz",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Doig",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Candè",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Odenthal",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Cinquegrano",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Pieragnolo",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Bakola",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Ghion",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Lipani",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Dominguez B.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Skjellerup",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Bowie",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "COM-LEC": {
+      "matchId": "18117",
+      "casa": {
+        "sigla": "COM",
+        "nome": "Como",
+        "giocatori": [
+          {
+            "nome": "Butez",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Couto",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Chalobah T.",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Ramon",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Valle",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Perrone",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Da Cunha",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Diao",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Paz N.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Caqueret",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Douvikas",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Sanchez Ro.",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Vigorito",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Goldaniga",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Kempf",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Smolcic I.",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Kaiki",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Kambwala",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Dossena",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Ricci S.",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Milla",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Lahdo",
+            "perc": 10,
+            "starter": false
+          },
+          {
+            "nome": "Papaccioli",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Baturina",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Liberali",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Cassano R.",
+            "perc": 15,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "LEC",
+        "nome": "Lecce",
+        "giocatori": [
+          {
+            "nome": "Falcone",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Veiga D.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Gaspar K.",
+            "perc": 75,
+            "starter": true
+          },
+          {
+            "nome": "Tiago Gabriel",
+            "perc": 85,
+            "starter": true
+          },
+          {
+            "nome": "Gallo",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Coulibaly L.",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Ngom",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Maleh",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "N'Dri",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Geubbels",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Monteiro J.",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Bleve",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Borbei",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Siebert",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Ndaba",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Jean",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Dembelè A.",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Gorter",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Fofana Sa.",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Kaba",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Fatah",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Esteban",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Stulic",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "UDI-ATA": {
+      "matchId": "18124",
+      "casa": {
+        "sigla": "UDI",
+        "nome": "Udinese",
+        "giocatori": [
+          {
+            "nome": "Okoye",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Palma",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Kabasele",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Solet",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Abankwah",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Lovric",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Karlstrom",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ekkelenkamp",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Kamara H.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Zaniolo",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Bayo V.",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Mrozek",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Padelli",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Alaba",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Arizala",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Vojvoda",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Bertola",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Ebosse",
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Zanoli",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Zarraga",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Chakvetadze",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Jovanovic",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Piotrowski",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Miller L.",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Unai Gomez",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Gueye",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "ATA",
+        "nome": "Atalanta",
+        "giocatori": [
+          {
+            "nome": "Sportiello",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Bellanova",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Scalvini",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Kristensen T.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Zappacosta",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Ederson D.S.",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Kessiè",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Elmas",
+            "perc": 65,
+            "starter": true
+          },
+          {
+            "nome": "De Ketelaere",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Zalewski",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Krstovic",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Pompei",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Sonzogni",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Obric",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Kolasinac",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Kossounou",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Bernasconi",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Pasalic",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Gaetano",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Samardzic",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Rowe",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Sulemana K.",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Raspadori",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Scamacca",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "PAR-NAP": {
+      "matchId": "18121",
+      "casa": {
+        "sigla": "PAR",
+        "nome": "Parma",
+        "giocatori": [
+          {
+            "nome": "Daffara",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Delprato",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Troilo",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Ndiaye",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Cremaschi",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Bernabè",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Nicolussi Caviglia",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Keita M.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Valeri",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Elphege",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Lontani",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Corvi",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Ghidotti",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Carboni F.",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Drobnic",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Konate A.",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Diallo O.",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Ordonez C.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Fabbian",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Sierro",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Tourè E.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Frigan",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Romero D.",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "NAP",
+        "nome": "Napoli",
+        "giocatori": [
+          {
+            "nome": "Milinkovic-Savic V.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Marianucci",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Badiashile",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Olivera",
+            "perc": 80,
+            "starter": true
+          },
+          {
+            "nome": "Di Lorenzo",
+            "perc": 55,
+            "starter": true
+          },
+          {
+            "nome": "Gilmour",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "McTominay",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Favasuli",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Politano",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Hojlund",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Santos A.",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Contini",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Marin R.",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Spinazzola",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Zambo Anguissa",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Lobotka",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Lang",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Pereyra M.",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Neres",
+            "perc": 55,
+            "starter": false
+          }
+        ]
+      }
+    },
+    "BOL-JUV": {
+      "matchId": "18115",
+      "casa": {
+        "sigla": "BOL",
+        "nome": "Bologna",
+        "giocatori": [
+          {
+            "nome": "Skorupski",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Darmian",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Casale",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Theate",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Zortea",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Pobega",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Moro N.",
+            "perc": 65,
+            "starter": true
+          },
+          {
+            "nome": "Miranda J.",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Bernardeschi",
+            "perc": 65,
+            "starter": true
+          },
+          {
+            "nome": "Cambiaghi",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Odgaard",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Pessina Mas.",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Happonen",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Heggem",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Vitik",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Alhassane",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "De Silvestri",
+            "perc": 20,
+            "starter": false
+          },
+          {
+            "nome": "Helland",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "El Azzouzi O.",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Amondarain",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Libra",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Mbangula",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Orsolini",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Piccoli",
+            "perc": 60,
+            "starter": false
+          }
+        ]
+      },
+      "trasferta": {
+        "sigla": "JUV",
+        "nome": "Juventus",
+        "giocatori": [
+          {
+            "nome": "Vicario",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Kalulu",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Bremer",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Lucumì",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Celik",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "McKennie",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Koopmeiners",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Cambiaso",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Gonzalez N.",
+            "perc": 60,
+            "starter": true
+          },
+          {
+            "nome": "Woltemade",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Kolo Muani",
+            "perc": 90,
+            "starter": true
+          },
+          {
+            "nome": "Neto",
+            "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Pinsoglio",
+            "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Kelly L.",
+            "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Gatti",
+            "perc": 50,
+            "starter": false
+          },
+          {
+            "nome": "Rugani",
+            "perc": 15,
+            "starter": false
+          },
+          {
+            "nome": "Douglas Luiz",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Sarr P.",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Zhegrova",
+            "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Conceicao",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Alajbegovic",
+            "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Ekhator",
+            "perc": 35,
+            "starter": false
+          },
+          {
+            "nome": "Yildiz",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Boga",
+            "perc": 40,
             "starter": false
           }
         ]
