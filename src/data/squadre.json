@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-20T19:04:01.262Z",
+  "aggiornato": "2026-12-21T00:13:54.685Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -107,28 +107,28 @@
       ]
     },
     "Atalanta": {
-      "punti": 22,
-      "g": 15,
-      "gf": 28,
-      "gs": 27,
+      "punti": 23,
+      "g": 16,
+      "gf": 30,
+      "gs": 29,
       "forma": [
-        "W",
         "D",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     "Napoli": {
-      "punti": 20,
-      "g": 15,
-      "gf": 20,
-      "gs": 16,
+      "punti": 21,
+      "g": 16,
+      "gf": 22,
+      "gs": 18,
       "forma": [
-        "D",
         "W",
         "D",
         "L",
+        "D",
         "D"
       ]
     },

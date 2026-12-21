@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-20T19:03:26.721Z",
+  "aggiornato": "2026-12-21T00:13:21.414Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32211,11 +32211,6 @@
             "starter": true
           },
           {
-            "nome": "Di Lorenzo",
-            "perc": 100,
-            "starter": true
-          },
-          {
             "nome": "Marin R.",
             "perc": 100,
             "starter": true
@@ -32226,7 +32221,12 @@
             "starter": true
           },
           {
-            "nome": "Favasuli",
+            "nome": "Olivera",
+            "perc": 100,
+            "starter": true
+          },
+          {
+            "nome": "Di Lorenzo",
             "perc": 100,
             "starter": true
           },
@@ -32241,7 +32241,7 @@
             "starter": true
           },
           {
-            "nome": "Olivera",
+            "nome": "Favasuli",
             "perc": 100,
             "starter": true
           },
