@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-22T14:48:27.433Z",
+  "aggiornato": "2026-12-22T20:41:50.406Z",
   "fonte": "fantacalcio.it",
   "giocatori": [
     {
@@ -8,7 +8,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 34,
       "quotazioneAttuale": 40,
-      "fvm": 515
+      "fvm": 505
     },
     {
       "nome": "Thuram",
@@ -16,7 +16,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 29,
       "quotazioneAttuale": 39,
-      "fvm": 380
+      "fvm": 400
     },
     {
       "nome": "Martinez L.",
@@ -24,7 +24,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 35,
       "quotazioneAttuale": 36,
-      "fvm": 390
+      "fvm": 400
     },
     {
       "nome": "Krstovic",
@@ -32,7 +32,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 32,
-      "fvm": 225
+      "fvm": 245
     },
     {
       "nome": "Pulisic",
@@ -40,7 +40,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 25,
       "quotazioneAttuale": 32,
-      "fvm": 215
+      "fvm": 230
     },
     {
       "nome": "Paz N.",
@@ -48,7 +48,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 30,
       "quotazioneAttuale": 30,
-      "fvm": 225
+      "fvm": 230
     },
     {
       "nome": "Esposito F.P.",
@@ -56,7 +56,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 16,
       "quotazioneAttuale": 30,
-      "fvm": 140
+      "fvm": 155
     },
     {
       "nome": "Rabiot",
@@ -64,7 +64,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 22,
       "quotazioneAttuale": 30,
-      "fvm": 240
+      "fvm": 235
     },
     {
       "nome": "Douvikas",
@@ -72,7 +72,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 20,
       "quotazioneAttuale": 28,
-      "fvm": 170
+      "fvm": 160
     },
     {
       "nome": "Zaccagni",
@@ -80,7 +80,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 16,
       "quotazioneAttuale": 27,
-      "fvm": 155
+      "fvm": 175
     },
     {
       "nome": "Varela G.",
@@ -88,7 +88,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 27,
-      "fvm": 230
+      "fvm": 250
     },
     {
       "nome": "Isaksen",
@@ -96,7 +96,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 26,
-      "fvm": 145
+      "fvm": 165
     },
     {
       "nome": "Soulè",
@@ -104,7 +104,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 26,
-      "fvm": 100
+      "fvm": 95
     },
     {
       "nome": "Mora",
@@ -112,7 +112,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 19,
       "quotazioneAttuale": 26,
-      "fvm": 110
+      "fvm": 94
     },
     {
       "nome": "Woltemade",
@@ -120,7 +120,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 23,
       "quotazioneAttuale": 25,
-      "fvm": 80
+      "fvm": 97
     },
     {
       "nome": "Noslin",
@@ -128,7 +128,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 24,
-      "fvm": 165
+      "fvm": 160
     },
     {
       "nome": "Ramon",
@@ -136,7 +136,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 23,
-      "fvm": 100
+      "fvm": 102
     },
     {
       "nome": "Calò",
@@ -144,7 +144,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 23,
-      "fvm": 103
+      "fvm": 91
     },
     {
       "nome": "Calhanoglu",
@@ -152,7 +152,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 27,
       "quotazioneAttuale": 23,
-      "fvm": 140
+      "fvm": 130
     },
     {
       "nome": "De Bruyne",
@@ -160,7 +160,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 23,
-      "fvm": 85
+      "fvm": 70
     },
     {
       "nome": "Schmid",
@@ -168,7 +168,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 23,
-      "fvm": 70
+      "fvm": 76
     },
     {
       "nome": "Moreira",
@@ -184,7 +184,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 22,
-      "fvm": 85
+      "fvm": 81
     },
     {
       "nome": "Barella",
@@ -192,7 +192,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 17,
       "quotazioneAttuale": 22,
-      "fvm": 68
+      "fvm": 81
     },
     {
       "nome": "Frattesi",
@@ -200,7 +200,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 22,
-      "fvm": 153
+      "fvm": 170
     },
     {
       "nome": "McTominay",
@@ -208,7 +208,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 28,
       "quotazioneAttuale": 22,
-      "fvm": 170
+      "fvm": 200
     },
     {
       "nome": "Adams C.",
@@ -216,7 +216,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 22,
-      "fvm": 77
+      "fvm": 75
     },
     {
       "nome": "Esposito Se.",
@@ -224,7 +224,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 21,
-      "fvm": 23
+      "fvm": 27
     },
     {
       "nome": "Osmajic",
@@ -232,7 +232,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 21,
-      "fvm": 96
+      "fvm": 83
     },
     {
       "nome": "Raimondo",
@@ -240,7 +240,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 20,
-      "fvm": 50
+      "fvm": 52
     },
     {
       "nome": "Hojlund",
@@ -248,7 +248,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 28,
       "quotazioneAttuale": 20,
-      "fvm": 120
+      "fvm": 130
     },
     {
       "nome": "Pellegrino M.",
@@ -256,7 +256,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 20,
-      "fvm": 70
+      "fvm": 86
     },
     {
       "nome": "Wesley",
@@ -264,7 +264,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 17,
       "quotazioneAttuale": 20,
-      "fvm": 95
+      "fvm": 90
     },
     {
       "nome": "Zalewski",
@@ -272,7 +272,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 19,
-      "fvm": 45
+      "fvm": 47
     },
     {
       "nome": "Maldini",
@@ -280,7 +280,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 19,
-      "fvm": 45
+      "fvm": 40
     },
     {
       "nome": "Messias",
@@ -288,7 +288,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 19,
-      "fvm": 28
+      "fvm": 27
     },
     {
       "nome": "Dimarco",
@@ -296,7 +296,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 32,
       "quotazioneAttuale": 19,
-      "fvm": 115
+      "fvm": 130
     },
     {
       "nome": "Bremer",
@@ -304,7 +304,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 19,
-      "fvm": 70
+      "fvm": 75
     },
     {
       "nome": "Mandas",
@@ -312,7 +312,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 19,
-      "fvm": 70
+      "fvm": 68
     },
     {
       "nome": "Simeone",
@@ -320,7 +320,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 19,
-      "fvm": 61
+      "fvm": 60
     },
     {
       "nome": "Pobega",
@@ -336,7 +336,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 18,
-      "fvm": 38
+      "fvm": 33
     },
     {
       "nome": "Orsolini",
@@ -344,7 +344,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 26,
       "quotazioneAttuale": 18,
-      "fvm": 100
+      "fvm": 95
     },
     {
       "nome": "Baturina",
@@ -352,7 +352,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 19,
       "quotazioneAttuale": 18,
-      "fvm": 82
+      "fvm": 75
     },
     {
       "nome": "Kvernadze",
@@ -360,7 +360,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 18,
-      "fvm": 42
+      "fvm": 38
     },
     {
       "nome": "Taylor K.",
@@ -368,7 +368,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 18,
-      "fvm": 67
+      "fvm": 65
     },
     {
       "nome": "Leao",
@@ -384,7 +384,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 18,
-      "fvm": 37
+      "fvm": 41
     },
     {
       "nome": "Ekkelenkamp",
@@ -392,7 +392,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 18,
-      "fvm": 36
+      "fvm": 39
     },
     {
       "nome": "Robinson J.",
@@ -400,7 +400,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 18,
-      "fvm": 43
+      "fvm": 42
     },
     {
       "nome": "Miranda J.",
@@ -408,7 +408,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 17,
-      "fvm": 45
+      "fvm": 44
     },
     {
       "nome": "Da Cunha",
@@ -416,7 +416,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 17,
-      "fvm": 63
+      "fvm": 66
     },
     {
       "nome": "Diouf",
@@ -424,7 +424,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 17,
-      "fvm": 53
+      "fvm": 50
     },
     {
       "nome": "Zielinski",
@@ -432,7 +432,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 17,
-      "fvm": 35
+      "fvm": 25
     },
     {
       "nome": "Koopmeiners",
@@ -448,7 +448,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 17,
-      "fvm": 75
+      "fvm": 80
     },
     {
       "nome": "Cristante",
@@ -456,7 +456,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 17,
-      "fvm": 51
+      "fvm": 48
     },
     {
       "nome": "Zaniolo",
@@ -464,7 +464,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 17,
-      "fvm": 75
+      "fvm": 86
     },
     {
       "nome": "De Ketelaere",
@@ -472,7 +472,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 17,
       "quotazioneAttuale": 16,
-      "fvm": 64
+      "fvm": 57
     },
     {
       "nome": "Skorupski",
@@ -488,7 +488,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 16,
-      "fvm": 32
+      "fvm": 37
     },
     {
       "nome": "Carlos Augusto",
@@ -496,7 +496,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 16,
-      "fvm": 35
+      "fvm": 25
     },
     {
       "nome": "Sucic P.",
@@ -504,7 +504,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 16,
-      "fvm": 32
+      "fvm": 30
     },
     {
       "nome": "Bonny",
@@ -512,7 +512,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 16,
-      "fvm": 12
+      "fvm": 14
     },
     {
       "nome": "Coulibaly L.",
@@ -528,7 +528,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 16,
-      "fvm": 42
+      "fvm": 25
     },
     {
       "nome": "Mangas",
@@ -536,7 +536,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 16,
-      "fvm": 26
+      "fvm": 28
     },
     {
       "nome": "Konè M.",
@@ -552,7 +552,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 16,
-      "fvm": 40
+      "fvm": 30
     },
     {
       "nome": "Hainaut",
@@ -560,7 +560,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 16,
-      "fvm": 41
+      "fvm": 37
     },
     {
       "nome": "Mastantuono",
@@ -568,7 +568,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 16,
-      "fvm": 60
+      "fvm": 45
     },
     {
       "nome": "Cissè A.",
@@ -576,7 +576,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 16,
-      "fvm": 90
+      "fvm": 83
     },
     {
       "nome": "Balerdi",
@@ -584,7 +584,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 16,
-      "fvm": 25
+      "fvm": 24
     },
     {
       "nome": "Butez",
@@ -592,7 +592,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 16,
       "quotazioneAttuale": 15,
-      "fvm": 60
+      "fvm": 57
     },
     {
       "nome": "Kaiki",
@@ -600,7 +600,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 15,
-      "fvm": 18
+      "fvm": 17
     },
     {
       "nome": "Jimenez A.",
@@ -608,7 +608,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 15,
-      "fvm": 31
+      "fvm": 33
     },
     {
       "nome": "Conceicao",
@@ -616,7 +616,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 15,
-      "fvm": 35
+      "fvm": 43
     },
     {
       "nome": "Kolo Muani",
@@ -624,7 +624,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 26,
       "quotazioneAttuale": 15,
-      "fvm": 60
+      "fvm": 68
     },
     {
       "nome": "Ramos G.",
@@ -632,7 +632,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 27,
       "quotazioneAttuale": 15,
-      "fvm": 120
+      "fvm": 90
     },
     {
       "nome": "Hermoso",
@@ -640,7 +640,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 15,
-      "fvm": 45
+      "fvm": 40
     },
     {
       "nome": "Castro S.",
@@ -648,7 +648,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 15,
-      "fvm": 30
+      "fvm": 20
     },
     {
       "nome": "Pinamonti",
@@ -656,7 +656,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 15,
-      "fvm": 20
+      "fvm": 18
     },
     {
       "nome": "Njie",
@@ -664,7 +664,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 15,
-      "fvm": 55
+      "fvm": 51
     },
     {
       "nome": "Elmas",
@@ -680,7 +680,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 14,
-      "fvm": 35
+      "fvm": 38
     },
     {
       "nome": "Alajbegovic",
@@ -688,7 +688,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 14,
-      "fvm": 25
+      "fvm": 22
     },
     {
       "nome": "Dele-Bashiru",
@@ -696,7 +696,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 14,
-      "fvm": 10
+      "fvm": 13
     },
     {
       "nome": "Maignan",
@@ -704,7 +704,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 14,
-      "fvm": 60
+      "fvm": 58
     },
     {
       "nome": "Mota",
@@ -712,7 +712,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 14,
-      "fvm": 16
+      "fvm": 17
     },
     {
       "nome": "Lang",
@@ -720,7 +720,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 14,
-      "fvm": 27
+      "fvm": 21
     },
     {
       "nome": "Laurientè",
@@ -728,7 +728,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 14,
-      "fvm": 38
+      "fvm": 37
     },
     {
       "nome": "Kamara H.",
@@ -736,7 +736,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 14,
-      "fvm": 13
+      "fvm": 11
     },
     {
       "nome": "Romero D.",
@@ -744,7 +744,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 14,
-      "fvm": 10
+      "fvm": 9
     },
     {
       "nome": "Lontani",
@@ -752,7 +752,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 14,
-      "fvm": 18
+      "fvm": 13
     },
     {
       "nome": "Kessiè",
@@ -760,7 +760,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 14,
-      "fvm": 22
+      "fvm": 30
     },
     {
       "nome": "Scamacca",
@@ -792,7 +792,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 13,
-      "fvm": 10
+      "fvm": 9
     },
     {
       "nome": "Diao",
@@ -800,7 +800,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 13,
-      "fvm": 28
+      "fvm": 23
     },
     {
       "nome": "Oyono A.",
@@ -808,7 +808,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 13,
-      "fvm": 15
+      "fvm": 13
     },
     {
       "nome": "Masini",
@@ -816,7 +816,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 13,
-      "fvm": 23
+      "fvm": 20
     },
     {
       "nome": "McKennie",
@@ -840,7 +840,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 13,
-      "fvm": 33
+      "fvm": 31
     },
     {
       "nome": "Floriani Mussolini",
@@ -848,7 +848,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 13,
-      "fvm": 29
+      "fvm": 30
     },
     {
       "nome": "Belahyane",
@@ -856,7 +856,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 13,
-      "fvm": 18
+      "fvm": 23
     },
     {
       "nome": "Modric",
@@ -864,7 +864,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 13,
-      "fvm": 57
+      "fvm": 55
     },
     {
       "nome": "Nkunku",
@@ -880,7 +880,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 13,
-      "fvm": 23
+      "fvm": 20
     },
     {
       "nome": "Gilmour",
@@ -896,7 +896,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 13,
-      "fvm": 65
+      "fvm": 55
     },
     {
       "nome": "Pisilli",
@@ -904,7 +904,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 13,
-      "fvm": 17
+      "fvm": 15
     },
     {
       "nome": "Matic",
@@ -912,7 +912,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 13,
-      "fvm": 16
+      "fvm": 15
     },
     {
       "nome": "Molina N.",
@@ -920,7 +920,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 13,
-      "fvm": 35
+      "fvm": 32
     },
     {
       "nome": "Vicario",
@@ -928,7 +928,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 16,
       "quotazioneAttuale": 13,
-      "fvm": 45
+      "fvm": 51
     },
     {
       "nome": "Lulli",
@@ -936,7 +936,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 13,
-      "fvm": 26
+      "fvm": 25
     },
     {
       "nome": "Belghali",
@@ -944,7 +944,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 13,
-      "fvm": 20
+      "fvm": 15
     },
     {
       "nome": "Mbangula",
@@ -952,7 +952,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 13,
-      "fvm": 11
+      "fvm": 14
     },
     {
       "nome": "Casale",
@@ -968,7 +968,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 12,
-      "fvm": 25
+      "fvm": 20
     },
     {
       "nome": "Romano",
@@ -976,7 +976,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 12,
-      "fvm": 20
+      "fvm": 18
     },
     {
       "nome": "Kean",
@@ -984,7 +984,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 25,
       "quotazioneAttuale": 12,
-      "fvm": 15
+      "fvm": 10
     },
     {
       "nome": "Zerbin",
@@ -992,7 +992,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 12,
-      "fvm": 20
+      "fvm": 23
     },
     {
       "nome": "Bisseck",
@@ -1000,7 +1000,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 12,
-      "fvm": 20
+      "fvm": 22
     },
     {
       "nome": "Tomori",
@@ -1008,7 +1008,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 12,
-      "fvm": 12
+      "fvm": 17
     },
     {
       "nome": "Jashari",
@@ -1032,7 +1032,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 18,
       "quotazioneAttuale": 12,
-      "fvm": 58
+      "fvm": 50
     },
     {
       "nome": "Abankwah",
@@ -1040,7 +1040,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 12,
-      "fvm": 15
+      "fvm": 16
     },
     {
       "nome": "Adams A.",
@@ -1048,7 +1048,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 12,
-      "fvm": 21
+      "fvm": 24
     },
     {
       "nome": "Couto",
@@ -1056,7 +1056,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 12,
-      "fvm": 31
+      "fvm": 35
     },
     {
       "nome": "Bobcek",
@@ -1064,7 +1064,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 12,
-      "fvm": 52
+      "fvm": 44
     },
     {
       "nome": "Piccoli",
@@ -1072,7 +1072,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 11,
-      "fvm": 11
+      "fvm": 13
     },
     {
       "nome": "Bracaglia",
@@ -1080,7 +1080,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 11,
-      "fvm": 15
+      "fvm": 13
     },
     {
       "nome": "Ellertsson",
@@ -1088,7 +1088,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 11,
-      "fvm": 23
+      "fvm": 20
     },
     {
       "nome": "Baldanzi",
@@ -1096,7 +1096,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 11,
-      "fvm": 16
+      "fvm": 13
     },
     {
       "nome": "Boga",
@@ -1104,7 +1104,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 11,
-      "fvm": 14
+      "fvm": 11
     },
     {
       "nome": "Cancellieri",
@@ -1112,7 +1112,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 11,
-      "fvm": 12
+      "fvm": 9
     },
     {
       "nome": "Tiago Gabriel",
@@ -1120,7 +1120,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 11,
-      "fvm": 17
+      "fvm": 16
     },
     {
       "nome": "N'Dri",
@@ -1136,7 +1136,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 11,
-      "fvm": 40
+      "fvm": 43
     },
     {
       "nome": "Pessina",
@@ -1144,7 +1144,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 11,
-      "fvm": 25
+      "fvm": 27
     },
     {
       "nome": "Rrahmani",
@@ -1168,7 +1168,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 11,
-      "fvm": 12
+      "fvm": 10
     },
     {
       "nome": "Ndicka",
@@ -1176,7 +1176,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 11,
-      "fvm": 30
+      "fvm": 23
     },
     {
       "nome": "Adzic",
@@ -1192,7 +1192,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 11,
-      "fvm": 14
+      "fvm": 11
     },
     {
       "nome": "Theate",
@@ -1200,7 +1200,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 11,
-      "fvm": 11
+      "fvm": 12
     },
     {
       "nome": "Hutchinson",
@@ -1208,7 +1208,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 11,
-      "fvm": 14
+      "fvm": 12
     },
     {
       "nome": "Nzola",
@@ -1216,7 +1216,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 11,
-      "fvm": 15
+      "fvm": 14
     },
     {
       "nome": "Carnesecchi",
@@ -1248,7 +1248,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 10,
-      "fvm": 12
+      "fvm": 11
     },
     {
       "nome": "Liberali",
@@ -1256,7 +1256,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 10,
-      "fvm": 13
+      "fvm": 10
     },
     {
       "nome": "Fabbian",
@@ -1264,7 +1264,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 10,
-      "fvm": 13
+      "fvm": 11
     },
     {
       "nome": "Bastoni",
@@ -1288,7 +1288,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 10,
-      "fvm": 14
+      "fvm": 15
     },
     {
       "nome": "Lukaku",
@@ -1304,7 +1304,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 10,
-      "fvm": 12
+      "fvm": 9
     },
     {
       "nome": "Bakola",
@@ -1312,7 +1312,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 10,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Thorstvedt",
@@ -1320,7 +1320,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 10,
-      "fvm": 20
+      "fvm": 35
     },
     {
       "nome": "Bowie",
@@ -1328,7 +1328,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 10,
-      "fvm": 12
+      "fvm": 13
     },
     {
       "nome": "Kulenovic",
@@ -1336,7 +1336,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 10,
-      "fvm": 8
+      "fvm": 5
     },
     {
       "nome": "Goglichidze",
@@ -1344,7 +1344,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 10,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "Gonzalez N.",
@@ -1360,7 +1360,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 10,
-      "fvm": 30
+      "fvm": 25
     },
     {
       "nome": "El Shaarawy",
@@ -1368,7 +1368,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 10,
-      "fvm": 17
+      "fvm": 15
     },
     {
       "nome": "Ederson D.S.",
@@ -1376,7 +1376,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 9,
-      "fvm": 23
+      "fvm": 17
     },
     {
       "nome": "Gaetano",
@@ -1392,7 +1392,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 9,
-      "fvm": 14
+      "fvm": 12
     },
     {
       "nome": "Gudmundsson A.",
@@ -1416,7 +1416,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 9,
-      "fvm": 23
+      "fvm": 21
     },
     {
       "nome": "Akanji",
@@ -1424,7 +1424,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 16,
       "quotazioneAttuale": 9,
-      "fvm": 15
+      "fvm": 16
     },
     {
       "nome": "Di Gregorio",
@@ -1456,7 +1456,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 23,
       "quotazioneAttuale": 9,
-      "fvm": 55
+      "fvm": 52
     },
     {
       "nome": "Ratkov",
@@ -1480,7 +1480,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 9,
-      "fvm": 15
+      "fvm": 10
     },
     {
       "nome": "Akinsanmiro",
@@ -1488,7 +1488,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 9,
-      "fvm": 10
+      "fvm": 12
     },
     {
       "nome": "Vergara",
@@ -1496,7 +1496,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 9,
-      "fvm": 10
+      "fvm": 5
     },
     {
       "nome": "Elphege",
@@ -1504,7 +1504,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 9,
-      "fvm": 23
+      "fvm": 22
     },
     {
       "nome": "Mancini",
@@ -1512,7 +1512,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 9,
-      "fvm": 30
+      "fvm": 26
     },
     {
       "nome": "Volpato",
@@ -1528,7 +1528,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 9,
-      "fvm": 12
+      "fvm": 10
     },
     {
       "nome": "Cacciamani",
@@ -1536,7 +1536,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 9,
-      "fvm": 17
+      "fvm": 16
     },
     {
       "nome": "Fitz-Jim",
@@ -1544,7 +1544,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 9,
-      "fvm": 10
+      "fvm": 6
     },
     {
       "nome": "Gineitis",
@@ -1560,7 +1560,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 9,
-      "fvm": 32
+      "fvm": 28
     },
     {
       "nome": "Davis K.",
@@ -1568,7 +1568,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 19,
       "quotazioneAttuale": 9,
-      "fvm": 25
+      "fvm": 20
     },
     {
       "nome": "Basic",
@@ -1584,7 +1584,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 9,
-      "fvm": 7
+      "fvm": 8
     },
     {
       "nome": "Zeballos",
@@ -1624,7 +1624,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 8,
-      "fvm": 20
+      "fvm": 24
     },
     {
       "nome": "Dallinga",
@@ -1640,7 +1640,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 8,
-      "fvm": 11
+      "fvm": 12
     },
     {
       "nome": "Valle",
@@ -1648,7 +1648,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 8,
-      "fvm": 23
+      "fvm": 22
     },
     {
       "nome": "Milla",
@@ -1664,7 +1664,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 8,
-      "fvm": 20
+      "fvm": 19
     },
     {
       "nome": "Atta",
@@ -1680,7 +1680,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 8,
-      "fvm": 24
+      "fvm": 16
     },
     {
       "nome": "Cichella",
@@ -1688,7 +1688,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 8,
-      "fvm": 8
+      "fvm": 4
     },
     {
       "nome": "Bijlow",
@@ -1696,7 +1696,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 8,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Norton-Cuffy",
@@ -1712,7 +1712,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 17,
       "quotazioneAttuale": 8,
-      "fvm": 30
+      "fvm": 25
     },
     {
       "nome": "David",
@@ -1736,7 +1736,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 8,
-      "fvm": 13
+      "fvm": 20
     },
     {
       "nome": "Geubbels",
@@ -1744,7 +1744,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 8,
-      "fvm": 12
+      "fvm": 15
     },
     {
       "nome": "De Winter",
@@ -1752,7 +1752,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 8,
-      "fvm": 14
+      "fvm": 16
     },
     {
       "nome": "Saelemaekers",
@@ -1768,7 +1768,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 8,
-      "fvm": 14
+      "fvm": 12
     },
     {
       "nome": "Birindelli",
@@ -1800,7 +1800,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 8,
-      "fvm": 16
+      "fvm": 14
     },
     {
       "nome": "Valeri",
@@ -1816,7 +1816,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 8,
-      "fvm": 13
+      "fvm": 12
     },
     {
       "nome": "Karlstrom",
@@ -1824,7 +1824,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 8,
-      "fvm": 15
+      "fvm": 14
     },
     {
       "nome": "Gueye",
@@ -1832,7 +1832,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 8,
-      "fvm": 1
+      "fvm": 3
     },
     {
       "nome": "Adorante",
@@ -1840,7 +1840,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 8,
-      "fvm": 19
+      "fvm": 15
     },
     {
       "nome": "Fatah",
@@ -1848,7 +1848,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 8,
-      "fvm": 6
+      "fvm": 5
     },
     {
       "nome": "Birligea",
@@ -1856,7 +1856,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 8,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Beto",
@@ -1864,7 +1864,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 8,
-      "fvm": 12
+      "fvm": 11
     },
     {
       "nome": "Djimsiti",
@@ -1880,7 +1880,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 7,
-      "fvm": 21
+      "fvm": 20
     },
     {
       "nome": "Rowe",
@@ -1888,7 +1888,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 7,
-      "fvm": 17
+      "fvm": 18
     },
     {
       "nome": "Dovbyk",
@@ -1896,7 +1896,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 16,
       "quotazioneAttuale": 7,
-      "fvm": 5
+      "fvm": 4
     },
     {
       "nome": "Winks",
@@ -1912,7 +1912,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 7,
-      "fvm": 15
+      "fvm": 11
     },
     {
       "nome": "Frendrup",
@@ -1920,7 +1920,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 7,
-      "fvm": 15
+      "fvm": 14
     },
     {
       "nome": "Provedel",
@@ -1928,7 +1928,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 7,
-      "fvm": 8
+      "fvm": 15
     },
     {
       "nome": "Douglas Luiz",
@@ -1936,7 +1936,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 7,
-      "fvm": 17
+      "fvm": 14
     },
     {
       "nome": "Pedraza",
@@ -1952,7 +1952,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 7,
-      "fvm": 12
+      "fvm": 8
     },
     {
       "nome": "Gallo",
@@ -2040,7 +2040,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 7,
-      "fvm": 12
+      "fvm": 14
     },
     {
       "nome": "Perez K.",
@@ -2048,7 +2048,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 7,
-      "fvm": 17
+      "fvm": 12
     },
     {
       "nome": "Yeboah J.",
@@ -2056,7 +2056,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 7,
-      "fvm": 12
+      "fvm": 10
     },
     {
       "nome": "Chalobah T.",
@@ -2064,7 +2064,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 7,
-      "fvm": 15
+      "fvm": 18
     },
     {
       "nome": "Terzic",
@@ -2088,7 +2088,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 7,
-      "fvm": 10
+      "fvm": 12
     },
     {
       "nome": "Jones C.",
@@ -2104,7 +2104,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 7,
-      "fvm": 8
+      "fvm": 5
     },
     {
       "nome": "Alaba",
@@ -2112,7 +2112,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 7,
-      "fvm": 10
+      "fvm": 7
     },
     {
       "nome": "Ahanor",
@@ -2128,7 +2128,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 6,
-      "fvm": 9
+      "fvm": 7
     },
     {
       "nome": "Pasalic",
@@ -2144,7 +2144,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 6,
-      "fvm": 9
+      "fvm": 12
     },
     {
       "nome": "Mutandwa",
@@ -2176,7 +2176,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 6,
-      "fvm": 22
+      "fvm": 20
     },
     {
       "nome": "Stones",
@@ -2200,7 +2200,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 6,
-      "fvm": 12
+      "fvm": 11
     },
     {
       "nome": "Perin",
@@ -2216,7 +2216,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 6,
-      "fvm": 10
+      "fvm": 9
     },
     {
       "nome": "Cabal",
@@ -2232,7 +2232,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 6,
-      "fvm": 9
+      "fvm": 12
     },
     {
       "nome": "Romagnoli",
@@ -2256,7 +2256,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 6,
-      "fvm": 12
+      "fvm": 13
     },
     {
       "nome": "Meret",
@@ -2264,7 +2264,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 6,
-      "fvm": 23
+      "fvm": 20
     },
     {
       "nome": "Spinazzola",
@@ -2280,7 +2280,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 6,
-      "fvm": 14
+      "fvm": 13
     },
     {
       "nome": "Circati",
@@ -2296,7 +2296,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 6,
-      "fvm": 18
+      "fvm": 20
     },
     {
       "nome": "Gollini",
@@ -2304,7 +2304,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 6,
-      "fvm": 3
+      "fvm": 1
     },
     {
       "nome": "Muric",
@@ -2320,7 +2320,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 6,
-      "fvm": 13
+      "fvm": 15
     },
     {
       "nome": "Okoye",
@@ -2328,7 +2328,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 6,
-      "fvm": 5
+      "fvm": 7
     },
     {
       "nome": "Palma",
@@ -2344,7 +2344,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 6,
-      "fvm": 11
+      "fvm": 12
     },
     {
       "nome": "Tourè E.",
@@ -2352,7 +2352,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 6,
-      "fvm": 11
+      "fvm": 10
     },
     {
       "nome": "Spence",
@@ -2400,7 +2400,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 5,
-      "fvm": 18
+      "fvm": 17
     },
     {
       "nome": "Kolasinac",
@@ -2408,7 +2408,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 5,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Sulemana I.",
@@ -2456,7 +2456,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 5,
-      "fvm": 12
+      "fvm": 10
     },
     {
       "nome": "Pongracic",
@@ -2472,7 +2472,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 5,
-      "fvm": 10
+      "fvm": 7
     },
     {
       "nome": "Oulai",
@@ -2480,7 +2480,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 5,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "Ndour",
@@ -2496,7 +2496,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 5,
-      "fvm": 7
+      "fvm": 6
     },
     {
       "nome": "Calvani",
@@ -2504,7 +2504,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 5,
-      "fvm": 12
+      "fvm": 10
     },
     {
       "nome": "Fini",
@@ -2512,7 +2512,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 5,
-      "fvm": 6
+      "fvm": 4
     },
     {
       "nome": "Vasquez",
@@ -2520,7 +2520,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 5,
-      "fvm": 18
+      "fvm": 15
     },
     {
       "nome": "Locatelli",
@@ -2536,7 +2536,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 5,
-      "fvm": 11
+      "fvm": 10
     },
     {
       "nome": "Veiga D.",
@@ -2552,7 +2552,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 5,
-      "fvm": 9
+      "fvm": 5
     },
     {
       "nome": "Berisha M.",
@@ -2576,7 +2576,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 5,
-      "fvm": 11
+      "fvm": 10
     },
     {
       "nome": "Olivera",
@@ -2592,7 +2592,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 5,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "Troilo",
@@ -2600,7 +2600,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 5,
-      "fvm": 11
+      "fvm": 10
     },
     {
       "nome": "Ondrejka",
@@ -2640,7 +2640,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 5,
-      "fvm": 5
+      "fvm": 7
     },
     {
       "nome": "Haps",
@@ -2688,7 +2688,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 5,
-      "fvm": 8
+      "fvm": 7
     },
     {
       "nome": "Sanchez Ro.",
@@ -2704,7 +2704,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 4,
-      "fvm": 12
+      "fvm": 11
     },
     {
       "nome": "Bernasconi",
@@ -2712,7 +2712,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 4,
-      "fvm": 5
+      "fvm": 3
     },
     {
       "nome": "Heggem",
@@ -2736,7 +2736,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 4,
-      "fvm": 13
+      "fvm": 12
     },
     {
       "nome": "Prati",
@@ -2768,7 +2768,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 12,
       "quotazioneAttuale": 4,
-      "fvm": 11
+      "fvm": 10
     },
     {
       "nome": "Morata",
@@ -2784,7 +2784,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 13,
       "quotazioneAttuale": 4,
-      "fvm": 8
+      "fvm": 6
     },
     {
       "nome": "Viery",
@@ -2808,7 +2808,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 4,
-      "fvm": 11
+      "fvm": 9
     },
     {
       "nome": "Martin",
@@ -2832,7 +2832,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 4,
-      "fvm": 9
+      "fvm": 5
     },
     {
       "nome": "Colombo",
@@ -2856,7 +2856,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 4,
-      "fvm": 8
+      "fvm": 7
     },
     {
       "nome": "Stulic",
@@ -2864,7 +2864,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 4,
-      "fvm": 5
+      "fvm": 4
     },
     {
       "nome": "Diawara S.",
@@ -2880,7 +2880,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 4,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Fofana Y.",
@@ -2952,7 +2952,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 4,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "El Aynaoui",
@@ -2976,7 +2976,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 4,
-      "fvm": 7
+      "fvm": 8
     },
     {
       "nome": "Zanoli",
@@ -2984,7 +2984,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 4,
-      "fvm": 8
+      "fvm": 7
     },
     {
       "nome": "Unai Gomez",
@@ -3000,7 +3000,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 4,
-      "fvm": 7
+      "fvm": 6
     },
     {
       "nome": "Moreno M.",
@@ -3024,7 +3024,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 4,
-      "fvm": 6
+      "fvm": 3
     },
     {
       "nome": "Kevin Carlos",
@@ -3088,7 +3088,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 4,
-      "fvm": 9
+      "fvm": 8
     },
     {
       "nome": "Sarr P.",
@@ -3112,7 +3112,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 4,
-      "fvm": 6
+      "fvm": 10
     },
     {
       "nome": "Patterson",
@@ -3128,7 +3128,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 4,
-      "fvm": 5
+      "fvm": 6
     },
     {
       "nome": "Sportiello",
@@ -3136,7 +3136,7 @@
       "ruolo": "P",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 3,
-      "fvm": 14
+      "fvm": 13
     },
     {
       "nome": "Helland",
@@ -3144,7 +3144,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 3,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "Holm",
@@ -3184,7 +3184,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 3,
-      "fvm": 11
+      "fvm": 8
     },
     {
       "nome": "Smolcic I.",
@@ -3216,7 +3216,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 3,
-      "fvm": 10
+      "fvm": 9
     },
     {
       "nome": "Dodò",
@@ -3264,7 +3264,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 3,
-      "fvm": 6
+      "fvm": 2
     },
     {
       "nome": "Pavard",
@@ -3272,7 +3272,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 3,
-      "fvm": 10
+      "fvm": 13
     },
     {
       "nome": "Stankovic A.",
@@ -3320,7 +3320,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 3,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "Ricci S.",
@@ -3336,7 +3336,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
-      "fvm": 6
+      "fvm": 5
     },
     {
       "nome": "Bakoune",
@@ -3352,7 +3352,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 9,
       "quotazioneAttuale": 3,
-      "fvm": 8
+      "fvm": 7
     },
     {
       "nome": "Neres",
@@ -3376,7 +3376,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 3,
-      "fvm": 10
+      "fvm": 6
     },
     {
       "nome": "Cremaschi",
@@ -3440,7 +3440,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 3,
-      "fvm": 6
+      "fvm": 5
     },
     {
       "nome": "Zapata D.",
@@ -3448,7 +3448,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 3,
-      "fvm": 7
+      "fvm": 6
     },
     {
       "nome": "Kristensen T.",
@@ -3456,7 +3456,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 3,
-      "fvm": 12
+      "fvm": 11
     },
     {
       "nome": "Bayo V.",
@@ -3472,7 +3472,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
-      "fvm": 7
+      "fvm": 6
     },
     {
       "nome": "Dagasso",
@@ -3480,7 +3480,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 3,
-      "fvm": 1
+      "fvm": 2
     },
     {
       "nome": "Pellegrini Lo.",
@@ -3488,7 +3488,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 3,
-      "fvm": 10
+      "fvm": 7
     },
     {
       "nome": "Dembelè A.",
@@ -3504,7 +3504,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 3,
-      "fvm": 6
+      "fvm": 4
     },
     {
       "nome": "Wiafe",
@@ -3512,7 +3512,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 1,
       "quotazioneAttuale": 3,
-      "fvm": 5
+      "fvm": 3
     },
     {
       "nome": "Pessina Mas.",
@@ -3552,7 +3552,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 2,
-      "fvm": 6
+      "fvm": 5
     },
     {
       "nome": "Trepy",
@@ -3568,7 +3568,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 2,
-      "fvm": 5
+      "fvm": 6
     },
     {
       "nome": "Lahdo",
@@ -3624,7 +3624,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 10,
       "quotazioneAttuale": 2,
-      "fvm": 10
+      "fvm": 8
     },
     {
       "nome": "Lazzari",
@@ -3656,7 +3656,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 2,
-      "fvm": 6
+      "fvm": 4
     },
     {
       "nome": "Gabbia",
@@ -3664,7 +3664,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 7,
       "quotazioneAttuale": 2,
-      "fvm": 7
+      "fvm": 5
     },
     {
       "nome": "Camarda",
@@ -3808,7 +3808,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 2,
-      "fvm": 6
+      "fvm": 4
     },
     {
       "nome": "Ngonge",
@@ -3816,7 +3816,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 2,
-      "fvm": 4
+      "fvm": 3
     },
     {
       "nome": "Drobnic",
@@ -3856,7 +3856,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 2,
-      "fvm": 6
+      "fvm": 4
     },
     {
       "nome": "Grandu",
@@ -4008,7 +4008,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 5,
       "quotazioneAttuale": 1,
-      "fvm": 7
+      "fvm": 2
     },
     {
       "nome": "Desplanches",
@@ -4032,7 +4032,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 1,
-      "fvm": 4
+      "fvm": 3
     },
     {
       "nome": "Gelli J.",
@@ -4096,7 +4096,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 1,
-      "fvm": 7
+      "fvm": 4
     },
     {
       "nome": "Vogliacco",
@@ -4200,7 +4200,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 6,
       "quotazioneAttuale": 1,
-      "fvm": 7
+      "fvm": 3
     },
     {
       "nome": "Cataldi",
@@ -4496,7 +4496,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 4,
       "quotazioneAttuale": 1,
-      "fvm": 4
+      "fvm": 3
     },
     {
       "nome": "Camara A.",
@@ -4608,7 +4608,7 @@
       "ruolo": "D",
       "quotazioneIniziale": 2,
       "quotazioneAttuale": 1,
-      "fvm": 4
+      "fvm": 2
     },
     {
       "nome": "Grillitsch",

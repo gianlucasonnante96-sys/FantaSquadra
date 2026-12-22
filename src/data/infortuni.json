@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-22T14:48:53.134Z",
+  "aggiornato": "2026-12-22T20:42:16.911Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -14,17 +14,17 @@
       "rientro": "15/01",
       "descrizione": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da metà gennaio."
     },
-    "Holm": {
-      "squadra": "Bologna",
-      "stato": "out-lungo",
-      "rientro": "30/02",
-      "descrizione": "Lo svedese KO in Nazionale il 26 settembre vittima di un problema al tendine della coscia destra. Ha deciso di operarsi e affronterà un lungo stop. Ipotesi di rientro in campo da fine febbraio."
-    },
     "Ferguson": {
       "squadra": "Bologna",
       "stato": "out",
       "rientro": "01/02",
       "descrizione": "il centrocampista fermo da metà dicembre per una lesione di secondo grado al retto femorale destro, recuperabile dall'inizio di febbraio."
+    },
+    "Dovbyk": {
+      "squadra": "Bologna",
+      "stato": "out",
+      "rientro": "01/01",
+      "descrizione": "l'attaccante non al meglio per noie muscolari e non convocato nel turno precedente a Firenze. A rischio la sua convocazione anche nella 17a giornata di campionato contro la Juventus (3 gennaio)."
     },
     "Enem": {
       "squadra": "Bologna",
@@ -32,11 +32,11 @@
       "rientro": "15/01",
       "descrizione": "fuori dalla seconda metà di ottobre a causa di un problema al tendine d'Achille, ipotizziamo un rientro tra i convocati dell'attaccante dalla metà di gennaio."
     },
-    "Dovbyk": {
+    "Holm": {
       "squadra": "Bologna",
-      "stato": "out",
-      "rientro": "01/01",
-      "descrizione": "l'attaccante non al meglio per noie muscolari e non convocato nel turno precedente a Firenze. A rischio la sua convocazione anche nella 17a giornata di campionato contro la Juventus (3 gennaio)."
+      "stato": "out-lungo",
+      "rientro": "30/02",
+      "descrizione": "Lo svedese KO in Nazionale il 26 settembre vittima di un problema al tendine della coscia destra. Ha deciso di operarsi e affronterà un lungo stop. Ipotesi di rientro in campo da fine febbraio."
     },
     "Kofler": {
       "squadra": "Cagliari",
@@ -47,8 +47,8 @@
     "Mina": {
       "squadra": "Cagliari",
       "stato": "out",
-      "rientro": "01/12",
-      "descrizione": "il colombiano KO il 20 dicembre a Torino contro i granata per un risentimento muscolare alla gamba destra che andrà valutato nei prossimi giorni."
+      "rientro": "15/01",
+      "descrizione": "il colombiano KO il 20 dicembre a Torino contro i granata per una lesione al soleo della gamba sinistra, rientro dalla seconda metà di gennaio."
     },
     "Liteta": {
       "squadra": "Cagliari",
@@ -86,17 +86,11 @@
       "rientro": "30/01",
       "descrizione": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da fine gennaio, ma la situazione rimane da monitorare."
     },
-    "Pongracic": {
-      "squadra": "Fiorentina",
-      "stato": "dubbio",
-      "rientro": "01/01",
-      "descrizione": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dall'inizio di gennaio e da valutare la convocazione nella 17a contro la Lazio."
-    },
-    "Valdepenas": {
+    "Goncalves P.": {
       "squadra": "Fiorentina",
       "stato": "out",
-      "rientro": "01/02",
-      "descrizione": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio."
+      "rientro": "01/12",
+      "descrizione": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia che andrà valutato. Verso il forfait nella 17a contro la Lazio."
     },
     "Parisi": {
       "squadra": "Fiorentina",
@@ -104,11 +98,17 @@
       "rientro": "01/01",
       "descrizione": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dall'inizio di gennaio."
     },
-    "Goncalves P.": {
+    "Valdepenas": {
       "squadra": "Fiorentina",
       "stato": "out",
-      "rientro": "01/12",
-      "descrizione": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia che andrà valutato. Verso il forfait nella 17a contro la Lazio."
+      "rientro": "01/02",
+      "descrizione": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio."
+    },
+    "Pongracic": {
+      "squadra": "Fiorentina",
+      "stato": "dubbio",
+      "rientro": "01/01",
+      "descrizione": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dall'inizio di gennaio e da valutare la convocazione nella 17a contro la Lazio."
     },
     "Colombo": {
       "squadra": "Genoa",
@@ -290,6 +290,12 @@
       "rientro": "15/01",
       "descrizione": "il cursore di fascia dei giallorossi frenato nel derby del 13 dicembre da una lesione di primo grado al bicipite femorale destro, recuperabile dalla prima metà di gennaio (9 gennaio contro il Milan)."
     },
+    "Konè I.": {
+      "squadra": "Sassuolo",
+      "stato": "dubbio",
+      "rientro": "01/01",
+      "descrizione": "il centrocampista canadese vittima a giugno nella gara dei Mondiali di una rottura di tibia e perone. Operato, punta a tornare in campo da inizio gennaio e ora da valutare la convocazione nel prossimo turno contro l'Inter a San Siro."
+    },
     "Adzic": {
       "squadra": "Sassuolo",
       "stato": "out-lungo",
@@ -301,12 +307,6 @@
       "stato": "out-lungo",
       "rientro": "01/04",
       "descrizione": "il difensore KO l'11 ottobre contro il Milan vittima di una lesione al crociato anteriore del ginocchio sinistro. Lungo stop, ipotesi rientro in campo da aprile."
-    },
-    "Konè I.": {
-      "squadra": "Sassuolo",
-      "stato": "dubbio",
-      "rientro": "01/01",
-      "descrizione": "il centrocampista canadese vittima a giugno nella gara dei Mondiali di una rottura di tibia e perone. Operato, punta a tornare in campo da inizio gennaio e ora da valutare la convocazione nel prossimo turno contro l'Inter a San Siro."
     },
     "Ismajli": {
       "squadra": "Torino",
