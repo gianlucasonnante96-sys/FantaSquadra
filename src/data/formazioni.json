@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-28T00:36:19.156Z",
+  "aggiornato": "2026-12-28T17:30:12.289Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32621,7 +32621,7 @@
           },
           {
             "nome": "Mastantuono",
-            "perc": 80,
+            "perc": 60,
             "starter": true
           },
           {
@@ -32642,6 +32642,11 @@
           {
             "nome": "Lezzerini",
             "perc": 1,
+            "starter": false
+          },
+          {
+            "nome": "Pongracic",
+            "perc": 30,
             "starter": false
           },
           {
@@ -33081,7 +33086,7 @@
           },
           {
             "nome": "Wesley",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
@@ -33141,7 +33146,7 @@
           },
           {
             "nome": "Mancini",
-            "perc": 25,
+            "perc": 15,
             "starter": false
           },
           {
@@ -33161,7 +33166,7 @@
           },
           {
             "nome": "Pellegrini Lo.",
-            "perc": 15,
+            "perc": 30,
             "starter": false
           },
           {
@@ -33630,6 +33635,11 @@
             "starter": false
           },
           {
+            "nome": "Carlos Augusto",
+            "perc": 25,
+            "starter": false
+          },
+          {
             "nome": "Jones C.",
             "perc": 60,
             "starter": false
@@ -33962,32 +33972,32 @@
           },
           {
             "nome": "Tiago Gabriel",
-            "perc": 85,
+            "perc": 75,
             "starter": true
           },
           {
-            "nome": "Gallo",
-            "perc": 100,
+            "nome": "Dembelè A.",
+            "perc": 60,
             "starter": true
           },
           {
             "nome": "Coulibaly L.",
-            "perc": 100,
+            "perc": 90,
             "starter": true
           },
           {
             "nome": "Ngom",
-            "perc": 100,
+            "perc": 80,
             "starter": true
           },
           {
             "nome": "Maleh",
-            "perc": 100,
+            "perc": 80,
             "starter": true
           },
           {
-            "nome": "N'Dri",
-            "perc": 60,
+            "nome": "Gallo",
+            "perc": 90,
             "starter": true
           },
           {
@@ -34026,8 +34036,8 @@
             "starter": false
           },
           {
-            "nome": "Dembelè A.",
-            "perc": 55,
+            "nome": "Kaba",
+            "perc": 60,
             "starter": false
           },
           {
@@ -34041,7 +34051,7 @@
             "starter": false
           },
           {
-            "nome": "Kaba",
+            "nome": "N'Dri",
             "perc": 60,
             "starter": false
           },
