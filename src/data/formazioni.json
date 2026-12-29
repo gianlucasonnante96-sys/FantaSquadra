@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T15:38:11.071Z",
+  "aggiornato": "2026-12-29T22:35:16.544Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32396,22 +32396,17 @@
           },
           {
             "nome": "Gagliardini",
-            "perc": 40,
-            "starter": false
-          },
-          {
-            "nome": "Fazzini",
-            "perc": 60,
+            "perc": 50,
             "starter": false
           },
           {
             "nome": "Massolin",
-            "perc": 55,
+            "perc": 25,
             "starter": false
           },
           {
             "nome": "Ciervo",
-            "perc": 20,
+            "perc": 15,
             "starter": false
           },
           {
@@ -32420,18 +32415,23 @@
             "starter": false
           },
           {
-            "nome": "Sugamele",
-            "perc": 35,
+            "nome": "Fazzini",
+            "perc": 60,
             "starter": false
           },
           {
             "nome": "Trepy",
-            "perc": 40,
+            "perc": 60,
             "starter": false
           },
           {
             "nome": "Nzola",
-            "perc": 60,
+            "perc": 25,
+            "starter": false
+          },
+          {
+            "nome": "Sugamele",
+            "perc": 40,
             "starter": false
           }
         ]
@@ -32452,7 +32452,7 @@
           },
           {
             "nome": "Ostigard",
-            "perc": 70,
+            "perc": 80,
             "starter": true
           },
           {
@@ -32486,8 +32486,8 @@
             "starter": true
           },
           {
-            "nome": "Messias",
-            "perc": 90,
+            "nome": "Baldanzi",
+            "perc": 70,
             "starter": true
           },
           {
@@ -32551,13 +32551,8 @@
             "starter": false
           },
           {
-            "nome": "Baldanzi",
-            "perc": 55,
-            "starter": false
-          },
-          {
             "nome": "Meichtry",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           },
           {
@@ -33246,11 +33241,6 @@
             "starter": false
           },
           {
-            "nome": "Akpoguma",
-            "perc": 15,
-            "starter": false
-          },
-          {
             "nome": "Amey",
             "perc": 25,
             "starter": false
@@ -33293,6 +33283,11 @@
           {
             "nome": "Birligea",
             "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Abraham P.",
+            "perc": 30,
             "starter": false
           },
           {
@@ -34636,12 +34631,12 @@
           },
           {
             "nome": "Vitik",
-            "perc": 30,
+            "perc": 35,
             "starter": false
           },
           {
             "nome": "Alhassane",
-            "perc": 50,
+            "perc": 30,
             "starter": false
           },
           {
@@ -34651,7 +34646,7 @@
           },
           {
             "nome": "Helland",
-            "perc": 40,
+            "perc": 50,
             "starter": false
           },
           {

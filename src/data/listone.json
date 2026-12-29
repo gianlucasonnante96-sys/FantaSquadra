@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T15:38:24.876Z",
+  "aggiornato": "2026-12-29T22:35:30.889Z",
   "fonte": "fantacalcio.it",
   "giocatori": [
     {
@@ -2697,6 +2697,14 @@
       "quotazioneIniziale": 8,
       "quotazioneAttuale": 5,
       "fvm": 1
+    },
+    {
+      "nome": "Abraham P.",
+      "squadra": "FRO",
+      "ruolo": "A",
+      "quotazioneIniziale": 5,
+      "quotazioneAttuale": 5,
+      "fvm": 11
     },
     {
       "nome": "Zappacosta",

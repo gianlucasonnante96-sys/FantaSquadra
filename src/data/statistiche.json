@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T15:38:39.428Z",
+  "aggiornato": "2026-12-29T22:35:46.281Z",
   "fonte": "fantacalcio.it",
   "statistiche": {
     "Varela G.": {
@@ -4254,6 +4254,13 @@
     "Sonzogni": {
       "ruolo": "P",
       "squadra": "ATA",
+      "mediaVoto": 0,
+      "fantamedia": 0,
+      "partiteGiocate": 0
+    },
+    "Abraham P.": {
+      "ruolo": "A",
+      "squadra": "FRO",
       "mediaVoto": 0,
       "fantamedia": 0,
       "partiteGiocate": 0
