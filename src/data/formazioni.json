@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T02:10:10.031Z",
+  "aggiornato": "2026-12-29T15:38:11.071Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32552,7 +32552,7 @@
           },
           {
             "nome": "Baldanzi",
-            "perc": 40,
+            "perc": 55,
             "starter": false
           },
           {
@@ -32567,7 +32567,7 @@
           },
           {
             "nome": "Vitinha O.",
-            "perc": 60,
+            "perc": 40,
             "starter": false
           }
         ]
@@ -32692,7 +32692,7 @@
           },
           {
             "nome": "Leite",
-            "perc": 60,
+            "perc": 80,
             "starter": true
           },
           {
@@ -32717,7 +32717,7 @@
           },
           {
             "nome": "Taylor K.",
-            "perc": 75,
+            "perc": 85,
             "starter": true
           },
           {
@@ -32743,11 +32743,6 @@
           {
             "nome": "Renzetti",
             "perc": 1,
-            "starter": false
-          },
-          {
-            "nome": "Doekhi",
-            "perc": 50,
             "starter": false
           },
           {
@@ -33071,7 +33066,7 @@
           },
           {
             "nome": "Balerdi",
-            "perc": 60,
+            "perc": 80,
             "starter": true
           },
           {
@@ -33081,7 +33076,7 @@
           },
           {
             "nome": "Hermoso",
-            "perc": 90,
+            "perc": 55,
             "starter": true
           },
           {
@@ -33131,22 +33126,17 @@
           },
           {
             "nome": "Koulierakis",
-            "perc": 30,
+            "perc": 50,
             "starter": false
           },
           {
             "nome": "Ghilardi",
-            "perc": 50,
+            "perc": 40,
             "starter": false
           },
           {
             "nome": "Rensch",
             "perc": 60,
-            "starter": false
-          },
-          {
-            "nome": "Mancini",
-            "perc": 15,
             "starter": false
           },
           {
@@ -33925,6 +33915,11 @@
             "starter": false
           },
           {
+            "nome": "Rodriguez Je.",
+            "perc": 50,
+            "starter": false
+          },
+          {
             "nome": "Lahdo",
             "perc": 10,
             "starter": false
@@ -34507,7 +34502,7 @@
           },
           {
             "nome": "Politano",
-            "perc": 90,
+            "perc": 80,
             "starter": true
           },
           {
@@ -34517,7 +34512,7 @@
           },
           {
             "nome": "Santos A.",
-            "perc": 70,
+            "perc": 80,
             "starter": true
           },
           {
