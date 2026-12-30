@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-29T22:35:16.544Z",
+  "aggiornato": "2026-12-30T14:53:34.555Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32426,7 +32426,7 @@
           },
           {
             "nome": "Nzola",
-            "perc": 25,
+            "perc": 15,
             "starter": false
           },
           {
@@ -32616,7 +32616,7 @@
           },
           {
             "nome": "Mastantuono",
-            "perc": 60,
+            "perc": 55,
             "starter": true
           },
           {
@@ -33060,8 +33060,8 @@
             "starter": true
           },
           {
-            "nome": "Balerdi",
-            "perc": 80,
+            "nome": "Ghilardi",
+            "perc": 60,
             "starter": true
           },
           {
@@ -33070,12 +33070,12 @@
             "starter": true
           },
           {
-            "nome": "Hermoso",
-            "perc": 55,
+            "nome": "Balerdi",
+            "perc": 90,
             "starter": true
           },
           {
-            "nome": "Wesley",
+            "nome": "Lulli",
             "perc": 60,
             "starter": true
           },
@@ -33090,7 +33090,7 @@
             "starter": true
           },
           {
-            "nome": "Lulli",
+            "nome": "Wesley",
             "perc": 80,
             "starter": true
           },
@@ -33120,12 +33120,12 @@
             "starter": false
           },
           {
-            "nome": "Koulierakis",
-            "perc": 50,
+            "nome": "Hermoso",
+            "perc": 25,
             "starter": false
           },
           {
-            "nome": "Ghilardi",
+            "nome": "Koulierakis",
             "perc": 40,
             "starter": false
           },
@@ -33881,7 +33881,7 @@
           },
           {
             "nome": "Smolcic I.",
-            "perc": 40,
+            "perc": 35,
             "starter": false
           },
           {
@@ -33901,17 +33901,12 @@
           },
           {
             "nome": "Ricci S.",
-            "perc": 55,
+            "perc": 50,
             "starter": false
           },
           {
             "nome": "Milla",
             "perc": 55,
-            "starter": false
-          },
-          {
-            "nome": "Rodriguez Je.",
-            "perc": 50,
             "starter": false
           },
           {
@@ -33931,12 +33926,12 @@
           },
           {
             "nome": "Liberali",
-            "perc": 50,
+            "perc": 40,
             "starter": false
           },
           {
-            "nome": "Cassano R.",
-            "perc": 15,
+            "nome": "Rodriguez Je.",
+            "perc": 55,
             "starter": false
           }
         ]
@@ -34033,6 +34028,11 @@
           {
             "nome": "Gorter",
             "perc": 40,
+            "starter": false
+          },
+          {
+            "nome": "Berisha M.",
+            "perc": 30,
             "starter": false
           },
           {
@@ -34385,7 +34385,7 @@
             "starter": true
           },
           {
-            "nome": "Lontani",
+            "nome": "Romero D.",
             "perc": 55,
             "starter": true
           },
@@ -34436,17 +34436,17 @@
           },
           {
             "nome": "Tourè E.",
-            "perc": 60,
-            "starter": false
-          },
-          {
-            "nome": "Frigan",
             "perc": 50,
             "starter": false
           },
           {
-            "nome": "Romero D.",
+            "nome": "Frigan",
             "perc": 55,
+            "starter": false
+          },
+          {
+            "nome": "Lontani",
+            "perc": 60,
             "starter": false
           }
         ]
@@ -34461,8 +34461,8 @@
             "starter": true
           },
           {
-            "nome": "Marianucci",
-            "perc": 70,
+            "nome": "Di Lorenzo",
+            "perc": 85,
             "starter": true
           },
           {
@@ -34472,12 +34472,12 @@
           },
           {
             "nome": "Olivera",
-            "perc": 80,
+            "perc": 70,
             "starter": true
           },
           {
-            "nome": "Di Lorenzo",
-            "perc": 55,
+            "nome": "Favasuli",
+            "perc": 60,
             "starter": true
           },
           {
@@ -34491,8 +34491,8 @@
             "starter": true
           },
           {
-            "nome": "Favasuli",
-            "perc": 60,
+            "nome": "Spinazzola",
+            "perc": 55,
             "starter": true
           },
           {
@@ -34516,13 +34516,13 @@
             "starter": false
           },
           {
-            "nome": "Marin R.",
-            "perc": 30,
+            "nome": "Marianucci",
+            "perc": 50,
             "starter": false
           },
           {
-            "nome": "Spinazzola",
-            "perc": 60,
+            "nome": "Marin R.",
+            "perc": 30,
             "starter": false
           },
           {
@@ -34601,7 +34601,7 @@
           },
           {
             "nome": "Bernardeschi",
-            "perc": 65,
+            "perc": 60,
             "starter": true
           },
           {
@@ -34666,12 +34666,12 @@
           },
           {
             "nome": "Mbangula",
-            "perc": 55,
+            "perc": 50,
             "starter": false
           },
           {
             "nome": "Orsolini",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           },
           {
