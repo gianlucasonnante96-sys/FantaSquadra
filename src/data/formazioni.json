@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T14:53:34.555Z",
+  "aggiornato": "2026-12-30T21:03:40.126Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32487,7 +32487,7 @@
           },
           {
             "nome": "Baldanzi",
-            "perc": 70,
+            "perc": 55,
             "starter": true
           },
           {
@@ -32537,7 +32537,7 @@
           },
           {
             "nome": "El Shaarawy",
-            "perc": 60,
+            "perc": 55,
             "starter": false
           },
           {
@@ -32552,12 +32552,17 @@
           },
           {
             "nome": "Meichtry",
-            "perc": 55,
+            "perc": 40,
             "starter": false
           },
           {
             "nome": "Havel",
             "perc": 30,
+            "starter": false
+          },
+          {
+            "nome": "Lucca",
+            "perc": 60,
             "starter": false
           },
           {
@@ -32581,7 +32586,7 @@
           },
           {
             "nome": "Dodò",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
@@ -32641,17 +32646,17 @@
           },
           {
             "nome": "Pongracic",
-            "perc": 30,
+            "perc": 35,
             "starter": false
           },
           {
             "nome": "Joao Mario",
-            "perc": 60,
+            "perc": 30,
             "starter": false
           },
           {
             "nome": "Ranieri L.",
-            "perc": 50,
+            "perc": 55,
             "starter": false
           },
           {
