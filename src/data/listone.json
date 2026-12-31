@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T21:03:54.064Z",
+  "aggiornato": "2026-12-31T15:04:56.178Z",
   "fonte": "fantacalcio.it",
   "giocatori": [
     {
@@ -160,7 +160,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 15,
       "quotazioneAttuale": 23,
-      "fvm": 70
+      "fvm": 55
     },
     {
       "nome": "Schmid",
@@ -1800,7 +1800,7 @@
       "ruolo": "C",
       "quotazioneIniziale": 11,
       "quotazioneAttuale": 8,
-      "fvm": 14
+      "fvm": 10
     },
     {
       "nome": "Valeri",
@@ -1865,6 +1865,14 @@
       "quotazioneIniziale": 14,
       "quotazioneAttuale": 8,
       "fvm": 11
+    },
+    {
+      "nome": "Andrè",
+      "squadra": "NAP",
+      "ruolo": "C",
+      "quotazioneIniziale": 8,
+      "quotazioneAttuale": 8,
+      "fvm": 20
     },
     {
       "nome": "Djimsiti",
@@ -3376,7 +3384,7 @@
       "ruolo": "A",
       "quotazioneIniziale": 3,
       "quotazioneAttuale": 3,
-      "fvm": 8
+      "fvm": 20
     },
     {
       "nome": "Britschgi",

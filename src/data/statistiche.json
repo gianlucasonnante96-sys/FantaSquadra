@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T21:04:08.594Z",
+  "aggiornato": "2026-12-31T15:05:11.006Z",
   "fonte": "fantacalcio.it",
   "statistiche": {
     "Varela G.": {
@@ -4261,6 +4261,13 @@
     "Abraham P.": {
       "ruolo": "A",
       "squadra": "FRO",
+      "mediaVoto": 0,
+      "fantamedia": 0,
+      "partiteGiocate": 0
+    },
+    "Andrè": {
+      "ruolo": "C",
+      "squadra": "NAP",
       "mediaVoto": 0,
       "fantamedia": 0,
       "partiteGiocate": 0

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-30T21:04:19.950Z",
+  "aggiornato": "2026-12-31T15:05:22.206Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -19,12 +19,6 @@
       "stato": "out",
       "rientro": "01/02",
       "descrizione": "il centrocampista fermo da metà dicembre per una lesione di secondo grado al retto femorale destro, recuperabile dall'inizio di febbraio."
-    },
-    "Dovbyk": {
-      "squadra": "Bologna",
-      "stato": "out",
-      "rientro": "01/01",
-      "descrizione": "l'attaccante non al meglio per noie muscolari e non convocato nel turno precedente a Firenze. A rischio la sua convocazione anche nella 17a giornata di campionato contro la Juventus (3 gennaio)."
     },
     "Enem": {
       "squadra": "Bologna",
@@ -109,6 +103,12 @@
       "stato": "out",
       "rientro": "15/02",
       "descrizione": "Il 10 del Grifone fermo ai box da fine dicembre vittima di una lesione muscolare di media entità al polpaccio, ipotesi di rientro dalla metà di febbraio."
+    },
+    "Carlos Augusto": {
+      "squadra": "Inter",
+      "stato": "out",
+      "rientro": "01/01",
+      "descrizione": "il difensore in ripresa da un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio ma difficile averlo già a disposizione contro il Sassuolo; più probabile dalla 18a giornata (6 gennaio contro la Lazio)."
     },
     "Dimarco": {
       "squadra": "Inter",
@@ -204,7 +204,7 @@
       "squadra": "Milan",
       "stato": "dubbio",
       "rientro": "15/01",
-      "descrizione": "il francese frenato da una lesione del muscolo bicipite femorale della coscia sinistra. Ritorno in campo dalla prima metà di gennaio, ma ci proverà a essere tra i convocati già sabato contro il Monza. Da valutare quotidianamente."
+      "descrizione": "il francese frenato da una lesione del muscolo bicipite femorale della coscia sinistra. Ritorno in campo dalla prima metà di gennaio, proverà a essere tra i convocati già martedì contro la Fiorentina. Da valutare quotidianamente."
     },
     "Chukwueze": {
       "squadra": "Milan",
@@ -282,7 +282,7 @@
       "squadra": "Roma",
       "stato": "dubbio",
       "rientro": "01/01",
-      "descrizione": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Sta bruciando le tappe svolgendo una terapia conservativa, punta alla convocazione già per il 2 gennaio contro il Frosinone ma da valutare quotidianamente."
+      "descrizione": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Sta bruciando le tappe svolgendo una terapia conservativa, punta alla convocazione già per il 5 gennaio a Venezia. Da valutare quotidianamente."
     },
     "Molina N.": {
       "squadra": "Roma",
