@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T15:04:42.350Z",
+  "aggiornato": "2026-12-31T22:29:02.049Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32425,11 +32425,6 @@
             "starter": false
           },
           {
-            "nome": "Nzola",
-            "perc": 15,
-            "starter": false
-          },
-          {
             "nome": "Sugamele",
             "perc": 40,
             "starter": false
@@ -33176,8 +33171,8 @@
             "starter": true
           },
           {
-            "nome": "Oyono A.",
-            "perc": 90,
+            "nome": "Tchato",
+            "perc": 80,
             "starter": true
           },
           {
@@ -33241,18 +33236,18 @@
             "starter": false
           },
           {
-            "nome": "Cittadini",
-            "perc": 60,
-            "starter": false
-          },
-          {
             "nome": "Amey",
             "perc": 25,
             "starter": false
           },
           {
-            "nome": "Tchato",
-            "perc": 40,
+            "nome": "Cittadini",
+            "perc": 60,
+            "starter": false
+          },
+          {
+            "nome": "Akpoguma",
+            "perc": 15,
             "starter": false
           },
           {
@@ -34410,13 +34405,18 @@
             "starter": false
           },
           {
+            "nome": "Britschgi",
+            "perc": 55,
+            "starter": false
+          },
+          {
             "nome": "Konate A.",
             "perc": 15,
             "starter": false
           },
           {
             "nome": "Diallo O.",
-            "perc": 55,
+            "perc": 35,
             "starter": false
           },
           {
