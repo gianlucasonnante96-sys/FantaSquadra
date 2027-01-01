@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T15:37:00.211Z",
+  "aggiornato": "2027-01-01T22:33:25.727Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
@@ -42,7 +42,7 @@
       "squadra": "Cagliari",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "il centrocampista frenato da noie fisiche, da valutare in vista della 17a di campionato contro il Genoa."
+      "descrizione": "il centrocampista frenato da noie fisiche, da valutare un possibile rientro in vista della 19a di campionato."
     },
     "Felici": {
       "squadra": "Cagliari",
@@ -54,7 +54,7 @@
       "squadra": "Cagliari",
       "stato": "dubbio",
       "rientro": "In settimana",
-      "descrizione": "l'attaccante non convocato contro il Toro nel turno precedente di campionato per un fastidio ai flessori della coscia sinistra, ora a rischio la sua presenza anche nella 17a giornata contro il Genoa. Da valutare."
+      "descrizione": "l'attaccante non convocato contro il Toro nel turno precedente di campionato per un fastidio ai flessori della coscia sinistra e non ci sarà sabato contro il Genoa. Da valutare rientro in vista della 18a giornata di campionato."
     },
     "Addai": {
       "squadra": "Como",
@@ -68,12 +68,6 @@
       "rientro": "01/02",
       "descrizione": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da febbraio, ma la situazione rimane da monitorare."
     },
-    "Goncalves P.": {
-      "squadra": "Fiorentina",
-      "stato": "dubbio",
-      "rientro": "01/12",
-      "descrizione": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia. Da valutare un recupero in extremis per sabato nella 17a contro la Lazio."
-    },
     "Parisi": {
       "squadra": "Fiorentina",
       "stato": "out",
@@ -85,6 +79,12 @@
       "stato": "out",
       "rientro": "01/02",
       "descrizione": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio."
+    },
+    "Monterisi": {
+      "squadra": "Frosinone",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore non al meglio per noie fisiche e assente sabato contro la Roma. Condizioni da valutare in vista della 18a di campionato."
     },
     "Oyono A.": {
       "squadra": "Frosinone",
@@ -104,29 +104,23 @@
       "rientro": "01/11",
       "descrizione": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro. Operato il 3 dicembre a Lione, il suo campionato si è chiuso anzitempo."
     },
-    "Carlos Augusto": {
-      "squadra": "Inter",
-      "stato": "out",
-      "rientro": "01/01",
-      "descrizione": "il difensore in ripresa da un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio ma difficile averlo già a disposizione contro il Sassuolo; più probabile dalla 18a giornata (6 gennaio contro la Lazio)."
-    },
     "Dimarco": {
       "squadra": "Inter",
       "stato": "out",
       "rientro": "15/01",
       "descrizione": "Il cursore di fascia dei nerazzurri frenato il 22 dicembre in Supercoppa Italiana da un risentimento muscolare all'adduttore destro, tentativo di rientro in campionato dalla prima metà di gennaio."
     },
-    "Grabara": {
-      "squadra": "Juventus",
-      "stato": "out-lungo",
-      "rientro": "30/04",
-      "descrizione": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da fine aprile."
-    },
     "Thuram K.": {
       "squadra": "Juventus",
       "stato": "out-lungo",
       "rientro": "30/01",
       "descrizione": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, rientro in campo da fine gennaio."
+    },
+    "Grabara": {
+      "squadra": "Juventus",
+      "stato": "out-lungo",
+      "rientro": "30/04",
+      "descrizione": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da fine aprile."
     },
     "Locatelli": {
       "squadra": "Juventus",
@@ -140,6 +134,12 @@
       "rientro": "15/02",
       "descrizione": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore. Lungo stop, ipotesi rientro dalla metà di febbraio."
     },
+    "Doekhi": {
+      "squadra": "Lazio",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore prima di Natale ha lamentato un risentimento muscolare al polpaccio e rimane da valutare. Forfait tuttavia nel prossimo turno di campionato, da valutare."
+    },
     "Rovella": {
       "squadra": "Lazio",
       "stato": "dubbio",
@@ -151,12 +151,6 @@
       "stato": "out",
       "rientro": "15/01",
       "descrizione": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla prima metà di gennaio, confida di essere convocato dalla 19a giornata."
-    },
-    "Doekhi": {
-      "squadra": "Lazio",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "Il difensore prima di Natale ha lamentato un risentimento muscolare al polpaccio e rimane da valutare. Forfait tuttavia nel prossimo turno di campionato, da valutare."
     },
     "Gandelman": {
       "squadra": "Lecce",
@@ -211,6 +205,12 @@
       "stato": "out",
       "rientro": "30/01",
       "descrizione": "il portiere fermo da ottobre per un problema alla spalla, ipotizziamo la possibilità di rivederlo tra i convocati dalla fine di gennaio."
+    },
+    "Lucchesi": {
+      "squadra": "Monza",
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il difensore fuori dai convocati per sabato contro il Milan per il perdurare di un'infiammazione al ginocchio. Da valutare in vista della 18a di campionato."
     },
     "Birindelli": {
       "squadra": "Monza",
@@ -338,11 +338,11 @@
       "rientro": "01/01",
       "descrizione": "l'attaccante sta curando una lesione al bicipite femorale destro, ipotizziamo un rientro tra i convocati da gennaio (si teme verso la fine del mese)."
     },
-    "Franjic": {
+    "Sohm": {
       "squadra": "Venezia",
-      "stato": "out-lungo",
-      "rientro": "15/01",
-      "descrizione": "il difensore costretto al cambio a Milano contro i rossoneri a fine agosto per un guaio alla spalla che ha richiesto l'intervento chirurgico. Lungo stop e rientro dalla metà di gennaio."
+      "stato": "dubbio",
+      "rientro": "In settimana",
+      "descrizione": "Il centrocampista non al meglio per noie fisiche e non convocato per sabato contro il Torino, tuttavia punta al rientro già nel prossimo turno di campionato. Da valutare."
     },
     "Sverko": {
       "squadra": "Venezia",
