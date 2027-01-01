@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T22:29:02.049Z",
+  "aggiornato": "2027-01-01T15:36:19.949Z",
   "fonte": "fantacalcio.it",
   "partite": {
     "VEN-FIO": {
@@ -32361,7 +32361,7 @@
           },
           {
             "nome": "Mendy P.",
-            "perc": 80,
+            "perc": 55,
             "starter": true
           },
           {
@@ -32447,7 +32447,7 @@
           },
           {
             "nome": "Ostigard",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -32615,7 +32615,7 @@
             "starter": true
           },
           {
-            "nome": "Mastantuono",
+            "nome": "Gnonto",
             "perc": 55,
             "starter": true
           },
@@ -32646,7 +32646,7 @@
           },
           {
             "nome": "Joao Mario",
-            "perc": 30,
+            "perc": 40,
             "starter": false
           },
           {
@@ -32660,7 +32660,7 @@
             "starter": false
           },
           {
-            "nome": "Gnonto",
+            "nome": "Mastantuono",
             "perc": 60,
             "starter": false
           },
@@ -32771,11 +32771,6 @@
             "starter": false
           },
           {
-            "nome": "Rovella",
-            "perc": 25,
-            "starter": false
-          },
-          {
             "nome": "Cancellieri",
             "perc": 50,
             "starter": false
@@ -32830,18 +32825,18 @@
             "starter": true
           },
           {
-            "nome": "Casadei",
-            "perc": 90,
-            "starter": true
-          },
-          {
             "nome": "Braganca",
             "perc": 85,
             "starter": true
           },
           {
+            "nome": "Casadei",
+            "perc": 90,
+            "starter": true
+          },
+          {
             "nome": "Cacciamani",
-            "perc": 60,
+            "perc": 65,
             "starter": true
           },
           {
@@ -33117,11 +33112,6 @@
           {
             "nome": "De Marzi",
             "perc": 1,
-            "starter": false
-          },
-          {
-            "nome": "Hermoso",
-            "perc": 25,
             "starter": false
           },
           {
@@ -33482,7 +33472,7 @@
           },
           {
             "nome": "Cissè A.",
-            "perc": 55,
+            "perc": 60,
             "starter": true
           },
           {
@@ -33493,6 +33483,11 @@
           {
             "nome": "Torriani",
             "perc": 5,
+            "starter": false
+          },
+          {
+            "nome": "Estupinan",
+            "perc": 50,
             "starter": false
           },
           {
@@ -33522,12 +33517,12 @@
           },
           {
             "nome": "Loftus-Cheek",
-            "perc": 55,
+            "perc": 60,
             "starter": false
           },
           {
             "nome": "Camarda",
-            "perc": 55,
+            "perc": 50,
             "starter": false
           }
         ]
@@ -33540,13 +33535,13 @@
         "nome": "Inter",
         "giocatori": [
           {
-            "nome": "Martinez Jo.",
-            "perc": 70,
+            "nome": "Provedel",
+            "perc": 60,
             "starter": true
           },
           {
             "nome": "Bisseck",
-            "perc": 80,
+            "perc": 55,
             "starter": true
           },
           {
@@ -33561,7 +33556,7 @@
           },
           {
             "nome": "Spence",
-            "perc": 85,
+            "perc": 90,
             "starter": true
           },
           {
@@ -33571,17 +33566,17 @@
           },
           {
             "nome": "Calhanoglu",
+            "perc": 70,
+            "starter": true
+          },
+          {
+            "nome": "Sucic P.",
             "perc": 60,
             "starter": true
           },
           {
-            "nome": "Zielinski",
-            "perc": 55,
-            "starter": true
-          },
-          {
             "nome": "Diouf",
-            "perc": 70,
+            "perc": 80,
             "starter": true
           },
           {
@@ -33595,8 +33590,8 @@
             "starter": true
           },
           {
-            "nome": "Provedel",
-            "perc": 30,
+            "nome": "Martinez Jo.",
+            "perc": 40,
             "starter": false
           },
           {
@@ -33625,8 +33620,8 @@
             "starter": false
           },
           {
-            "nome": "Sucic P.",
-            "perc": 60,
+            "nome": "Zielinski",
+            "perc": 55,
             "starter": false
           },
           {
@@ -33801,7 +33796,7 @@
         "giocatori": [
           {
             "nome": "Butez",
-            "perc": 80,
+            "perc": 75,
             "starter": true
           },
           {
@@ -33811,7 +33806,7 @@
           },
           {
             "nome": "Chalobah T.",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -33836,7 +33831,7 @@
           },
           {
             "nome": "Diao",
-            "perc": 80,
+            "perc": 85,
             "starter": true
           },
           {
@@ -33856,7 +33851,7 @@
           },
           {
             "nome": "Sanchez Ro.",
-            "perc": 5,
+            "perc": 25,
             "starter": false
           },
           {
@@ -34002,7 +33997,7 @@
           },
           {
             "nome": "Siebert",
-            "perc": 60,
+            "perc": 50,
             "starter": false
           },
           {
@@ -34022,12 +34017,12 @@
           },
           {
             "nome": "Gorter",
-            "perc": 40,
+            "perc": 35,
             "starter": false
           },
           {
             "nome": "Berisha M.",
-            "perc": 30,
+            "perc": 50,
             "starter": false
           },
           {
@@ -34115,7 +34110,7 @@
             "starter": true
           },
           {
-            "nome": "Bayo V.",
+            "nome": "Gueye",
             "perc": 60,
             "starter": true
           },
@@ -34190,7 +34185,7 @@
             "starter": false
           },
           {
-            "nome": "Gueye",
+            "nome": "Bayo V.",
             "perc": 60,
             "starter": false
           }
