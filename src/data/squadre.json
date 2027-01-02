@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-01T22:33:19.956Z",
+  "aggiornato": "2027-01-02T14:16:19.723Z",
   "fonte": "fantacalcio.it",
   "squadre": {
     "Lazio": {
@@ -132,6 +132,19 @@
         "D"
       ]
     },
+    "Cagliari": {
+      "punti": 20,
+      "g": 17,
+      "gf": 13,
+      "gs": 23,
+      "forma": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "W"
+      ]
+    },
     "Torino": {
       "punti": 19,
       "g": 16,
@@ -158,28 +171,15 @@
         "W"
       ]
     },
-    "Cagliari": {
-      "punti": 17,
-      "g": 16,
-      "gf": 11,
-      "gs": 22,
-      "forma": [
-        "L",
-        "L",
-        "L",
-        "D",
-        "L"
-      ]
-    },
     "Genoa": {
       "punti": 17,
-      "g": 16,
-      "gf": 15,
-      "gs": 27,
+      "g": 17,
+      "gf": 16,
+      "gs": 29,
       "forma": [
-        "W",
         "L",
         "D",
+        "L",
         "L",
         "L"
       ]
