@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2027-01-02T14:16:25.101Z",
+  "aggiornato": "2027-01-02T19:53:33.908Z",
   "fonte": "fantacalcio.it",
   "infortunati": {
     "Hien": {
       "squadra": "Atalanta",
       "stato": "out-lungo",
-      "rientro": "01/01",
-      "descrizione": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dall'inizio di gennaio."
+      "rientro": "30/01",
+      "descrizione": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dalla fine di gennaio."
     },
     "Carnesecchi": {
       "squadra": "Atalanta",
@@ -79,12 +79,6 @@
       "stato": "out",
       "rientro": "01/02",
       "descrizione": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio."
-    },
-    "Monterisi": {
-      "squadra": "Frosinone",
-      "stato": "dubbio",
-      "rientro": "In settimana",
-      "descrizione": "Il difensore non al meglio per noie fisiche e assente sabato contro la Roma. Condizioni da valutare in vista della 18a di campionato."
     },
     "Oyono A.": {
       "squadra": "Frosinone",
@@ -239,8 +233,8 @@
     "De Bruyne": {
       "squadra": "Napoli",
       "stato": "dubbio",
-      "rientro": "01/01",
-      "descrizione": "il belga condizionato da un fastidio alla caviglia, lavora in personalizzato a Castelvolturno. Da valutare verso la sfida di Parma del 3 gennaio."
+      "rientro": "In settimana",
+      "descrizione": "il belga condizionato da un fastidio alla caviglia, lavora in personalizzato a Castelvolturno. Da valutare."
     },
     "Giovane": {
       "squadra": "Napoli",

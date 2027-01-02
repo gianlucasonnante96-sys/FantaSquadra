@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2027-01-02T14:16:14.061Z",
+  "aggiornato": "2027-01-02T19:53:23.083Z",
   "fonte": "fantacalcio.it",
   "statistiche": {
     "Varela G.": {
@@ -7,13 +7,6 @@
       "squadra": "MON",
       "mediaVoto": 6.87,
       "fantamedia": 9.47,
-      "partiteGiocate": 15
-    },
-    "Malen": {
-      "ruolo": "A",
-      "squadra": "ROM",
-      "mediaVoto": 6.63,
-      "fantamedia": 9.3,
       "partiteGiocate": 15
     },
     "Martinez L.": {
@@ -29,6 +22,13 @@
       "mediaVoto": 6.79,
       "fantamedia": 9.11,
       "partiteGiocate": 14
+    },
+    "Malen": {
+      "ruolo": "A",
+      "squadra": "ROM",
+      "mediaVoto": 6.59,
+      "fantamedia": 9.09,
+      "partiteGiocate": 16
     },
     "Adorante": {
       "ruolo": "A",
@@ -65,24 +65,17 @@
       "fantamedia": 8.56,
       "partiteGiocate": 16
     },
-    "Noslin": {
-      "ruolo": "A",
-      "squadra": "LAZ",
-      "mediaVoto": 6.54,
-      "fantamedia": 8.39,
-      "partiteGiocate": 14
-    },
     "Raimondo": {
       "ruolo": "A",
       "squadra": "FRO",
-      "mediaVoto": 6.42,
-      "fantamedia": 8.38,
-      "partiteGiocate": 13
+      "mediaVoto": 6.46,
+      "fantamedia": 8.5,
+      "partiteGiocate": 14
     },
-    "Isaksen": {
-      "ruolo": "C",
+    "Noslin": {
+      "ruolo": "A",
       "squadra": "LAZ",
-      "mediaVoto": 6.7,
+      "mediaVoto": 6.43,
       "fantamedia": 8.13,
       "partiteGiocate": 15
     },
@@ -93,12 +86,12 @@
       "fantamedia": 8.08,
       "partiteGiocate": 13
     },
-    "Pellegri": {
-      "ruolo": "A",
-      "squadra": "TOR",
-      "mediaVoto": 6.5,
+    "Isaksen": {
+      "ruolo": "C",
+      "squadra": "LAZ",
+      "mediaVoto": 6.66,
       "fantamedia": 8,
-      "partiteGiocate": 2
+      "partiteGiocate": 16
     },
     "Moreira": {
       "ruolo": "C",
@@ -114,13 +107,6 @@
       "fantamedia": 7.95,
       "partiteGiocate": 11
     },
-    "Bobcek": {
-      "ruolo": "A",
-      "squadra": "FRO",
-      "mediaVoto": 6.14,
-      "fantamedia": 7.93,
-      "partiteGiocate": 7
-    },
     "Mora": {
       "ruolo": "C",
       "squadra": "ROM",
@@ -128,12 +114,12 @@
       "fantamedia": 7.88,
       "partiteGiocate": 12
     },
-    "Zaccagni": {
-      "ruolo": "C",
-      "squadra": "LAZ",
-      "mediaVoto": 6.54,
-      "fantamedia": 7.75,
-      "partiteGiocate": 14
+    "Adams C.": {
+      "ruolo": "A",
+      "squadra": "TOR",
+      "mediaVoto": 6.4,
+      "fantamedia": 7.8,
+      "partiteGiocate": 15
     },
     "Berisha M.": {
       "ruolo": "C",
@@ -156,12 +142,26 @@
       "fantamedia": 7.75,
       "partiteGiocate": 2
     },
+    "Soulè": {
+      "ruolo": "A",
+      "squadra": "ROM",
+      "mediaVoto": 6.62,
+      "fantamedia": 7.74,
+      "partiteGiocate": 17
+    },
     "Rovella": {
       "ruolo": "C",
       "squadra": "LAZ",
       "mediaVoto": 6.6,
       "fantamedia": 7.7,
       "partiteGiocate": 5
+    },
+    "Bobcek": {
+      "ruolo": "A",
+      "squadra": "FRO",
+      "mediaVoto": 6.12,
+      "fantamedia": 7.69,
+      "partiteGiocate": 8
     },
     "Paz N.": {
       "ruolo": "C",
@@ -170,33 +170,26 @@
       "fantamedia": 7.67,
       "partiteGiocate": 15
     },
-    "Adams C.": {
+    "Pellegrino M.": {
       "ruolo": "A",
-      "squadra": "TOR",
-      "mediaVoto": 6.36,
-      "fantamedia": 7.64,
-      "partiteGiocate": 14
+      "squadra": "FIO",
+      "mediaVoto": 6.09,
+      "fantamedia": 7.62,
+      "partiteGiocate": 17
     },
-    "Calò": {
+    "Zaccagni": {
       "ruolo": "C",
-      "squadra": "FRO",
-      "mediaVoto": 6.5,
-      "fantamedia": 7.59,
-      "partiteGiocate": 16
+      "squadra": "LAZ",
+      "mediaVoto": 6.47,
+      "fantamedia": 7.6,
+      "partiteGiocate": 15
     },
-    "Soulè": {
-      "ruolo": "A",
-      "squadra": "ROM",
-      "mediaVoto": 6.59,
-      "fantamedia": 7.59,
-      "partiteGiocate": 16
-    },
-    "Ghedjemis": {
-      "ruolo": "A",
-      "squadra": "FRO",
-      "mediaVoto": 6.57,
-      "fantamedia": 7.57,
-      "partiteGiocate": 14
+    "Frattesi": {
+      "ruolo": "C",
+      "squadra": "LAZ",
+      "mediaVoto": 6.44,
+      "fantamedia": 7.56,
+      "partiteGiocate": 17
     },
     "Douvikas": {
       "ruolo": "A",
@@ -205,6 +198,13 @@
       "fantamedia": 7.53,
       "partiteGiocate": 16
     },
+    "Calò": {
+      "ruolo": "C",
+      "squadra": "FRO",
+      "mediaVoto": 6.5,
+      "fantamedia": 7.53,
+      "partiteGiocate": 17
+    },
     "Woltemade": {
       "ruolo": "A",
       "squadra": "JUV",
@@ -212,12 +212,12 @@
       "fantamedia": 7.5,
       "partiteGiocate": 13
     },
-    "Frattesi": {
-      "ruolo": "C",
-      "squadra": "LAZ",
-      "mediaVoto": 6.44,
-      "fantamedia": 7.44,
-      "partiteGiocate": 16
+    "Ghedjemis": {
+      "ruolo": "A",
+      "squadra": "FRO",
+      "mediaVoto": 6.5,
+      "fantamedia": 7.43,
+      "partiteGiocate": 15
     },
     "Gueye": {
       "ruolo": "A",
@@ -226,26 +226,12 @@
       "fantamedia": 7.4,
       "partiteGiocate": 5
     },
-    "Kvernadze": {
-      "ruolo": "A",
-      "squadra": "FRO",
-      "mediaVoto": 6.5,
-      "fantamedia": 7.36,
-      "partiteGiocate": 14
-    },
     "Zalewski": {
       "ruolo": "C",
       "squadra": "ATA",
       "mediaVoto": 6.46,
       "fantamedia": 7.31,
       "partiteGiocate": 13
-    },
-    "Schmid": {
-      "ruolo": "C",
-      "squadra": "FRO",
-      "mediaVoto": 6.38,
-      "fantamedia": 7.31,
-      "partiteGiocate": 16
     },
     "Barella": {
       "ruolo": "C",
@@ -260,6 +246,13 @@
       "mediaVoto": 6.27,
       "fantamedia": 7.27,
       "partiteGiocate": 11
+    },
+    "Kvernadze": {
+      "ruolo": "A",
+      "squadra": "FRO",
+      "mediaVoto": 6.47,
+      "fantamedia": 7.27,
+      "partiteGiocate": 15
     },
     "Odenthal": {
       "ruolo": "D",
@@ -296,19 +289,19 @@
       "fantamedia": 7.22,
       "partiteGiocate": 16
     },
+    "Schmid": {
+      "ruolo": "C",
+      "squadra": "FRO",
+      "mediaVoto": 6.32,
+      "fantamedia": 7.21,
+      "partiteGiocate": 17
+    },
     "Calhanoglu": {
       "ruolo": "C",
       "squadra": "INT",
       "mediaVoto": 6.35,
       "fantamedia": 7.2,
       "partiteGiocate": 10
-    },
-    "Pellegrino M.": {
-      "ruolo": "A",
-      "squadra": "FIO",
-      "mediaVoto": 5.94,
-      "fantamedia": 7.19,
-      "partiteGiocate": 16
     },
     "Bonny": {
       "ruolo": "A",
@@ -331,12 +324,19 @@
       "fantamedia": 7.12,
       "partiteGiocate": 16
     },
-    "Tavares N.": {
-      "ruolo": "D",
+    "Taylor K.": {
+      "ruolo": "C",
       "squadra": "LAZ",
-      "mediaVoto": 6.5,
-      "fantamedia": 7.08,
-      "partiteGiocate": 12
+      "mediaVoto": 6.39,
+      "fantamedia": 7.11,
+      "partiteGiocate": 14
+    },
+    "Ghilardi": {
+      "ruolo": "D",
+      "squadra": "ROM",
+      "mediaVoto": 6.33,
+      "fantamedia": 7.11,
+      "partiteGiocate": 9
     },
     "McTominay": {
       "ruolo": "C",
@@ -345,20 +345,6 @@
       "fantamedia": 7.08,
       "partiteGiocate": 13
     },
-    "Lulli": {
-      "ruolo": "D",
-      "squadra": "ROM",
-      "mediaVoto": 6.32,
-      "fantamedia": 7.05,
-      "partiteGiocate": 11
-    },
-    "Wesley": {
-      "ruolo": "D",
-      "squadra": "ROM",
-      "mediaVoto": 6.54,
-      "fantamedia": 7.04,
-      "partiteGiocate": 12
-    },
     "Maldini": {
       "ruolo": "A",
       "squadra": "CAG",
@@ -366,12 +352,12 @@
       "fantamedia": 7.03,
       "partiteGiocate": 17
     },
-    "Zerbin": {
-      "ruolo": "C",
-      "squadra": "FRO",
-      "mediaVoto": 6.33,
+    "Tavares N.": {
+      "ruolo": "D",
+      "squadra": "LAZ",
+      "mediaVoto": 6.42,
       "fantamedia": 7,
-      "partiteGiocate": 9
+      "partiteGiocate": 13
     },
     "Volpato": {
       "ruolo": "C",
@@ -387,10 +373,24 @@
       "fantamedia": 7,
       "partiteGiocate": 4
     },
-    "Taylor K.": {
-      "ruolo": "C",
-      "squadra": "LAZ",
-      "mediaVoto": 6.42,
+    "Lulli": {
+      "ruolo": "D",
+      "squadra": "ROM",
+      "mediaVoto": 6.33,
+      "fantamedia": 7,
+      "partiteGiocate": 12
+    },
+    "Pellegri": {
+      "ruolo": "A",
+      "squadra": "TOR",
+      "mediaVoto": 6.17,
+      "fantamedia": 7,
+      "partiteGiocate": 3
+    },
+    "Wesley": {
+      "ruolo": "D",
+      "squadra": "ROM",
+      "mediaVoto": 6.5,
       "fantamedia": 6.96,
       "partiteGiocate": 13
     },
@@ -400,20 +400,6 @@
       "mediaVoto": 6,
       "fantamedia": 6.96,
       "partiteGiocate": 12
-    },
-    "Dele-Bashiru": {
-      "ruolo": "C",
-      "squadra": "LAZ",
-      "mediaVoto": 6.25,
-      "fantamedia": 6.95,
-      "partiteGiocate": 10
-    },
-    "Pisilli": {
-      "ruolo": "C",
-      "squadra": "ROM",
-      "mediaVoto": 6.15,
-      "fantamedia": 6.95,
-      "partiteGiocate": 10
     },
     "Kessiè": {
       "ruolo": "C",
@@ -443,6 +429,13 @@
       "fantamedia": 6.91,
       "partiteGiocate": 11
     },
+    "Njie": {
+      "ruolo": "C",
+      "squadra": "FIO",
+      "mediaVoto": 6.17,
+      "fantamedia": 6.9,
+      "partiteGiocate": 15
+    },
     "Pobega": {
       "ruolo": "C",
       "squadra": "BOL",
@@ -464,6 +457,20 @@
       "fantamedia": 6.86,
       "partiteGiocate": 11
     },
+    "Dele-Bashiru": {
+      "ruolo": "C",
+      "squadra": "LAZ",
+      "mediaVoto": 6.23,
+      "fantamedia": 6.86,
+      "partiteGiocate": 11
+    },
+    "Pisilli": {
+      "ruolo": "C",
+      "squadra": "ROM",
+      "mediaVoto": 6.14,
+      "fantamedia": 6.86,
+      "partiteGiocate": 11
+    },
     "Messias": {
       "ruolo": "C",
       "squadra": "GEN",
@@ -478,13 +485,6 @@
       "fantamedia": 6.83,
       "partiteGiocate": 9
     },
-    "Njie": {
-      "ruolo": "C",
-      "squadra": "FIO",
-      "mediaVoto": 6.11,
-      "fantamedia": 6.82,
-      "partiteGiocate": 14
-    },
     "Scamacca": {
       "ruolo": "A",
       "squadra": "ATA",
@@ -492,19 +492,12 @@
       "fantamedia": 6.81,
       "partiteGiocate": 8
     },
-    "Ghilardi": {
-      "ruolo": "D",
-      "squadra": "ROM",
+    "Zerbin": {
+      "ruolo": "C",
+      "squadra": "FRO",
       "mediaVoto": 6.25,
-      "fantamedia": 6.81,
-      "partiteGiocate": 8
-    },
-    "Simeone": {
-      "ruolo": "A",
-      "squadra": "TOR",
-      "mediaVoto": 6.19,
-      "fantamedia": 6.81,
-      "partiteGiocate": 16
+      "fantamedia": 6.8,
+      "partiteGiocate": 10
     },
     "Pessina": {
       "ruolo": "C",
@@ -519,13 +512,6 @@
       "mediaVoto": 6,
       "fantamedia": 6.8,
       "partiteGiocate": 15
-    },
-    "Castro S.": {
-      "ruolo": "A",
-      "squadra": "ROM",
-      "mediaVoto": 6.1,
-      "fantamedia": 6.8,
-      "partiteGiocate": 10
     },
     "Carlos Augusto": {
       "ruolo": "D",
@@ -554,6 +540,20 @@
       "mediaVoto": 6.27,
       "fantamedia": 6.77,
       "partiteGiocate": 13
+    },
+    "Castro S.": {
+      "ruolo": "A",
+      "squadra": "ROM",
+      "mediaVoto": 6.14,
+      "fantamedia": 6.77,
+      "partiteGiocate": 11
+    },
+    "Simeone": {
+      "ruolo": "A",
+      "squadra": "TOR",
+      "mediaVoto": 6.18,
+      "fantamedia": 6.76,
+      "partiteGiocate": 17
     },
     "Bernardeschi": {
       "ruolo": "C",
@@ -604,6 +604,13 @@
       "fantamedia": 6.7,
       "partiteGiocate": 10
     },
+    "Cristante": {
+      "ruolo": "C",
+      "squadra": "ROM",
+      "mediaVoto": 6.4,
+      "fantamedia": 6.7,
+      "partiteGiocate": 15
+    },
     "Miranda J.": {
       "ruolo": "D",
       "squadra": "BOL",
@@ -618,19 +625,12 @@
       "fantamedia": 6.69,
       "partiteGiocate": 16
     },
-    "Cristante": {
+    "Casadei": {
       "ruolo": "C",
-      "squadra": "ROM",
-      "mediaVoto": 6.39,
-      "fantamedia": 6.68,
-      "partiteGiocate": 14
-    },
-    "Dybala": {
-      "ruolo": "A",
-      "squadra": "ROM",
-      "mediaVoto": 6.36,
-      "fantamedia": 6.68,
-      "partiteGiocate": 11
+      "squadra": "TOR",
+      "mediaVoto": 6,
+      "fantamedia": 6.69,
+      "partiteGiocate": 8
     },
     "Liberali": {
       "ruolo": "C",
@@ -638,13 +638,6 @@
       "mediaVoto": 6.17,
       "fantamedia": 6.67,
       "partiteGiocate": 6
-    },
-    "Pongracic": {
-      "ruolo": "D",
-      "squadra": "FIO",
-      "mediaVoto": 5.67,
-      "fantamedia": 6.67,
-      "partiteGiocate": 3
     },
     "Boga": {
       "ruolo": "A",
@@ -667,13 +660,6 @@
       "fantamedia": 6.67,
       "partiteGiocate": 15
     },
-    "Balerdi": {
-      "ruolo": "D",
-      "squadra": "ROM",
-      "mediaVoto": 6.33,
-      "fantamedia": 6.67,
-      "partiteGiocate": 12
-    },
     "Coulibaly L.": {
       "ruolo": "C",
       "squadra": "LEC",
@@ -687,6 +673,13 @@
       "mediaVoto": 6.15,
       "fantamedia": 6.65,
       "partiteGiocate": 10
+    },
+    "Balerdi": {
+      "ruolo": "D",
+      "squadra": "ROM",
+      "mediaVoto": 6.35,
+      "fantamedia": 6.65,
+      "partiteGiocate": 13
     },
     "Lontani": {
       "ruolo": "A",
@@ -744,6 +737,13 @@
       "fantamedia": 6.58,
       "partiteGiocate": 13
     },
+    "Dybala": {
+      "ruolo": "A",
+      "squadra": "ROM",
+      "mediaVoto": 6.29,
+      "fantamedia": 6.58,
+      "partiteGiocate": 12
+    },
     "Baturina": {
       "ruolo": "C",
       "squadra": "COM",
@@ -758,26 +758,12 @@
       "fantamedia": 6.56,
       "partiteGiocate": 16
     },
-    "Cancellieri": {
-      "ruolo": "C",
-      "squadra": "LAZ",
-      "mediaVoto": 6.17,
-      "fantamedia": 6.56,
-      "partiteGiocate": 9
-    },
     "Fitz-Jim": {
       "ruolo": "C",
       "squadra": "TOR",
-      "mediaVoto": 6.06,
+      "mediaVoto": 6.11,
       "fantamedia": 6.56,
-      "partiteGiocate": 8
-    },
-    "Hainaut": {
-      "ruolo": "D",
-      "squadra": "VEN",
-      "mediaVoto": 6.09,
-      "fantamedia": 6.56,
-      "partiteGiocate": 16
+      "partiteGiocate": 9
     },
     "Nzola": {
       "ruolo": "A",
@@ -800,13 +786,6 @@
       "fantamedia": 6.55,
       "partiteGiocate": 10
     },
-    "Pinamonti": {
-      "ruolo": "A",
-      "squadra": "LAZ",
-      "mediaVoto": 5.95,
-      "fantamedia": 6.55,
-      "partiteGiocate": 11
-    },
     "Alajbegovic": {
       "ruolo": "C",
       "squadra": "JUV",
@@ -820,6 +799,13 @@
       "mediaVoto": 6.21,
       "fantamedia": 6.54,
       "partiteGiocate": 14
+    },
+    "Jimenez A.": {
+      "ruolo": "D",
+      "squadra": "FIO",
+      "mediaVoto": 5.97,
+      "fantamedia": 6.53,
+      "partiteGiocate": 16
     },
     "Dimarco": {
       "ruolo": "D",
@@ -841,6 +827,13 @@
       "mediaVoto": 6.5,
       "fantamedia": 6.5,
       "partiteGiocate": 1
+    },
+    "Pongracic": {
+      "ruolo": "D",
+      "squadra": "FIO",
+      "mediaVoto": 5.75,
+      "fantamedia": 6.5,
+      "partiteGiocate": 4
     },
     "Gudmundsson A.": {
       "ruolo": "C",
@@ -870,6 +863,13 @@
       "fantamedia": 6.5,
       "partiteGiocate": 7
     },
+    "Hainaut": {
+      "ruolo": "D",
+      "squadra": "VEN",
+      "mediaVoto": 6.06,
+      "fantamedia": 6.5,
+      "partiteGiocate": 17
+    },
     "Favasuli": {
       "ruolo": "D",
       "squadra": "NAP",
@@ -891,6 +891,20 @@
       "fantamedia": 6.46,
       "partiteGiocate": 12
     },
+    "Pinamonti": {
+      "ruolo": "A",
+      "squadra": "LAZ",
+      "mediaVoto": 5.92,
+      "fantamedia": 6.46,
+      "partiteGiocate": 12
+    },
+    "Cancellieri": {
+      "ruolo": "C",
+      "squadra": "LAZ",
+      "mediaVoto": 6.1,
+      "fantamedia": 6.45,
+      "partiteGiocate": 10
+    },
     "Cambiaghi": {
       "ruolo": "C",
       "squadra": "BOL",
@@ -898,33 +912,12 @@
       "fantamedia": 6.44,
       "partiteGiocate": 16
     },
-    "Jimenez A.": {
-      "ruolo": "D",
-      "squadra": "FIO",
-      "mediaVoto": 5.9,
-      "fantamedia": 6.43,
-      "partiteGiocate": 15
-    },
     "Cichella": {
       "ruolo": "C",
       "squadra": "FRO",
       "mediaVoto": 6,
       "fantamedia": 6.43,
       "partiteGiocate": 7
-    },
-    "Provstgaard": {
-      "ruolo": "D",
-      "squadra": "LAZ",
-      "mediaVoto": 6.14,
-      "fantamedia": 6.43,
-      "partiteGiocate": 14
-    },
-    "Belahyane": {
-      "ruolo": "C",
-      "squadra": "LAZ",
-      "mediaVoto": 6.47,
-      "fantamedia": 6.43,
-      "partiteGiocate": 15
     },
     "Vergara": {
       "ruolo": "C",
@@ -954,24 +947,10 @@
       "fantamedia": 6.43,
       "partiteGiocate": 7
     },
-    "Floriani Mussolini": {
-      "ruolo": "D",
-      "squadra": "LAZ",
-      "mediaVoto": 6.09,
-      "fantamedia": 6.41,
-      "partiteGiocate": 16
-    },
     "Kamara H.": {
       "ruolo": "D",
       "squadra": "UDI",
       "mediaVoto": 5.97,
-      "fantamedia": 6.41,
-      "partiteGiocate": 16
-    },
-    "Mastantuono": {
-      "ruolo": "C",
-      "squadra": "FIO",
-      "mediaVoto": 5.91,
       "fantamedia": 6.41,
       "partiteGiocate": 16
     },
@@ -1017,12 +996,12 @@
       "fantamedia": 6.38,
       "partiteGiocate": 16
     },
-    "Masini": {
+    "Mastantuono": {
       "ruolo": "C",
-      "squadra": "FRO",
-      "mediaVoto": 6.11,
-      "fantamedia": 6.36,
-      "partiteGiocate": 14
+      "squadra": "FIO",
+      "mediaVoto": 5.91,
+      "fantamedia": 6.38,
+      "partiteGiocate": 17
     },
     "Baldanzi": {
       "ruolo": "C",
@@ -1045,12 +1024,12 @@
       "fantamedia": 6.36,
       "partiteGiocate": 14
     },
-    "Terzic": {
-      "ruolo": "D",
-      "squadra": "FRO",
-      "mediaVoto": 6,
-      "fantamedia": 6.36,
-      "partiteGiocate": 7
+    "Belahyane": {
+      "ruolo": "C",
+      "squadra": "LAZ",
+      "mediaVoto": 6.38,
+      "fantamedia": 6.34,
+      "partiteGiocate": 16
     },
     "Locatelli": {
       "ruolo": "C",
@@ -1058,6 +1037,13 @@
       "mediaVoto": 6.17,
       "fantamedia": 6.33,
       "partiteGiocate": 3
+    },
+    "Provstgaard": {
+      "ruolo": "D",
+      "squadra": "LAZ",
+      "mediaVoto": 6.07,
+      "fantamedia": 6.33,
+      "partiteGiocate": 15
     },
     "Modric": {
       "ruolo": "C",
@@ -1129,12 +1115,26 @@
       "fantamedia": 6.31,
       "partiteGiocate": 16
     },
+    "Terzic": {
+      "ruolo": "D",
+      "squadra": "FRO",
+      "mediaVoto": 6,
+      "fantamedia": 6.31,
+      "partiteGiocate": 8
+    },
     "Zeballos": {
       "ruolo": "A",
       "squadra": "MON",
       "mediaVoto": 5.94,
       "fantamedia": 6.31,
       "partiteGiocate": 8
+    },
+    "Masini": {
+      "ruolo": "C",
+      "squadra": "FRO",
+      "mediaVoto": 6.07,
+      "fantamedia": 6.3,
+      "partiteGiocate": 15
     },
     "Ziolkowski": {
       "ruolo": "D",
@@ -1156,6 +1156,13 @@
       "mediaVoto": 6.03,
       "fantamedia": 6.3,
       "partiteGiocate": 15
+    },
+    "Floriani Mussolini": {
+      "ruolo": "D",
+      "squadra": "LAZ",
+      "mediaVoto": 6,
+      "fantamedia": 6.29,
+      "partiteGiocate": 17
     },
     "Zarraga": {
       "ruolo": "C",
@@ -1184,13 +1191,6 @@
       "mediaVoto": 5.94,
       "fantamedia": 6.28,
       "partiteGiocate": 9
-    },
-    "Adams A.": {
-      "ruolo": "A",
-      "squadra": "VEN",
-      "mediaVoto": 5.75,
-      "fantamedia": 6.28,
-      "partiteGiocate": 16
     },
     "Goglichidze": {
       "ruolo": "D",
@@ -1226,6 +1226,13 @@
       "mediaVoto": 5.73,
       "fantamedia": 6.27,
       "partiteGiocate": 11
+    },
+    "Gineitis": {
+      "ruolo": "C",
+      "squadra": "TOR",
+      "mediaVoto": 5.97,
+      "fantamedia": 6.27,
+      "partiteGiocate": 15
     },
     "Kean": {
       "ruolo": "A",
@@ -1290,6 +1297,13 @@
       "fantamedia": 6.23,
       "partiteGiocate": 11
     },
+    "Perez K.": {
+      "ruolo": "C",
+      "squadra": "VEN",
+      "mediaVoto": 5.97,
+      "fantamedia": 6.22,
+      "partiteGiocate": 16
+    },
     "Bastoni": {
       "ruolo": "D",
       "squadra": "INT",
@@ -1297,19 +1311,12 @@
       "fantamedia": 6.21,
       "partiteGiocate": 12
     },
-    "Mazzocchi": {
-      "ruolo": "D",
+    "Adams A.": {
+      "ruolo": "A",
       "squadra": "VEN",
-      "mediaVoto": 6.14,
+      "mediaVoto": 5.71,
       "fantamedia": 6.21,
-      "partiteGiocate": 7
-    },
-    "Casadei": {
-      "ruolo": "C",
-      "squadra": "TOR",
-      "mediaVoto": 5.86,
-      "fantamedia": 6.21,
-      "partiteGiocate": 7
+      "partiteGiocate": 17
     },
     "Tiago Gabriel": {
       "ruolo": "D",
@@ -1317,6 +1324,13 @@
       "mediaVoto": 5.77,
       "fantamedia": 6.19,
       "partiteGiocate": 13
+    },
+    "Mazzocchi": {
+      "ruolo": "D",
+      "squadra": "VEN",
+      "mediaVoto": 6.12,
+      "fantamedia": 6.19,
+      "partiteGiocate": 8
     },
     "Valle": {
       "ruolo": "D",
@@ -1332,17 +1346,17 @@
       "fantamedia": 6.18,
       "partiteGiocate": 17
     },
-    "Gineitis": {
-      "ruolo": "C",
-      "squadra": "TOR",
-      "mediaVoto": 5.93,
-      "fantamedia": 6.18,
-      "partiteGiocate": 14
-    },
     "Dominguez B.": {
       "ruolo": "C",
       "squadra": "SAS",
       "mediaVoto": 5.94,
+      "fantamedia": 6.17,
+      "partiteGiocate": 9
+    },
+    "Fortini": {
+      "ruolo": "D",
+      "squadra": "TOR",
+      "mediaVoto": 6.06,
       "fantamedia": 6.17,
       "partiteGiocate": 9
     },
@@ -1374,13 +1388,6 @@
       "fantamedia": 6.14,
       "partiteGiocate": 7
     },
-    "Busio": {
-      "ruolo": "C",
-      "squadra": "VEN",
-      "mediaVoto": 5.95,
-      "fantamedia": 6.14,
-      "partiteGiocate": 11
-    },
     "Bowie": {
       "ruolo": "A",
       "squadra": "SAS",
@@ -1402,12 +1409,19 @@
       "fantamedia": 6.12,
       "partiteGiocate": 8
     },
-    "Bracaglia": {
-      "ruolo": "D",
-      "squadra": "FRO",
-      "mediaVoto": 6.04,
-      "fantamedia": 6.11,
-      "partiteGiocate": 14
+    "Busio": {
+      "ruolo": "C",
+      "squadra": "VEN",
+      "mediaVoto": 5.96,
+      "fantamedia": 6.12,
+      "partiteGiocate": 12
+    },
+    "Braganca": {
+      "ruolo": "C",
+      "squadra": "TOR",
+      "mediaVoto": 6.08,
+      "fantamedia": 6.12,
+      "partiteGiocate": 13
     },
     "Rrahmani": {
       "ruolo": "D",
@@ -1422,6 +1436,13 @@
       "mediaVoto": 5.79,
       "fantamedia": 6.11,
       "partiteGiocate": 14
+    },
+    "Bracaglia": {
+      "ruolo": "D",
+      "squadra": "FRO",
+      "mediaVoto": 6.03,
+      "fantamedia": 6.1,
+      "partiteGiocate": 15
     },
     "Musah": {
       "ruolo": "C",
@@ -1441,13 +1462,6 @@
       "ruolo": "A",
       "squadra": "LEC",
       "mediaVoto": 5.55,
-      "fantamedia": 6.09,
-      "partiteGiocate": 11
-    },
-    "Basic": {
-      "ruolo": "C",
-      "squadra": "VEN",
-      "mediaVoto": 5.91,
       "fantamedia": 6.09,
       "partiteGiocate": 11
     },
@@ -1479,13 +1493,6 @@
       "fantamedia": 6.08,
       "partiteGiocate": 6
     },
-    "Braganca": {
-      "ruolo": "C",
-      "squadra": "TOR",
-      "mediaVoto": 6.04,
-      "fantamedia": 6.08,
-      "partiteGiocate": 12
-    },
     "Zortea": {
       "ruolo": "D",
       "squadra": "BOL",
@@ -1510,9 +1517,9 @@
     "Ndicka": {
       "ruolo": "D",
       "squadra": "ROM",
-      "mediaVoto": 5.96,
+      "mediaVoto": 5.97,
       "fantamedia": 6.07,
-      "partiteGiocate": 14
+      "partiteGiocate": 15
     },
     "Palma": {
       "ruolo": "D",
@@ -1562,6 +1569,13 @@
       "mediaVoto": 5.75,
       "fantamedia": 6.05,
       "partiteGiocate": 10
+    },
+    "Basic": {
+      "ruolo": "C",
+      "squadra": "VEN",
+      "mediaVoto": 5.88,
+      "fantamedia": 6.04,
+      "partiteGiocate": 12
     },
     "Doig": {
       "ruolo": "D",
@@ -1647,13 +1661,6 @@
       "fantamedia": 6,
       "partiteGiocate": 1
     },
-    "Marusic": {
-      "ruolo": "D",
-      "squadra": "LAZ",
-      "mediaVoto": 6,
-      "fantamedia": 6,
-      "partiteGiocate": 1
-    },
     "Antov": {
       "ruolo": "D",
       "squadra": "MON",
@@ -1703,26 +1710,12 @@
       "fantamedia": 6,
       "partiteGiocate": 5
     },
-    "Comuzzo": {
-      "ruolo": "D",
-      "squadra": "TOR",
-      "mediaVoto": 5.86,
-      "fantamedia": 6,
-      "partiteGiocate": 14
-    },
     "Pedersen": {
       "ruolo": "D",
       "squadra": "TOR",
       "mediaVoto": 6,
       "fantamedia": 6,
       "partiteGiocate": 1
-    },
-    "Cacciamani": {
-      "ruolo": "C",
-      "squadra": "TOR",
-      "mediaVoto": 5.92,
-      "fantamedia": 6,
-      "partiteGiocate": 13
     },
     "Ilic": {
       "ruolo": "C",
@@ -1815,10 +1808,24 @@
       "fantamedia": 5.97,
       "partiteGiocate": 15
     },
-    "Perez K.": {
+    "Coco": {
+      "ruolo": "D",
+      "squadra": "TOR",
+      "mediaVoto": 6.03,
+      "fantamedia": 5.97,
+      "partiteGiocate": 17
+    },
+    "Comuzzo": {
+      "ruolo": "D",
+      "squadra": "TOR",
+      "mediaVoto": 5.83,
+      "fantamedia": 5.97,
+      "partiteGiocate": 15
+    },
+    "Vlasic": {
       "ruolo": "C",
-      "squadra": "VEN",
-      "mediaVoto": 5.9,
+      "squadra": "TOR",
+      "mediaVoto": 5.77,
       "fantamedia": 5.97,
       "partiteGiocate": 15
     },
@@ -1836,10 +1843,10 @@
       "fantamedia": 5.96,
       "partiteGiocate": 12
     },
-    "Vlasic": {
+    "Cacciamani": {
       "ruolo": "C",
       "squadra": "TOR",
-      "mediaVoto": 5.75,
+      "mediaVoto": 5.89,
       "fantamedia": 5.96,
       "partiteGiocate": 14
     },
@@ -1864,6 +1871,13 @@
       "fantamedia": 5.95,
       "partiteGiocate": 10
     },
+    "Gnonto": {
+      "ruolo": "A",
+      "squadra": "FIO",
+      "mediaVoto": 5.82,
+      "fantamedia": 5.95,
+      "partiteGiocate": 11
+    },
     "Mkhitaryan": {
       "ruolo": "C",
       "squadra": "INT",
@@ -1871,12 +1885,12 @@
       "fantamedia": 5.94,
       "partiteGiocate": 9
     },
-    "Fortini": {
-      "ruolo": "D",
-      "squadra": "TOR",
-      "mediaVoto": 5.94,
+    "Yeboah J.": {
+      "ruolo": "A",
+      "squadra": "VEN",
+      "mediaVoto": 5.88,
       "fantamedia": 5.94,
-      "partiteGiocate": 8
+      "partiteGiocate": 16
     },
     "Cinquegrano": {
       "ruolo": "D",
@@ -1906,10 +1920,10 @@
       "fantamedia": 5.93,
       "partiteGiocate": 7
     },
-    "Helgason": {
+    "Oristanio": {
       "ruolo": "C",
-      "squadra": "VEN",
-      "mediaVoto": 5.93,
+      "squadra": "TOR",
+      "mediaVoto": 6,
       "fantamedia": 5.93,
       "partiteGiocate": 7
     },
@@ -1948,12 +1962,12 @@
       "fantamedia": 5.91,
       "partiteGiocate": 16
     },
-    "Coco": {
-      "ruolo": "D",
-      "squadra": "TOR",
-      "mediaVoto": 5.97,
-      "fantamedia": 5.91,
-      "partiteGiocate": 16
+    "De Roon": {
+      "ruolo": "C",
+      "squadra": "ROM",
+      "mediaVoto": 6.1,
+      "fantamedia": 5.9,
+      "partiteGiocate": 10
     },
     "Smolcic I.": {
       "ruolo": "D",
@@ -1990,12 +2004,26 @@
       "fantamedia": 5.88,
       "partiteGiocate": 4
     },
+    "Ndour": {
+      "ruolo": "C",
+      "squadra": "FIO",
+      "mediaVoto": 5.65,
+      "fantamedia": 5.88,
+      "partiteGiocate": 17
+    },
     "Lazzari": {
       "ruolo": "D",
       "squadra": "LAZ",
       "mediaVoto": 6,
       "fantamedia": 5.88,
       "partiteGiocate": 4
+    },
+    "Helgason": {
+      "ruolo": "C",
+      "squadra": "VEN",
+      "mediaVoto": 5.88,
+      "fantamedia": 5.88,
+      "partiteGiocate": 8
     },
     "Carboni A.": {
       "ruolo": "D",
@@ -2046,13 +2074,6 @@
       "fantamedia": 5.85,
       "partiteGiocate": 13
     },
-    "Pedraza": {
-      "ruolo": "D",
-      "squadra": "LAZ",
-      "mediaVoto": 5.95,
-      "fantamedia": 5.85,
-      "partiteGiocate": 10
-    },
     "Foe Ondoa": {
       "ruolo": "C",
       "squadra": "MON",
@@ -2066,13 +2087,6 @@
       "mediaVoto": 5.78,
       "fantamedia": 5.84,
       "partiteGiocate": 16
-    },
-    "De Roon": {
-      "ruolo": "C",
-      "squadra": "ROM",
-      "mediaVoto": 6.06,
-      "fantamedia": 5.83,
-      "partiteGiocate": 9
     },
     "Sulemana I.": {
       "ruolo": "C",
@@ -2123,20 +2137,6 @@
       "fantamedia": 5.83,
       "partiteGiocate": 12
     },
-    "Oristanio": {
-      "ruolo": "C",
-      "squadra": "TOR",
-      "mediaVoto": 5.92,
-      "fantamedia": 5.83,
-      "partiteGiocate": 6
-    },
-    "Yeboah J.": {
-      "ruolo": "A",
-      "squadra": "VEN",
-      "mediaVoto": 5.83,
-      "fantamedia": 5.83,
-      "partiteGiocate": 15
-    },
     "Forson O.": {
       "ruolo": "C",
       "squadra": "MON",
@@ -2176,13 +2176,6 @@
       "ruolo": "C",
       "squadra": "ATA",
       "mediaVoto": 5.81,
-      "fantamedia": 5.81,
-      "partiteGiocate": 13
-    },
-    "Fagioli": {
-      "ruolo": "C",
-      "squadra": "FIO",
-      "mediaVoto": 5.69,
       "fantamedia": 5.81,
       "partiteGiocate": 13
     },
@@ -2228,17 +2221,24 @@
       "fantamedia": 5.79,
       "partiteGiocate": 7
     },
-    "Leite": {
-      "ruolo": "D",
-      "squadra": "LAZ",
-      "mediaVoto": 5.89,
-      "fantamedia": 5.78,
-      "partiteGiocate": 9
+    "Fagioli": {
+      "ruolo": "C",
+      "squadra": "FIO",
+      "mediaVoto": 5.71,
+      "fantamedia": 5.79,
+      "partiteGiocate": 14
     },
     "Lucumì": {
       "ruolo": "D",
       "squadra": "JUV",
       "mediaVoto": 5.81,
+      "fantamedia": 5.77,
+      "partiteGiocate": 13
+    },
+    "Brescianini": {
+      "ruolo": "C",
+      "squadra": "FIO",
+      "mediaVoto": 5.69,
       "fantamedia": 5.77,
       "partiteGiocate": 13
     },
@@ -2298,16 +2298,16 @@
       "fantamedia": 5.75,
       "partiteGiocate": 4
     },
-    "Brescianini": {
-      "ruolo": "C",
-      "squadra": "FIO",
-      "mediaVoto": 5.67,
-      "fantamedia": 5.75,
-      "partiteGiocate": 12
-    },
     "Norton-Cuffy": {
       "ruolo": "D",
       "squadra": "GEN",
+      "mediaVoto": 5.75,
+      "fantamedia": 5.75,
+      "partiteGiocate": 2
+    },
+    "Marusic": {
+      "ruolo": "D",
+      "squadra": "LAZ",
       "mediaVoto": 5.75,
       "fantamedia": 5.75,
       "partiteGiocate": 2
@@ -2424,6 +2424,13 @@
       "fantamedia": 5.73,
       "partiteGiocate": 11
     },
+    "Pedraza": {
+      "ruolo": "D",
+      "squadra": "LAZ",
+      "mediaVoto": 5.86,
+      "fantamedia": 5.73,
+      "partiteGiocate": 11
+    },
     "Olivera": {
       "ruolo": "D",
       "squadra": "NAP",
@@ -2438,12 +2445,12 @@
       "fantamedia": 5.73,
       "partiteGiocate": 15
     },
-    "Mandas": {
-      "ruolo": "P",
-      "squadra": "LAZ",
-      "mediaVoto": 6.47,
+    "Atta": {
+      "ruolo": "C",
+      "squadra": "FIO",
+      "mediaVoto": 5.72,
       "fantamedia": 5.72,
-      "partiteGiocate": 16
+      "partiteGiocate": 9
     },
     "Vitinha O.": {
       "ruolo": "A",
@@ -2470,6 +2477,13 @@
       "ruolo": "C",
       "squadra": "MIL",
       "mediaVoto": 5.79,
+      "fantamedia": 5.71,
+      "partiteGiocate": 7
+    },
+    "Dagasso": {
+      "ruolo": "C",
+      "squadra": "VEN",
+      "mediaVoto": 5.86,
       "fantamedia": 5.71,
       "partiteGiocate": 7
     },
@@ -2585,13 +2599,6 @@
       "fantamedia": 5.67,
       "partiteGiocate": 9
     },
-    "Dagasso": {
-      "ruolo": "C",
-      "squadra": "VEN",
-      "mediaVoto": 5.75,
-      "fantamedia": 5.67,
-      "partiteGiocate": 6
-    },
     "Mout": {
       "ruolo": "C",
       "squadra": "MON",
@@ -2605,6 +2612,13 @@
       "mediaVoto": 5.75,
       "fantamedia": 5.67,
       "partiteGiocate": 6
+    },
+    "Leite": {
+      "ruolo": "D",
+      "squadra": "LAZ",
+      "mediaVoto": 5.75,
+      "fantamedia": 5.65,
+      "partiteGiocate": 10
     },
     "Scalvini": {
       "ruolo": "D",
@@ -2626,20 +2640,6 @@
       "mediaVoto": 5.63,
       "fantamedia": 5.63,
       "partiteGiocate": 15
-    },
-    "Ndour": {
-      "ruolo": "C",
-      "squadra": "FIO",
-      "mediaVoto": 5.56,
-      "fantamedia": 5.62,
-      "partiteGiocate": 16
-    },
-    "Atta": {
-      "ruolo": "C",
-      "squadra": "FIO",
-      "mediaVoto": 5.62,
-      "fantamedia": 5.62,
-      "partiteGiocate": 8
     },
     "Vasquez": {
       "ruolo": "D",
@@ -2700,9 +2700,9 @@
     "Calvani": {
       "ruolo": "D",
       "squadra": "FRO",
-      "mediaVoto": 5.82,
-      "fantamedia": 5.61,
-      "partiteGiocate": 14
+      "mediaVoto": 5.83,
+      "fantamedia": 5.6,
+      "partiteGiocate": 15
     },
     "Lucca": {
       "ruolo": "A",
@@ -2711,10 +2711,10 @@
       "fantamedia": 5.6,
       "partiteGiocate": 10
     },
-    "Ilkhan": {
-      "ruolo": "C",
-      "squadra": "TOR",
-      "mediaVoto": 5.6,
+    "Rrahmani Al.": {
+      "ruolo": "A",
+      "squadra": "VEN",
+      "mediaVoto": 5.7,
       "fantamedia": 5.6,
       "partiteGiocate": 5
     },
@@ -2724,6 +2724,13 @@
       "mediaVoto": 5.62,
       "fantamedia": 5.59,
       "partiteGiocate": 16
+    },
+    "Ilkhan": {
+      "ruolo": "C",
+      "squadra": "TOR",
+      "mediaVoto": 5.58,
+      "fantamedia": 5.58,
+      "partiteGiocate": 6
     },
     "Ndiaye": {
       "ruolo": "D",
@@ -2752,13 +2759,6 @@
       "mediaVoto": 5.61,
       "fantamedia": 5.56,
       "partiteGiocate": 9
-    },
-    "Gnonto": {
-      "ruolo": "A",
-      "squadra": "FIO",
-      "mediaVoto": 5.65,
-      "fantamedia": 5.55,
-      "partiteGiocate": 10
     },
     "Skorupski": {
       "ruolo": "P",
@@ -2851,13 +2851,6 @@
       "fantamedia": 5.5,
       "partiteGiocate": 9
     },
-    "Rensch": {
-      "ruolo": "D",
-      "squadra": "ROM",
-      "mediaVoto": 5.58,
-      "fantamedia": 5.5,
-      "partiteGiocate": 6
-    },
     "Lipani": {
       "ruolo": "C",
       "squadra": "SAS",
@@ -2891,13 +2884,6 @@
       "squadra": "VEN",
       "mediaVoto": 5.5,
       "fantamedia": 5.5,
-      "partiteGiocate": 3
-    },
-    "Rrahmani Al.": {
-      "ruolo": "A",
-      "squadra": "VEN",
-      "mediaVoto": 5.62,
-      "fantamedia": 5.5,
       "partiteGiocate": 4
     },
     "Omar Fayed": {
@@ -2906,6 +2892,13 @@
       "mediaVoto": 5.67,
       "fantamedia": 5.5,
       "partiteGiocate": 3
+    },
+    "Tchato": {
+      "ruolo": "D",
+      "squadra": "FRO",
+      "mediaVoto": 5.5,
+      "fantamedia": 5.5,
+      "partiteGiocate": 5
     },
     "Sarr P.": {
       "ruolo": "C",
@@ -2949,6 +2942,13 @@
       "fantamedia": 5.44,
       "partiteGiocate": 16
     },
+    "Rensch": {
+      "ruolo": "D",
+      "squadra": "ROM",
+      "mediaVoto": 5.5,
+      "fantamedia": 5.43,
+      "partiteGiocate": 7
+    },
     "Aboukhlal": {
       "ruolo": "C",
       "squadra": "TOR",
@@ -2977,13 +2977,6 @@
       "fantamedia": 5.4,
       "partiteGiocate": 5
     },
-    "Dodò": {
-      "ruolo": "D",
-      "squadra": "FIO",
-      "mediaVoto": 5.5,
-      "fantamedia": 5.4,
-      "partiteGiocate": 5
-    },
     "Kevin Carlos": {
       "ruolo": "A",
       "squadra": "CAG",
@@ -3005,6 +2998,13 @@
       "fantamedia": 5.38,
       "partiteGiocate": 4
     },
+    "Viery": {
+      "ruolo": "D",
+      "squadra": "FIO",
+      "mediaVoto": 5.54,
+      "fantamedia": 5.38,
+      "partiteGiocate": 13
+    },
     "Carboni F.": {
       "ruolo": "D",
       "squadra": "PAR",
@@ -3019,12 +3019,12 @@
       "fantamedia": 5.38,
       "partiteGiocate": 8
     },
-    "Tchato": {
+    "Cittadini": {
       "ruolo": "D",
       "squadra": "FRO",
-      "mediaVoto": 5.38,
-      "fantamedia": 5.38,
-      "partiteGiocate": 4
+      "mediaVoto": 5.5,
+      "fantamedia": 5.36,
+      "partiteGiocate": 14
     },
     "Kabasele": {
       "ruolo": "D",
@@ -3032,13 +3032,6 @@
       "mediaVoto": 5.55,
       "fantamedia": 5.36,
       "partiteGiocate": 11
-    },
-    "Cittadini": {
-      "ruolo": "D",
-      "squadra": "FRO",
-      "mediaVoto": 5.5,
-      "fantamedia": 5.35,
-      "partiteGiocate": 13
     },
     "Gaspar K.": {
       "ruolo": "D",
@@ -3054,12 +3047,19 @@
       "fantamedia": 5.35,
       "partiteGiocate": 10
     },
-    "Viery": {
+    "Dodò": {
       "ruolo": "D",
       "squadra": "FIO",
       "mediaVoto": 5.5,
       "fantamedia": 5.33,
-      "partiteGiocate": 12
+      "partiteGiocate": 6
+    },
+    "Dragusin": {
+      "ruolo": "D",
+      "squadra": "FIO",
+      "mediaVoto": 5.38,
+      "fantamedia": 5.32,
+      "partiteGiocate": 17
     },
     "Provedel": {
       "ruolo": "P",
@@ -3068,19 +3068,19 @@
       "fantamedia": 5.3,
       "partiteGiocate": 5
     },
-    "Patterson": {
-      "ruolo": "D",
-      "squadra": "TOR",
-      "mediaVoto": 5.61,
-      "fantamedia": 5.28,
-      "partiteGiocate": 9
-    },
-    "Halhal": {
+    "Schingtienne": {
       "ruolo": "D",
       "squadra": "VEN",
-      "mediaVoto": 5.65,
-      "fantamedia": 5.27,
-      "partiteGiocate": 13
+      "mediaVoto": 5.5,
+      "fantamedia": 5.29,
+      "partiteGiocate": 7
+    },
+    "Mandas": {
+      "ruolo": "P",
+      "squadra": "LAZ",
+      "mediaVoto": 6.38,
+      "fantamedia": 5.26,
+      "partiteGiocate": 17
     },
     "El Azzouzi O.": {
       "ruolo": "C",
@@ -3088,13 +3088,6 @@
       "mediaVoto": 5.62,
       "fantamedia": 5.25,
       "partiteGiocate": 4
-    },
-    "Dragusin": {
-      "ruolo": "D",
-      "squadra": "FIO",
-      "mediaVoto": 5.31,
-      "fantamedia": 5.25,
-      "partiteGiocate": 16
     },
     "Ranieri L.": {
       "ruolo": "D",
@@ -3110,13 +3103,6 @@
       "fantamedia": 5.25,
       "partiteGiocate": 6
     },
-    "Schingtienne": {
-      "ruolo": "D",
-      "squadra": "VEN",
-      "mediaVoto": 5.5,
-      "fantamedia": 5.25,
-      "partiteGiocate": 6
-    },
     "Gagliardini": {
       "ruolo": "C",
       "squadra": "CAG",
@@ -3124,12 +3110,26 @@
       "fantamedia": 5.25,
       "partiteGiocate": 2
     },
+    "Patterson": {
+      "ruolo": "D",
+      "squadra": "TOR",
+      "mediaVoto": 5.6,
+      "fantamedia": 5.25,
+      "partiteGiocate": 10
+    },
     "Butez": {
       "ruolo": "P",
       "squadra": "COM",
       "mediaVoto": 6,
       "fantamedia": 5.23,
       "partiteGiocate": 13
+    },
+    "Halhal": {
+      "ruolo": "D",
+      "squadra": "VEN",
+      "mediaVoto": 5.61,
+      "fantamedia": 5.21,
+      "partiteGiocate": 14
     },
     "Diego Carlos": {
       "ruolo": "D",
@@ -3145,12 +3145,19 @@
       "fantamedia": 5.19,
       "partiteGiocate": 16
     },
+    "Moreno M.": {
+      "ruolo": "D",
+      "squadra": "VEN",
+      "mediaVoto": 5.61,
+      "fantamedia": 5.18,
+      "partiteGiocate": 14
+    },
     "Svilar": {
       "ruolo": "P",
       "squadra": "ROM",
-      "mediaVoto": 6.2,
-      "fantamedia": 5.15,
-      "partiteGiocate": 10
+      "mediaVoto": 6.18,
+      "fantamedia": 5.14,
+      "partiteGiocate": 11
     },
     "Candè": {
       "ruolo": "D",
@@ -3165,13 +3172,6 @@
       "mediaVoto": 5.3,
       "fantamedia": 5.1,
       "partiteGiocate": 5
-    },
-    "Moreno M.": {
-      "ruolo": "D",
-      "squadra": "VEN",
-      "mediaVoto": 5.54,
-      "fantamedia": 5.08,
-      "partiteGiocate": 13
     },
     "Vicario": {
       "ruolo": "P",
@@ -3250,19 +3250,19 @@
       "fantamedia": 4.95,
       "partiteGiocate": 11
     },
-    "Stankovic F.": {
-      "ruolo": "P",
-      "squadra": "VEN",
-      "mediaVoto": 6.34,
-      "fantamedia": 4.75,
-      "partiteGiocate": 16
-    },
     "Obric": {
       "ruolo": "D",
       "squadra": "ATA",
       "mediaVoto": 5,
       "fantamedia": 4.75,
       "partiteGiocate": 4
+    },
+    "Stankovic F.": {
+      "ruolo": "P",
+      "squadra": "VEN",
+      "mediaVoto": 6.35,
+      "fantamedia": 4.74,
+      "partiteGiocate": 17
     },
     "Meret": {
       "ruolo": "P",
@@ -3281,9 +3281,9 @@
     "Perri": {
       "ruolo": "P",
       "squadra": "TOR",
-      "mediaVoto": 6.07,
-      "fantamedia": 4.54,
-      "partiteGiocate": 14
+      "mediaVoto": 6.13,
+      "fantamedia": 4.63,
+      "partiteGiocate": 15
     },
     "Pessina Mas.": {
       "ruolo": "P",
@@ -3316,9 +3316,9 @@
     "Palmisani": {
       "ruolo": "P",
       "squadra": "FRO",
-      "mediaVoto": 6.31,
-      "fantamedia": 4.31,
-      "partiteGiocate": 16
+      "mediaVoto": 6.29,
+      "fantamedia": 4.29,
+      "partiteGiocate": 17
     },
     "Falcone": {
       "ruolo": "P",
@@ -3369,19 +3369,19 @@
       "fantamedia": 4.06,
       "partiteGiocate": 8
     },
+    "De Gea": {
+      "ruolo": "P",
+      "squadra": "FIO",
+      "mediaVoto": 5.94,
+      "fantamedia": 3.79,
+      "partiteGiocate": 17
+    },
     "Mascardi": {
       "ruolo": "P",
       "squadra": "TOR",
       "mediaVoto": 5.75,
       "fantamedia": 3.75,
       "partiteGiocate": 2
-    },
-    "De Gea": {
-      "ruolo": "P",
-      "squadra": "FIO",
-      "mediaVoto": 5.88,
-      "fantamedia": 3.72,
-      "partiteGiocate": 16
     },
     "Pizzignacco": {
       "ruolo": "P",
